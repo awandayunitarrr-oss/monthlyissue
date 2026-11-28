@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T00:08:55",
+  "updated_at": "2026-11-28T22:35:53",
   "launches": [
     {
       "id": "955e4a46ebc8",
@@ -138,99 +138,7 @@
         ],
         "source": "TMC Blog"
       },
-      "prev_detail": {
-        "url": "https://iwanbanaran.com/news/breaking-honda-resmi-rilis-new-scoopy-2026-makin-juozzzz",
-        "intro": "Cakkk….PT Astra Honda Motor (AHM) menghadirkan penyegaran pada New Honda Scoopy melalui kehadiran warna-warna baru yang semakin stylish. Skutik fashionable ini semakin mengukuhkan predikatnya sebagai trendsetter baru yang mencuri perhatian para pecinta skutik bergaya unik di Tanah Air….",
-        "variants": [
-          {
-            "name": "Fashion",
-            "price": null,
-            "colors": [
-              {
-                "name": "Fashion Black",
-                "new": true,
-                "image": null
-              },
-              {
-                "name": "Fashion Red",
-                "new": true,
-                "image": null
-              },
-              {
-                "name": "Fashion Cream",
-                "new": true,
-                "image": null
-              }
-            ],
-            "notes": [
-              "AHM memberikan dua pilihan tipe yang terbagi dalam tiga varian, masing-masing mempunyai kombinasi warna baru. Pada varian Fashion, hadir empat pilihan warna yang membuat pengendaranya tampil beda. Fashion Black, Fashion Red, Fashion Cream dan Fashion Mint, memberikan nuansa lembut dan modern khas ga"
-            ]
-          },
-          {
-            "name": "Stylish",
-            "price": null,
-            "colors": [
-              {
-                "name": "Stylish Grey",
-                "new": null,
-                "image": null
-              },
-              {
-                "name": "Stylish Green",
-                "new": true,
-                "image": null
-              },
-              {
-                "name": "Stylish Beige",
-                "new": true,
-                "image": null
-              }
-            ],
-            "notes": [
-              "Adapun varian Stylish kini hadir dengan tiga pilihan warna memikat, yakni Stylish Grey sebagai warna baru yang elegan, serta Stylish Green dan Stylish Beige, memberikan kesan elegan namun tetap modis."
-            ]
-          },
-          {
-            "name": "Prestige",
-            "price": null,
-            "colors": [
-              {
-                "name": "Prestige Red",
-                "new": null,
-                "image": null
-              },
-              {
-                "name": "Prestige Black",
-                "new": null,
-                "image": null
-              },
-              {
-                "name": "Prestige White",
-                "new": null,
-                "image": null
-              }
-            ],
-            "notes": []
-          }
-        ],
-        "spec_table": {},
-        "loose_colors": [],
-        "n_images": 9,
-        "image_keys": [
-          " webp url https 3a 2f 2fcdn iwanbanaran com 2f2025 2f11 2fnew scoopy7 webp w 860",
-          "webp url https 3a 2f 2fcdn iwanbanaran com 2f2025 2f11 2fnew scoopy5 webp w 1322",
-          "iklan iwanbanaran 728x174p iwb webp",
-          "webp url https 3a 2f 2fcdn iwanbanaran com 2f2025 2f11 2fnew scoopy6 webp w 1445",
-          "webp url https 3a 2f 2fcdn iwanbanaran com 2f2025 2f11 2fnew scoopy1 webp w 1220",
-          "webp url https 3a 2f 2fcdn iwanbanaran com 2f2025 2f11 2fnew scoopy2 webp w 1445",
-          "webp url https 3a 2f 2fcdn iwanbanaran com 2f2025 2f11 2fnew scoopy8 webp w 1445",
-          "webp url https 3a 2f 2fcdn iwanbanaran com 2f2025 2f11 2fnew scoopy3 webp w 1426",
-          "webp url https 3a 2f 2fcdn iwanbanaran com 2f2025 2f11 2fnew scoopy4 webp w 1445"
-        ],
-        "title": "Breaking ! Honda Resmi rilis new Scoopy 2026… — Makin juozzzz",
-        "date": "2025-11-13T00:00:00",
-        "source": "artikel"
-      },
+      "prev_detail": null,
       "title": "Warna baru Honda Scoopy Rilis hari ini . . . Stylish Brownnya Retro Banget !",
       "previous_release": null
     },
@@ -359,27 +267,7 @@
       ],
       "image": "https://cdn.tmcblog.com/2026/11/Grand-Filano-Hybrid-x-Von-Dutch-Collaboration_5.avif",
       "highlight": false,
-      "detail": {
-        "url": "https://tmcblog.com/2026/11/22/yamaha-grand-filano-hybrid-x-von-dutch-hadir-di-imos-2026-usung-konsep-american-hot-rod/?utm_source=rss&utm_medium=rss&utm_campaign=yamaha-grand-filano-hybrid-x-von-dutch-hadir-di-imos-2026-usung-konsep-american-hot-rod",
-        "intro": "Dunia skuter matik Tanah Air kembali diramaikan dengan langkah segar dari Yamaha Indonesia. Memanfaatkan momentum gelaran Indonesia Motorcycle Show (IMOS) 2026 yang berlangsung pada 20–29 November 2026, PT Yamaha Indonesia Motor Manufacturing (YIMM) resmi memperkenalkan proyek kolaborasi lintas budaya antara Yamaha Grand Filano Hybrid dengan brand lifestyle apparel legendaris asal Amerika Serikat, Von Dutch .",
-        "variants": [
-          {
-            "name": "Keyless",
-            "price": 30900000.0,
-            "colors": [],
-            "notes": []
-          }
-        ],
-        "spec_table": {},
-        "loose_colors": [],
-        "n_images": 3,
-        "image_keys": [
-          "tch collaboration 5 grand filano hybrid x von dutch collaboration 5 696x385 avif",
-          "grand filano hybrid x von dutch collaboration 5 avif",
-          "grand filano hybrid x von dutch collaboration 8 avif"
-        ],
-        "source": "TMC Blog"
-      },
+      "detail": null,
       "prev_detail": {
         "name": "Yamaha Grand Filano",
         "url": "https://www.yamaha-motor.co.id/product/grand-filano/",
@@ -564,12 +452,11 @@
           "Avio Blue",
           "Detail Estetika Avio Blue",
           "Emas",
-          "Black",
-          "Saya Memakai Warna Merah"
+          "Black"
         ],
         "n_images": 4,
         "image_keys": [
-          "xmax 1 xmax 1 1 696x385 avif",
+          "tmc ads 440x110p tmc jpg webp",
           "xmax 3 avif",
           "xmax 1 1 avif",
           "xmax 2 1 avif"
@@ -845,7 +732,7 @@
         "loose_colors": [],
         "n_images": 8,
         "image_keys": [
-          "17951687641068 17951687641068 696x385 avif",
+          "tmc ads 440x110p tmc jpg webp",
           "17951687591367 avif",
           "17951687641068 avif",
           "17951687762940 avif",
@@ -1389,59 +1276,65 @@
         "source": "Iwan Banaran"
       },
       "prev_detail": {
-        "url": "https://iwanbanaran.com/news/suzuki-unjuk-giginew-gsx-8s-2026-lahir-makin-gahar",
-        "intro": "Cakkk…Suzuki Motor Corporation resmi memperkenalkan penyegaran untuk lini naked sport andalannya, GSX-8S model 2026. Motor yang dikenal sebagai “Street Fighter” masa depan ini hadir dengan skema warna baru yang lebih agresif serta penyesuaian teknis untuk menjawab regulasi emisi global yang semakin ketat.",
+        "url": "https://iwanbanaran.com/news/breaking-ahm-rilis-new-vario-160-versi-2024-matic-terkencang-unjuk-gigi",
+        "intro": "Cakkk…Mengawali tahun 2024, PT Astra Honda Motor (AHM) meluncurkan Honda Vario 160 yang kini tampil semakin segar dan sporty. Skutik berperforma tinggi itu mendapatkan pilihan warna premium terbaru dan desain striping yang atraktif.",
         "variants": [
           {
             "name": "Semua tipe",
             "price": null,
             "colors": [
               {
-                "name": "Hitam",
+                "name": "Active Matte Red",
                 "new": null,
-                "image": null
+                "image": "https://iwanbanaran.com/api/proxy/image/9e6cf7ee9102f715.webp?url=https%3A%2F%2Fcdn.iwanbanaran.com%2F2024%2F01%2FVario-160-Active-Matte-Blue-axs--575x420.jpg&w=575"
+              },
+              {
+                "name": "Active Matte Black",
+                "new": null,
+                "image": "https://iwanbanaran.com/api/proxy/image/4ff8f9cfce4ccfa2.webp?url=https%3A%2F%2Fcdn.iwanbanaran.com%2F2024%2F01%2FVario-160-Active-Matte-Blue-axxs--80x60.jpg&w=200"
+              },
+              {
+                "name": "Active Matte Blue",
+                "new": null,
+                "image": "https://iwanbanaran.com/api/proxy/image/b2a858a5fc73a2db.webp?url=https%3A%2F%2Fcdn.iwanbanaran.com%2F2024%2F01%2FVario-160-Active-Matte-Blue-as-.jpg&w=1137"
+              },
+              {
+                "name": "Grande Matte Blue",
+                "new": null,
+                "image": "https://iwanbanaran.com/api/proxy/image/98b88933f04f9240.webp?url=https%3A%2F%2Fcdn.iwanbanaran.com%2F2024%2F01%2FVario-160-Grande-Matte-Blue-ssx-.jpg&w=860"
+              },
+              {
+                "name": "Grande Matte White",
+                "new": false,
+                "image": "https://iwanbanaran.com/api/proxy/image/da003673d847cb95.webp?url=https%3A%2F%2Fcdn.iwanbanaran.com%2F2024%2F01%2FVario-160-Grande-Matte-Blue-ssx--663x420.jpg&w=663"
+              },
+              {
+                "name": "Grande Matte Black",
+                "new": false,
+                "image": "https://iwanbanaran.com/api/proxy/image/45e144d41ad8779d.webp?url=https%3A%2F%2Fcdn.iwanbanaran.com%2F2024%2F01%2FVario-160-Grande-Matte-Blue-sssx-.jpg&w=1000"
               }
             ],
             "notes": []
-          },
-          {
-            "name": "Glass Sparkle",
-            "price": null,
-            "colors": [
-              {
-                "name": "Glass Sparkle Black",
-                "new": null,
-                "image": null
-              },
-              {
-                "name": "Triton Blue Metallic",
-                "new": null,
-                "image": null
-              },
-              {
-                "name": "Matte Black Metallic",
-                "new": null,
-                "image": null
-              }
-            ],
-            "notes": [
-              "Selain warna merah, Suzuki tetap mempertahankan warna kebanggaannya melalui kombinasi Glass Sparkle Black / Triton Blue Metallic. Namun, bagi pecinta tampilan minimalis, hadir pula varian Glass Sparkle Black / Matte Black Metallic No.2. Berbeda dengan versi tahun lalu yang menggunakan velg merah, ve"
-            ]
           }
         ],
         "spec_table": {},
         "loose_colors": [],
-        "n_images": 6,
+        "n_images": 11,
         "image_keys": [
-          "15e webp url https 3a 2f 2fcdn iwanbanaran com 2f2026 2f04 2fimg 7983 webp w 860",
+          "2f 2fcdn iwanbanaran com 2f2024 2f01 2fvario 160 grande matte blue ssx jpg w 860",
           "iklan iwanbanaran 728x174p iwb webp",
-          "19 webp url https 3a 2f 2fcdn iwanbanaran com 2f2026 2f04 2fimg 7982 webp w 1280",
-          "68 webp url https 3a 2f 2fcdn iwanbanaran com 2f2026 2f04 2fimg 8001 webp w 1280",
-          "00 webp url https 3a 2f 2fcdn iwanbanaran com 2f2026 2f04 2fimg 7999 webp w 1280",
-          "3f webp url https 3a 2f 2fcdn iwanbanaran com 2f2026 2f04 2fimg 7998 webp w 1280"
+          "2f 2fcdn iwanbanaran com 2f2024 2f01 2fvario 160 grande matte blue ss jpg w 1600",
+          " 2fcdn iwanbanaran com 2f2024 2f01 2fvario 160 grande matte blue sssx jpg w 1000",
+          "ps 3a 2f 2fcdn iwanbanaran com 2f2024 2f01 2fnew vario 160 2024 jpg 1 jpg w 1500",
+          "2f 2fcdn iwanbanaran com 2f2024 2f01 2fvario 160 active matte blue as jpg w 1137",
+          "fcdn iwanbanaran com 2f2024 2f01 2fvario 160 active matte blue a 80x60 jpg w 200",
+          " iwanbanaran com 2f2024 2f01 2fvario 160 grande matte blue ssx 663x420 jpg w 663",
+          "n iwanbanaran com 2f2024 2f01 2fvario 160 active matte blue axxs 80x60 jpg w 200",
+          " iwanbanaran com 2f2024 2f01 2fvario 160 active matte blue axs 575x420 jpg w 575",
+          " 2f 2fcdn iwanbanaran com 2f2024 2f01 2fnew vario 160 2024 x15 418x420 jpg w 418"
         ],
-        "title": "Suzuki Unjuk Gigi…New GSX-8S 2026 Lahir Makin Gahar",
-        "date": "2026-04-09T00:00:00",
+        "title": "Breaking ! AHM rilis New Vario 160 versi 2024….matic terkencang unjuk gigi",
+        "date": "2024-01-10T00:00:00",
         "source": "artikel"
       },
       "title": "Suzuki Unjuk Gigi…Rilis Suzuki SV-7S versi 2027, sasis ala Ducati Monster !!",
