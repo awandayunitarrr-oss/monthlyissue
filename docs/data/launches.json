@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T22:35:56",
+  "updated_at": "2026-11-29T22:47:38",
   "launches": [
     {
       "id": "955e4a46ebc8",
@@ -128,7 +128,7 @@
         "loose_colors": [],
         "n_images": 7,
         "image_keys": [
-          "tmc ads 440x110p tmc jpg webp",
+          "new scoopy 1 new scoopy 1 696x385 avif",
           "new scoopy 1 avif",
           "new scoopy 2 avif",
           "stylish brown avif",
@@ -138,7 +138,46 @@
         ],
         "source": "TMC Blog"
       },
-      "prev_detail": null,
+      "prev_detail": {
+        "url": "https://iwanbanaran.com/news/breaking-ahm-rilis-new-scoopy-kuromi-waah-lucu-puolll",
+        "intro": "Cakkk…akhirnya AHM bergerak setelah sebelumnya kita semua tahu Thailand sangat greget melakukan kolaborasi dengan tokoh Kartun ataupun icon karakter. Dan kini AHM mencoba untuk memberikan Scoopy hasil kolaborasi dengan Sanrio.",
+        "variants": [
+          {
+            "name": "Semua tipe",
+            "price": 24681000.0,
+            "colors": [],
+            "notes": []
+          }
+        ],
+        "spec_table": {},
+        "loose_colors": [],
+        "n_images": 21,
+        "image_keys": [
+          "f 2fcdn iwanbanaran com 2f2025 2f10 2fscoopy kuromi indonesia iwb z 3 webp w 860",
+          "iklan iwanbanaran 728x174p iwb webp",
+          " 2f 2fcdn iwanbanaran com 2f2025 2f10 2fscoopy kuromi indonesia iwb 6 webp w 673",
+          "f 2fcdn iwanbanaran com 2f2025 2f10 2fscoopy kuromi indonesia iwb 59 webp w 1022",
+          "f 2fcdn iwanbanaran com 2f2025 2f10 2fscoopy kuromi indonesia iwb 58 webp w 1022",
+          " iwanbanaran com 2f2025 2f10 2fscoopy kuromi indonesia iwb 64 300x400 webp w 300",
+          " iwanbanaran com 2f2025 2f10 2fscoopy kuromi indonesia iwb 68 299x420 webp w 299",
+          "dn iwanbanaran com 2f2025 2f10 2fscoopy kuromi indonesia iwb 22 80x60 webp w 200",
+          "dn iwanbanaran com 2f2025 2f10 2fscoopy kuromi indonesia iwb 26 80x60 webp w 200",
+          "dn iwanbanaran com 2f2025 2f10 2fscoopy kuromi indonesia iwb 41 80x60 webp w 200",
+          "dn iwanbanaran com 2f2025 2f10 2fscoopy kuromi indonesia iwb 42 80x60 webp w 200",
+          " iwanbanaran com 2f2025 2f10 2fscoopy kuromi indonesia iwb 43 300x400 webp w 300",
+          " iwanbanaran com 2f2025 2f10 2fscoopy kuromi indonesia iwb 44 300x400 webp w 300",
+          "dn iwanbanaran com 2f2025 2f10 2fscoopy kuromi indonesia iwb 30 80x60 webp w 200",
+          "dn iwanbanaran com 2f2025 2f10 2fscoopy kuromi indonesia iwb 39 80x60 webp w 200",
+          "dn iwanbanaran com 2f2025 2f10 2fscoopy kuromi indonesia iwb 38 80x60 webp w 200",
+          " iwanbanaran com 2f2025 2f10 2fscoopy kuromi indonesia iwb 37 300x400 webp w 300",
+          " iwanbanaran com 2f2025 2f10 2fscoopy kuromi indonesia iwb 66 299x420 webp w 299",
+          " iwanbanaran com 2f2025 2f10 2fscoopy kuromi indonesia iwb 46 298x420 webp w 298",
+          "n iwanbanaran com 2f2025 2f10 2fscoopy kuromi indonesia iwb 2 300x200 webp w 300"
+        ],
+        "title": "Breaking ! AHM Rilis New Scoopy Kuromi….Waah lucu puolll",
+        "date": "2025-10-10T00:00:00",
+        "source": "artikel"
+      },
       "title": "Warna baru Honda Scoopy Rilis hari ini . . . Stylish Brownnya Retro Banget !",
       "previous_release": null
     },
@@ -456,7 +495,7 @@
         ],
         "n_images": 4,
         "image_keys": [
-          "tmc ads 440x110p tmc jpg webp",
+          "xmax 1 xmax 1 1 696x385 avif",
           "xmax 3 avif",
           "xmax 1 1 avif",
           "xmax 2 1 avif"
