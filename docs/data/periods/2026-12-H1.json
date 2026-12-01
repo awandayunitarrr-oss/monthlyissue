@@ -1,0 +1,217 @@
+{
+  "period": "2026-12-H1",
+  "label": "1 – 15 Desember 2026",
+  "start": "2026-12-01",
+  "end": "2026-12-15",
+  "generated_at": "2026-12-01T14:05:50+07:00",
+  "sources": {
+    "Iwan Banaran": {
+      "count": 2,
+      "method": "feed+listing"
+    },
+    "Pertamax7": {
+      "count": 0,
+      "method": null
+    },
+    "TMC Blog": {
+      "count": 1,
+      "method": "feed"
+    }
+  },
+  "articles": [
+    {
+      "id": "c23580ebc5e6",
+      "title": "Veda Ega Pratama Jadi Best Asia Rider Moto3 musim 2026…Bangga cakkk !!",
+      "url": "https://iwanbanaran.com/news/veda-ega-pratama-jadi-best-asia-rider-moto3-musim-2026-bangga-cakkk",
+      "source": "Iwan Banaran",
+      "published": "2026-12-01T11:00:53+07:00",
+      "summary": "Iwanbanaran.com – Cakkk…Gebrakan pembalap muda Indonesia Veda Ega Pratama di pentas balap dunia Moto3 2026 akhirnya resmi berakhir. Musim debut yang penuh tantangan, drama, persaingan sengit dan tentu saja pengalaman berharga. Meski gagal mengamankan posisi keenam setelah seri pamungkas Valencia, Veda tetap menutup musim dengan hasil yang patut dicatat. Bayangkan cak, debut di kejuaraan dunia langsung finis tujuh besar klasemen akhir dengan koleksi 148 poin! Bahkan dua kali naik podium. Bahkan kini beda dinobatkan menjadi the best Asia rider Moto3 musim 2026.",
+      "points": [
+        "Gebrakan pembalap muda Indonesia Veda Ega Pratama di pentas balap dunia Moto3 2026 akhirnya resmi berakhir.",
+        "Bahkan kini beda dinobatkan menjadi the best Asia rider Moto3 musim 2026.",
+        "Tidak hanya itu, Veda berhasil menjadi pembalap Asia dengan perolehan poin tertinggi di kelas Moto3 musim 2026.",
+        "Finis ketujuh dengan 148 poin, dua podium dan satu pole position pada musim debut serta menjadi the best rider Asia Moto3 2026 merupakan bekal penting untuk melangkah ke musim berikutnya."
+      ],
+      "summary_by": "auto",
+      "image": "https://cdn.iwanbanaran.com/2026/06/veda-11-1200x684.webp",
+      "brands": [],
+      "countries": [
+        "Spanyol",
+        "Indonesia",
+        "Malaysia"
+      ],
+      "categories": [
+        "Racing & Motorsport",
+        "Peluncuran Produk"
+      ]
+    },
+    {
+      "id": "522c36048e3b",
+      "title": "Breaking !! AHM Rilis New Gold Wing 2027….jadi Makin Mewahhhh !!",
+      "url": "https://iwanbanaran.com/news/breaking-ahm-rilis-new-gold-wing-2027-jadi-makin-mewahhhh",
+      "source": "Iwan Banaran",
+      "published": "2026-12-01T05:35:34+07:00",
+      "summary": "Iwanbanaran.com – Cakkk… Kalau ngomongin motor touring paling premium dari Honda, rasanya nama Gold Wing nggak perlu diragukan lagi. Motor yang satu ini memang bukan sekadar alat transportasi, melainkan simbol kemewahan, kenyamanan dan prestise bagi para pecinta big bike kelas atas. Nah, memasuki tahun 2026, PT Astra Honda Motor (AHM) kembali memberikan penyegaran pada sang flagship tourer melalui balutan warna anyar Candy Ardent Red. Merahnya tegas, mengkilap dan sukses memperkuat aura moge sultan ini.",
+      "points": [
+        "Kalau ngomongin motor touring paling premium dari Honda, rasanya nama Gold Wing nggak perlu diragukan lagi.",
+        "Direktur Marketing AHM, Octavianus Dwi, mengungkapkan bahwa Honda Gold Wing telah menemani pecinta big bike premium Honda, khususnya penggemar touring jarak jauh, selama 51 tahun.",
+        "Konfigurasi mesin khas Gold Wing tersebut mampu memuntahkan tenaga maksimal hingga 93 kW atau sekitar 126,4 PS pada 5.500 rpm.",
+        "Untuk Honda Gold Wing terbaru dengan warna Candy Ardent Red ini, AHM memasarkan motor tersebut dengan harga Rp1.150.000.000 OTR DKI Jakarta alias Rp1,15 miliar."
+      ],
+      "summary_by": "auto",
+      "image": "https://cdn.iwanbanaran.com/2026/12/gold-wing-2027-red-candy6-1200x784.webp",
+      "brands": [
+        "Honda"
+      ],
+      "countries": [
+        "Indonesia"
+      ],
+      "categories": [
+        "Peluncuran Produk",
+        "Event & Komunitas"
+      ],
+      "launch": {
+        "model": "Honda Gold Wing",
+        "key": "honda|goldwing",
+        "specs": {
+          "price": 1150000000.0,
+          "engine": null,
+          "power": "93 KW",
+          "torque": "170 Nm"
+        },
+        "ev": false,
+        "previous_from_article": {
+          "price": null,
+          "price_delta": null
+        },
+        "compare": [
+          "Motor ini masih mengandalkan mesin 1.833cc, 6-silinder horizontal berlawanan alias horizontally opposed, berpendingin cairan.",
+          "Aura mewah tetap dipertahankan, namun kini tampil lebih berani dan mencolok.",
+          "Nah, sekarang kita masuk ke sektor yang menjadi salah satu daya tarik utama Gold Wing cak.",
+          "Honda juga menyediakan bagasi tambahan di kedua sisi dengan kapasitas total 60 liter."
+        ],
+        "analyzed_at": "2026-12-01T07:05:50",
+        "full": true,
+        "detail": {
+          "url": "https://iwanbanaran.com/news/breaking-ahm-rilis-new-gold-wing-2027-jadi-makin-mewahhhh",
+          "intro": "Kalau ngomongin motor touring paling premium dari Honda, rasanya nama Gold Wing nggak perlu diragukan lagi. Motor yang satu ini memang bukan sekadar alat transportasi, melainkan simbol kemewahan, kenyamanan dan prestise bagi para pecinta big bike kelas atas.",
+          "variants": [
+            {
+              "name": "Premium",
+              "price": null,
+              "colors": [
+                {
+                  "name": "Gold",
+                  "new": null,
+                  "image": "https://iwanbanaran.com/api/proxy/image/5d2d0381f0df3843.webp?url=https%3A%2F%2Fcdn.iwanbanaran.com%2F2026%2F12%2Fgold-wing-2027-red-candy6.webp&w=860"
+                }
+              ],
+              "notes": [
+                "Mengusung konsep The Honda Premium Tourer , Gold Wing memang dirancang sebagai teman perjalanan jarak jauh yang menawarkan kenyamanan kelas satu. Mulai dari desain bodi aerodinamis, performa mesin besar hingga seabrek fitur elektronik canggih, semuanya diracik untuk memberikan pengalaman touring yan"
+              ]
+            }
+          ],
+          "spec_table": {},
+          "loose_colors": [
+            "Gold",
+            "Candy Ardent Red"
+          ],
+          "n_images": 11,
+          "image_keys": [
+            "s 3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fgold wing 2027 red candy6 webp w 860",
+            "iklan iwanbanaran 728x174p iwb webp",
+            "cdn iwanbanaran com 2f2026 2f12 2fgold wing 2027 red candy9 1143x800 webp w 1143",
+            " 3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fgold wing 2027 red candy3 webp w 1320",
+            " 3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fgold wing 2027 red candy4 webp w 1320",
+            " 3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fgold wing 2027 red candy5 webp w 1320",
+            "cdn iwanbanaran com 2f2026 2f12 2fgold wing 2027 red candy1 1191x800 webp w 1191",
+            "cdn iwanbanaran com 2f2026 2f12 2fgold wing 2027 red candy2 1115x800 webp w 1115",
+            " 3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fgold wing 2027 red candy7 webp w 1320",
+            " 3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fgold wing 2027 red candy8 webp w 1320",
+            "3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fgold wing 2027 red candy10 webp w 1320"
+          ]
+        },
+        "prev_detail": null
+      },
+      "highlight": true,
+      "highlight_by": "auto"
+    },
+    {
+      "id": "cd0f389ac2b2",
+      "title": "AHM Hadirkan Penyegaran Warna Baru Honda Gold Wing 2026: Makin Mewah dengan Candy Ardent Red!",
+      "url": "https://tmcblog.com/2026/12/01/ahm-hadirkan-penyegaran-warna-baru-honda-gold-wing-2026-makin-mewah-dengan-candy-ardent-red/?utm_source=rss&utm_medium=rss&utm_campaign=ahm-hadirkan-penyegaran-warna-baru-honda-gold-wing-2026-makin-mewah-dengan-candy-ardent-red",
+      "source": "TMC Blog",
+      "published": "2026-12-01T00:01:16+07:00",
+      "summary": "TMCBLOG.com – Bro sekalian, melalui press release resmi yang masuk ke newsroom tmcblog, PT Astra Honda Motor (AHM) baru saja merilis penyegaran terbaru untuk lini flagship big bike touring andalan mereka, Honda Gold Wing . Untuk model tahun 2026 ini, AHM memberikan sentuhan kosmetik berupa pilihan warna anyar bernama Candy Ardent Red yang sukses mendongkrak aura kemewahan motor penjelajah jarak jauh ini. Secara visual, kelir Candy Ardent Red ini tampil dengan karakter warna merah yang tegas dan berkilau.",
+      "points": [
+        "Sekalian, melalui press release resmi yang masuk ke newsroom tmcblog, PT Astra Honda Motor (AHM) baru saja merilis penyegaran terbaru untuk lini flagship big bike touring andalan mereka, Honda Gold Wing.",
+        "Untuk model tahun 2026 ini, AHM memberikan sentuhan kosmetik berupa pilihan warna anyar bernama Candy Ardent Red yang sukses mendongkrak aura kemewahan motor penjelajah jarak jauh ini.",
+        "“Kehadiran Honda Gold Wing di 2026 dengan pilihan warna baru, Candy Ardent Red, memberikan penyegaran tampilan dengan tetap mempertahankan karakter mewah dan berkelas yang menjadi ciri khasnya.",
+        "Bagaimana menurut bro sekalian mengenai kombinasi warna Candy Ardent Red dengan aksen hitam dan silver pada Honda Gold Wing 2026 ini?."
+      ],
+      "summary_by": "auto",
+      "image": "https://cdn.tmcblog.com/2026/11/2026-GOLDWING_studio_A002_Tour_DCTAirBag_R-367C_CANDY_ARDENT_RED_Silver_Trim_Silver_Head_RhSide_S.avif",
+      "brands": [
+        "Honda"
+      ],
+      "countries": [
+        "Indonesia"
+      ],
+      "categories": [
+        "Peluncuran Produk",
+        "Event & Komunitas"
+      ],
+      "launch": {
+        "model": "Honda Gold Wing",
+        "key": "honda|goldwing",
+        "specs": {
+          "price": null,
+          "engine": null,
+          "power": null,
+          "torque": null
+        },
+        "ev": false,
+        "previous_from_article": {
+          "price": null,
+          "price_delta": null
+        },
+        "compare": [
+          "Kami berharap, sentuhan baru ini semakin memperkuat daya tarik Honda Gold Wing dan melengkapi pengalaman berkendara bagi para pecinta big bike premium Honda,” ungkap Octavianus Dwi, sembari mengingatkan bahwa Honda Gold Wing telah menemani para pecinta touring jarak jauh selama 51 tahun."
+        ],
+        "analyzed_at": "2026-12-01T07:05:50",
+        "full": true,
+        "detail": {
+          "url": "https://tmcblog.com/2026/12/01/ahm-hadirkan-penyegaran-warna-baru-honda-gold-wing-2026-makin-mewah-dengan-candy-ardent-red/?utm_source=rss&utm_medium=rss&utm_campaign=ahm-hadirkan-penyegaran-warna-baru-honda-gold-wing-2026-makin-mewah-dengan-candy-ardent-red",
+          "intro": "Melalui press release resmi yang masuk ke newsroom tmcblog, PT Astra Honda Motor (AHM) baru saja merilis penyegaran terbaru untuk lini flagship big bike touring andalan mereka, Honda Gold Wing . Untuk model tahun 2026 ini, AHM memberikan sentuhan kosmetik berupa pilihan warna anyar bernama Candy Ardent Red yang sukses mendongkrak aura kemewahan motor penjelajah jarak jauh ini.",
+          "variants": [
+            {
+              "name": "Premium",
+              "price": null,
+              "colors": [
+                {
+                  "name": "Gold",
+                  "new": null,
+                  "image": null
+                }
+              ],
+              "notes": [
+                "Mengusung konsep besar “The Honda Premium Tourer” , Honda Gold Wing memang dirancang untuk memberikan kebebasan desain, performa mesin yang tangguh untuk melibas rute jarak jauh, serta deretan fitur inovatif penunjang kenyamanan. Desain bodinya sendiri sudah diperhitungkan secara matang untuk menduk"
+              ]
+            }
+          ],
+          "spec_table": {},
+          "loose_colors": [
+            "Gold",
+            "Candy Ardent Red",
+            "Kehadiran Honda Gold"
+          ],
+          "n_images": 0,
+          "image_keys": []
+        },
+        "prev_detail": null
+      },
+      "highlight": true,
+      "highlight_by": "auto"
+    }
+  ]
+}

@@ -1,6 +1,90 @@
 {
-  "updated_at": "2026-11-29T22:47:40",
+  "updated_at": "2026-12-01T07:10:07",
   "launches": [
+    {
+      "id": "cd0f389ac2b2",
+      "date": "2026-12-01T00:01:16+07:00",
+      "brand": "Honda",
+      "model": "Honda Gold Wing",
+      "key": "honda|goldwing",
+      "ev": false,
+      "specs": {
+        "price": 1150000000.0,
+        "engine": null,
+        "power": "93 KW",
+        "torque": "170 Nm"
+      },
+      "previous_from_article": {
+        "price": null,
+        "price_delta": null
+      },
+      "compare": [
+        "Kami berharap, sentuhan baru ini semakin memperkuat daya tarik Honda Gold Wing dan melengkapi pengalaman berkendara bagi para pecinta big bike premium Honda,” ungkap Octavianus Dwi, sembari mengingatkan bahwa Honda Gold Wing telah menemani para pecinta touring jarak jauh selama 51 tahun.",
+        "Motor ini masih mengandalkan mesin 1.833cc, 6-silinder horizontal berlawanan alias horizontally opposed, berpendingin cairan.",
+        "Aura mewah tetap dipertahankan, namun kini tampil lebih berani dan mencolok.",
+        "Nah, sekarang kita masuk ke sektor yang menjadi salah satu daya tarik utama Gold Wing cak.",
+        "Honda juga menyediakan bagasi tambahan di kedua sisi dengan kapasitas total 60 liter."
+      ],
+      "articles": [
+        {
+          "title": "AHM Hadirkan Penyegaran Warna Baru Honda Gold Wing 2026: Makin Mewah dengan Candy Ardent Red!",
+          "url": "https://tmcblog.com/2026/12/01/ahm-hadirkan-penyegaran-warna-baru-honda-gold-wing-2026-makin-mewah-dengan-candy-ardent-red/?utm_source=rss&utm_medium=rss&utm_campaign=ahm-hadirkan-penyegaran-warna-baru-honda-gold-wing-2026-makin-mewah-dengan-candy-ardent-red",
+          "source": "TMC Blog",
+          "published": "2026-12-01T00:01:16+07:00"
+        },
+        {
+          "title": "Breaking !! AHM Rilis New Gold Wing 2027….jadi Makin Mewahhhh !!",
+          "url": "https://iwanbanaran.com/news/breaking-ahm-rilis-new-gold-wing-2027-jadi-makin-mewahhhh",
+          "source": "Iwan Banaran",
+          "published": "2026-12-01T05:35:34+07:00"
+        }
+      ],
+      "image": "https://cdn.tmcblog.com/2026/11/2026-GOLDWING_studio_A002_Tour_DCTAirBag_R-367C_CANDY_ARDENT_RED_Silver_Trim_Silver_Head_RhSide_S.avif",
+      "highlight": true,
+      "detail": {
+        "url": "https://iwanbanaran.com/news/breaking-ahm-rilis-new-gold-wing-2027-jadi-makin-mewahhhh",
+        "intro": "Kalau ngomongin motor touring paling premium dari Honda, rasanya nama Gold Wing nggak perlu diragukan lagi. Motor yang satu ini memang bukan sekadar alat transportasi, melainkan simbol kemewahan, kenyamanan dan prestise bagi para pecinta big bike kelas atas.",
+        "variants": [
+          {
+            "name": "Premium",
+            "price": null,
+            "colors": [
+              {
+                "name": "Gold",
+                "new": null,
+                "image": "https://iwanbanaran.com/api/proxy/image/5d2d0381f0df3843.webp?url=https%3A%2F%2Fcdn.iwanbanaran.com%2F2026%2F12%2Fgold-wing-2027-red-candy6.webp&w=860"
+              }
+            ],
+            "notes": [
+              "Mengusung konsep The Honda Premium Tourer , Gold Wing memang dirancang sebagai teman perjalanan jarak jauh yang menawarkan kenyamanan kelas satu. Mulai dari desain bodi aerodinamis, performa mesin besar hingga seabrek fitur elektronik canggih, semuanya diracik untuk memberikan pengalaman touring yan"
+            ]
+          }
+        ],
+        "spec_table": {},
+        "loose_colors": [
+          "Gold",
+          "Candy Ardent Red"
+        ],
+        "n_images": 11,
+        "image_keys": [
+          "s 3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fgold wing 2027 red candy6 webp w 860",
+          "iklan iwanbanaran 728x174p iwb webp",
+          "cdn iwanbanaran com 2f2026 2f12 2fgold wing 2027 red candy9 1143x800 webp w 1143",
+          " 3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fgold wing 2027 red candy3 webp w 1320",
+          " 3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fgold wing 2027 red candy4 webp w 1320",
+          " 3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fgold wing 2027 red candy5 webp w 1320",
+          "cdn iwanbanaran com 2f2026 2f12 2fgold wing 2027 red candy1 1191x800 webp w 1191",
+          "cdn iwanbanaran com 2f2026 2f12 2fgold wing 2027 red candy2 1115x800 webp w 1115",
+          " 3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fgold wing 2027 red candy7 webp w 1320",
+          " 3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fgold wing 2027 red candy8 webp w 1320",
+          "3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fgold wing 2027 red candy10 webp w 1320"
+        ],
+        "source": "Iwan Banaran"
+      },
+      "prev_detail": null,
+      "title": "Breaking !! AHM Rilis New Gold Wing 2027….jadi Makin Mewahhhh !!",
+      "previous_release": null
+    },
     {
       "id": "955e4a46ebc8",
       "date": "2026-11-26T18:27:33+07:00",
@@ -139,43 +223,96 @@
         "source": "TMC Blog"
       },
       "prev_detail": {
-        "url": "https://iwanbanaran.com/news/breaking-ahm-rilis-new-scoopy-kuromi-waah-lucu-puolll",
-        "intro": "Cakkk…akhirnya AHM bergerak setelah sebelumnya kita semua tahu Thailand sangat greget melakukan kolaborasi dengan tokoh Kartun ataupun icon karakter. Dan kini AHM mencoba untuk memberikan Scoopy hasil kolaborasi dengan Sanrio.",
+        "url": "https://iwanbanaran.com/news/breaking-honda-resmi-rilis-new-scoopy-2026-makin-juozzzz",
+        "intro": "Cakkk….PT Astra Honda Motor (AHM) menghadirkan penyegaran pada New Honda Scoopy melalui kehadiran warna-warna baru yang semakin stylish. Skutik fashionable ini semakin mengukuhkan predikatnya sebagai trendsetter baru yang mencuri perhatian para pecinta skutik bergaya unik di Tanah Air….",
         "variants": [
           {
-            "name": "Semua tipe",
-            "price": 24681000.0,
-            "colors": [],
+            "name": "Fashion",
+            "price": null,
+            "colors": [
+              {
+                "name": "Fashion Black",
+                "new": true,
+                "image": null
+              },
+              {
+                "name": "Fashion Red",
+                "new": true,
+                "image": null
+              },
+              {
+                "name": "Fashion Cream",
+                "new": true,
+                "image": null
+              }
+            ],
+            "notes": [
+              "AHM memberikan dua pilihan tipe yang terbagi dalam tiga varian, masing-masing mempunyai kombinasi warna baru. Pada varian Fashion, hadir empat pilihan warna yang membuat pengendaranya tampil beda. Fashion Black, Fashion Red, Fashion Cream dan Fashion Mint, memberikan nuansa lembut dan modern khas ga"
+            ]
+          },
+          {
+            "name": "Stylish",
+            "price": null,
+            "colors": [
+              {
+                "name": "Stylish Grey",
+                "new": null,
+                "image": null
+              },
+              {
+                "name": "Stylish Green",
+                "new": true,
+                "image": null
+              },
+              {
+                "name": "Stylish Beige",
+                "new": true,
+                "image": null
+              }
+            ],
+            "notes": [
+              "Adapun varian Stylish kini hadir dengan tiga pilihan warna memikat, yakni Stylish Grey sebagai warna baru yang elegan, serta Stylish Green dan Stylish Beige, memberikan kesan elegan namun tetap modis."
+            ]
+          },
+          {
+            "name": "Prestige",
+            "price": null,
+            "colors": [
+              {
+                "name": "Prestige Red",
+                "new": null,
+                "image": null
+              },
+              {
+                "name": "Prestige Black",
+                "new": null,
+                "image": null
+              },
+              {
+                "name": "Prestige White",
+                "new": null,
+                "image": null
+              }
+            ],
             "notes": []
           }
         ],
         "spec_table": {},
         "loose_colors": [],
-        "n_images": 21,
+        "n_images": 9,
         "image_keys": [
-          "f 2fcdn iwanbanaran com 2f2025 2f10 2fscoopy kuromi indonesia iwb z 3 webp w 860",
+          " webp url https 3a 2f 2fcdn iwanbanaran com 2f2025 2f11 2fnew scoopy7 webp w 860",
+          "webp url https 3a 2f 2fcdn iwanbanaran com 2f2025 2f11 2fnew scoopy5 webp w 1322",
           "iklan iwanbanaran 728x174p iwb webp",
-          " 2f 2fcdn iwanbanaran com 2f2025 2f10 2fscoopy kuromi indonesia iwb 6 webp w 673",
-          "f 2fcdn iwanbanaran com 2f2025 2f10 2fscoopy kuromi indonesia iwb 59 webp w 1022",
-          "f 2fcdn iwanbanaran com 2f2025 2f10 2fscoopy kuromi indonesia iwb 58 webp w 1022",
-          " iwanbanaran com 2f2025 2f10 2fscoopy kuromi indonesia iwb 64 300x400 webp w 300",
-          " iwanbanaran com 2f2025 2f10 2fscoopy kuromi indonesia iwb 68 299x420 webp w 299",
-          "dn iwanbanaran com 2f2025 2f10 2fscoopy kuromi indonesia iwb 22 80x60 webp w 200",
-          "dn iwanbanaran com 2f2025 2f10 2fscoopy kuromi indonesia iwb 26 80x60 webp w 200",
-          "dn iwanbanaran com 2f2025 2f10 2fscoopy kuromi indonesia iwb 41 80x60 webp w 200",
-          "dn iwanbanaran com 2f2025 2f10 2fscoopy kuromi indonesia iwb 42 80x60 webp w 200",
-          " iwanbanaran com 2f2025 2f10 2fscoopy kuromi indonesia iwb 43 300x400 webp w 300",
-          " iwanbanaran com 2f2025 2f10 2fscoopy kuromi indonesia iwb 44 300x400 webp w 300",
-          "dn iwanbanaran com 2f2025 2f10 2fscoopy kuromi indonesia iwb 30 80x60 webp w 200",
-          "dn iwanbanaran com 2f2025 2f10 2fscoopy kuromi indonesia iwb 39 80x60 webp w 200",
-          "dn iwanbanaran com 2f2025 2f10 2fscoopy kuromi indonesia iwb 38 80x60 webp w 200",
-          " iwanbanaran com 2f2025 2f10 2fscoopy kuromi indonesia iwb 37 300x400 webp w 300",
-          " iwanbanaran com 2f2025 2f10 2fscoopy kuromi indonesia iwb 66 299x420 webp w 299",
-          " iwanbanaran com 2f2025 2f10 2fscoopy kuromi indonesia iwb 46 298x420 webp w 298",
-          "n iwanbanaran com 2f2025 2f10 2fscoopy kuromi indonesia iwb 2 300x200 webp w 300"
+          "webp url https 3a 2f 2fcdn iwanbanaran com 2f2025 2f11 2fnew scoopy6 webp w 1445",
+          "webp url https 3a 2f 2fcdn iwanbanaran com 2f2025 2f11 2fnew scoopy1 webp w 1220",
+          "webp url https 3a 2f 2fcdn iwanbanaran com 2f2025 2f11 2fnew scoopy2 webp w 1445",
+          "webp url https 3a 2f 2fcdn iwanbanaran com 2f2025 2f11 2fnew scoopy8 webp w 1445",
+          "webp url https 3a 2f 2fcdn iwanbanaran com 2f2025 2f11 2fnew scoopy3 webp w 1426",
+          "webp url https 3a 2f 2fcdn iwanbanaran com 2f2025 2f11 2fnew scoopy4 webp w 1445"
         ],
-        "title": "Breaking ! AHM Rilis New Scoopy Kuromi….Waah lucu puolll",
-        "date": "2025-10-10T00:00:00",
+        "title": "Breaking ! Honda Resmi rilis new Scoopy 2026… — Makin juozzzz",
+        "date": "2025-11-13T00:00:00",
         "source": "artikel"
       },
       "title": "Warna baru Honda Scoopy Rilis hari ini . . . Stylish Brownnya Retro Banget !",
@@ -238,40 +375,7 @@
         ],
         "source": "Iwan Banaran"
       },
-      "prev_detail": {
-        "url": "https://iwanbanaran.com/news/breaking-ahm-rilis-new-crf250-rally-2025-edian-makin-sangarrr",
-        "intro": "Cakkk…PT Astra Honda Motor (AHM) menghadirkan motor Adventure Tourer yakni New CRF250 RALLY dan New CRF250L dengan penyematan desain dan fitur baru. Perubahan terbaru ini memberikan sensasi kesenangan berkendara yang semakin sempurna bagi para pecinta motor petualang untuk menaklukkan berbagai kondisi jalan, on road maupun off road…",
-        "variants": [
-          {
-            "name": "Semua tipe",
-            "price": 96539000.0,
-            "colors": [
-              {
-                "name": "Extreme Red",
-                "new": true,
-                "image": null
-              }
-            ],
-            "notes": []
-          }
-        ],
-        "spec_table": {},
-        "loose_colors": [],
-        "n_images": 8,
-        "image_keys": [
-          "l https 3a 2f 2fcdn iwanbanaran com 2f2025 2f06 2fhonda crf250 rally3 webp w 860",
-          " https 3a 2f 2fcdn iwanbanaran com 2f2025 2f06 2fhonda crf250 rally2 webp w 1398",
-          "iklan iwanbanaran 728x174p iwb webp",
-          " https 3a 2f 2fcdn iwanbanaran com 2f2025 2f06 2fhonda crf250 rally1 webp w 1488",
-          " https 3a 2f 2fcdn iwanbanaran com 2f2025 2f06 2fhonda crf250 rally5 webp w 1600",
-          "3a 2f 2fcdn iwanbanaran com 2f2025 2f06 2fhonda crf250 rally7 scaled webp w 1600",
-          " https 3a 2f 2fcdn iwanbanaran com 2f2025 2f06 2fhonda crf250 rally4 webp w 1456",
-          " https 3a 2f 2fcdn iwanbanaran com 2f2025 2f06 2fhonda crf250 rally6 webp w 1600"
-        ],
-        "title": "Breaking ! AHM Rilis New CRF250 RALLY 2025….edian Makin Sangarrr",
-        "date": "2025-06-17T00:00:00",
-        "source": "artikel"
-      },
+      "prev_detail": null,
       "title": "Sah! Harga Honda CRF250 Series Resmi Tembus Rp 100 Juta! AHM Ungkap Penyebabnya cak…",
       "previous_release": null
     },
@@ -1209,9 +1313,9 @@
           "Tinggi Tempat Duduk": "770 mm",
           "Berat Isi": "135 Kg (",
           "Kapasitas Tangki Bensin": "7.1 L",
-          "Tipe Busi": "NGK/CPR8EA-9",
           "Sistem Pengapian": "TCI",
-          "Tipe Battery": "YTZ6V/YTZ7V"
+          "Tipe Battery": "YTZ6V/YTZ7V",
+          "Tipe Busi": "NGK/CPR8EA-9"
         },
         "date": "2026-11-13",
         "source": "official"
@@ -1315,65 +1419,59 @@
         "source": "Iwan Banaran"
       },
       "prev_detail": {
-        "url": "https://iwanbanaran.com/news/breaking-ahm-rilis-new-vario-160-versi-2024-matic-terkencang-unjuk-gigi",
-        "intro": "Cakkk…Mengawali tahun 2024, PT Astra Honda Motor (AHM) meluncurkan Honda Vario 160 yang kini tampil semakin segar dan sporty. Skutik berperforma tinggi itu mendapatkan pilihan warna premium terbaru dan desain striping yang atraktif.",
+        "url": "https://iwanbanaran.com/news/suzuki-unjuk-giginew-gsx-8s-2026-lahir-makin-gahar",
+        "intro": "Cakkk…Suzuki Motor Corporation resmi memperkenalkan penyegaran untuk lini naked sport andalannya, GSX-8S model 2026. Motor yang dikenal sebagai “Street Fighter” masa depan ini hadir dengan skema warna baru yang lebih agresif serta penyesuaian teknis untuk menjawab regulasi emisi global yang semakin ketat.",
         "variants": [
           {
             "name": "Semua tipe",
             "price": null,
             "colors": [
               {
-                "name": "Active Matte Red",
+                "name": "Hitam",
                 "new": null,
-                "image": "https://iwanbanaran.com/api/proxy/image/9e6cf7ee9102f715.webp?url=https%3A%2F%2Fcdn.iwanbanaran.com%2F2024%2F01%2FVario-160-Active-Matte-Blue-axs--575x420.jpg&w=575"
-              },
-              {
-                "name": "Active Matte Black",
-                "new": null,
-                "image": "https://iwanbanaran.com/api/proxy/image/4ff8f9cfce4ccfa2.webp?url=https%3A%2F%2Fcdn.iwanbanaran.com%2F2024%2F01%2FVario-160-Active-Matte-Blue-axxs--80x60.jpg&w=200"
-              },
-              {
-                "name": "Active Matte Blue",
-                "new": null,
-                "image": "https://iwanbanaran.com/api/proxy/image/b2a858a5fc73a2db.webp?url=https%3A%2F%2Fcdn.iwanbanaran.com%2F2024%2F01%2FVario-160-Active-Matte-Blue-as-.jpg&w=1137"
-              },
-              {
-                "name": "Grande Matte Blue",
-                "new": null,
-                "image": "https://iwanbanaran.com/api/proxy/image/98b88933f04f9240.webp?url=https%3A%2F%2Fcdn.iwanbanaran.com%2F2024%2F01%2FVario-160-Grande-Matte-Blue-ssx-.jpg&w=860"
-              },
-              {
-                "name": "Grande Matte White",
-                "new": false,
-                "image": "https://iwanbanaran.com/api/proxy/image/da003673d847cb95.webp?url=https%3A%2F%2Fcdn.iwanbanaran.com%2F2024%2F01%2FVario-160-Grande-Matte-Blue-ssx--663x420.jpg&w=663"
-              },
-              {
-                "name": "Grande Matte Black",
-                "new": false,
-                "image": "https://iwanbanaran.com/api/proxy/image/45e144d41ad8779d.webp?url=https%3A%2F%2Fcdn.iwanbanaran.com%2F2024%2F01%2FVario-160-Grande-Matte-Blue-sssx-.jpg&w=1000"
+                "image": null
               }
             ],
             "notes": []
+          },
+          {
+            "name": "Glass Sparkle",
+            "price": null,
+            "colors": [
+              {
+                "name": "Glass Sparkle Black",
+                "new": null,
+                "image": null
+              },
+              {
+                "name": "Triton Blue Metallic",
+                "new": null,
+                "image": null
+              },
+              {
+                "name": "Matte Black Metallic",
+                "new": null,
+                "image": null
+              }
+            ],
+            "notes": [
+              "Selain warna merah, Suzuki tetap mempertahankan warna kebanggaannya melalui kombinasi Glass Sparkle Black / Triton Blue Metallic. Namun, bagi pecinta tampilan minimalis, hadir pula varian Glass Sparkle Black / Matte Black Metallic No.2. Berbeda dengan versi tahun lalu yang menggunakan velg merah, ve"
+            ]
           }
         ],
         "spec_table": {},
         "loose_colors": [],
-        "n_images": 11,
+        "n_images": 6,
         "image_keys": [
-          "2f 2fcdn iwanbanaran com 2f2024 2f01 2fvario 160 grande matte blue ssx jpg w 860",
+          "15e webp url https 3a 2f 2fcdn iwanbanaran com 2f2026 2f04 2fimg 7983 webp w 860",
           "iklan iwanbanaran 728x174p iwb webp",
-          "2f 2fcdn iwanbanaran com 2f2024 2f01 2fvario 160 grande matte blue ss jpg w 1600",
-          " 2fcdn iwanbanaran com 2f2024 2f01 2fvario 160 grande matte blue sssx jpg w 1000",
-          "ps 3a 2f 2fcdn iwanbanaran com 2f2024 2f01 2fnew vario 160 2024 jpg 1 jpg w 1500",
-          "2f 2fcdn iwanbanaran com 2f2024 2f01 2fvario 160 active matte blue as jpg w 1137",
-          "fcdn iwanbanaran com 2f2024 2f01 2fvario 160 active matte blue a 80x60 jpg w 200",
-          " iwanbanaran com 2f2024 2f01 2fvario 160 grande matte blue ssx 663x420 jpg w 663",
-          "n iwanbanaran com 2f2024 2f01 2fvario 160 active matte blue axxs 80x60 jpg w 200",
-          " iwanbanaran com 2f2024 2f01 2fvario 160 active matte blue axs 575x420 jpg w 575",
-          " 2f 2fcdn iwanbanaran com 2f2024 2f01 2fnew vario 160 2024 x15 418x420 jpg w 418"
+          "19 webp url https 3a 2f 2fcdn iwanbanaran com 2f2026 2f04 2fimg 7982 webp w 1280",
+          "68 webp url https 3a 2f 2fcdn iwanbanaran com 2f2026 2f04 2fimg 8001 webp w 1280",
+          "00 webp url https 3a 2f 2fcdn iwanbanaran com 2f2026 2f04 2fimg 7999 webp w 1280",
+          "3f webp url https 3a 2f 2fcdn iwanbanaran com 2f2026 2f04 2fimg 7998 webp w 1280"
         ],
-        "title": "Breaking ! AHM rilis New Vario 160 versi 2024….matic terkencang unjuk gigi",
-        "date": "2024-01-10T00:00:00",
+        "title": "Suzuki Unjuk Gigi…New GSX-8S 2026 Lahir Makin Gahar",
+        "date": "2026-04-09T00:00:00",
         "source": "artikel"
       },
       "title": "Suzuki Unjuk Gigi…Rilis Suzuki SV-7S versi 2027, sasis ala Ducati Monster !!",
