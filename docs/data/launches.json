@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T07:10:10",
+  "updated_at": "2026-12-02T14:10:48",
   "launches": [
     {
       "id": "cd0f389ac2b2",
@@ -81,7 +81,63 @@
         ],
         "source": "Iwan Banaran"
       },
-      "prev_detail": null,
+      "prev_detail": {
+        "url": "https://iwanbanaran.com/news/breaking-ahm-rilis-new-gold-wing-versi-special-edition-harga-11-milyar",
+        "intro": "Cakkk….PT Astra Honda Motor (AHM) memasarkan Honda Gold Wing edisi spesial perayaan 50 tahun di Indonesia. Hadir sejak tahun 1975 secara global sebagai partner berkendara bagi pecinta sepeda motor cruiser Honda, model premium flagship big bike Honda di dunia ini memiliki desain spesial yang membuat tampilannya semakin mewah dan canggih.",
+        "variants": [
+          {
+            "name": "Premium",
+            "price": null,
+            "colors": [
+              {
+                "name": "Gold",
+                "new": null,
+                "image": null
+              }
+            ],
+            "notes": []
+          },
+          {
+            "name": "C",
+            "price": null,
+            "colors": [
+              {
+                "name": "Gold",
+                "new": null,
+                "image": "https://iwanbanaran.com/api/proxy/image/e1eda42be2281a9d.webp?url=https%3A%2F%2Fcdn.iwanbanaran.com%2F2025%2F05%2FAHM_01-2.webp&w=860"
+              },
+              {
+                "name": "Bordeaux Red Metallic",
+                "new": null,
+                "image": null
+              }
+            ],
+            "notes": [
+              "Fitur canggih dan melimpah menjadi ciri khas sepeda motor ini, yang sesuai dengan keinginan penggunanya. Terkoneksi dengan menggunakan Apple CarPlay dan juga Android Auto, memberi kenyamanan optimal selama perjalanan menggunakan Honda Gold Wing. Dua slot USB Type C pada top box memastikan pengguna t"
+            ]
+          }
+        ],
+        "spec_table": {},
+        "loose_colors": [],
+        "n_images": 12,
+        "image_keys": [
+          "a9d webp url https 3a 2f 2fcdn iwanbanaran com 2f2025 2f05 2fahm 01 2 webp w 860",
+          "iklan iwanbanaran 728x174p iwb webp",
+          "2025 2f05 2f2025 gl1800 location goldwing tour red features 0005 s 2 webp w 1300",
+          "2f2025 2f05 2f2025 gl1800 location goldwing tour red features 0002 s webp w 1300",
+          "aran com 2f2025 2f05 2f2025 gl1800 location goldwing tour red 0024 l webp w 1149",
+          "1596 webp url https 3a 2f 2fcdn iwanbanaran com 2f2025 2f05 2fahm 04 webp w 1300",
+          "3928 webp url https 3a 2f 2fcdn iwanbanaran com 2f2025 2f05 2fahm 05 webp w 1300",
+          "aran com 2f2025 2f05 2f2025 gl1800 location goldwing tour red 0004 s webp w 1300",
+          "aran com 2f2025 2f05 2f2025 gl1800 location goldwing tour red 0002 s webp w 1300",
+          "7e82 webp url https 3a 2f 2fcdn iwanbanaran com 2f2025 2f05 2fahm 01 webp w 1300",
+          "aran com 2f2025 2f05 2f2025 gl1800 location goldwing tour red 0014 s webp w 1300",
+          "an com 2f2025 2f05 2f2025 gl1800 location goldwing tour red 0011 s 1 webp w 1300"
+        ],
+        "title": "Breaking ! AHM Rilis new Gold Wing versi Special Edition…harga 1,1 Milyar",
+        "date": "2025-05-21T00:00:00",
+        "source": "artikel"
+      },
       "title": "Breaking !! AHM Rilis New Gold Wing 2027….jadi Makin Mewahhhh !!",
       "previous_release": null
     },
@@ -375,7 +431,40 @@
         ],
         "source": "Iwan Banaran"
       },
-      "prev_detail": null,
+      "prev_detail": {
+        "url": "https://iwanbanaran.com/news/breaking-ahm-rilis-new-crf250-rally-2025-edian-makin-sangarrr",
+        "intro": "Cakkk…PT Astra Honda Motor (AHM) menghadirkan motor Adventure Tourer yakni New CRF250 RALLY dan New CRF250L dengan penyematan desain dan fitur baru. Perubahan terbaru ini memberikan sensasi kesenangan berkendara yang semakin sempurna bagi para pecinta motor petualang untuk menaklukkan berbagai kondisi jalan, on road maupun off road…",
+        "variants": [
+          {
+            "name": "Semua tipe",
+            "price": 96539000.0,
+            "colors": [
+              {
+                "name": "Extreme Red",
+                "new": true,
+                "image": null
+              }
+            ],
+            "notes": []
+          }
+        ],
+        "spec_table": {},
+        "loose_colors": [],
+        "n_images": 8,
+        "image_keys": [
+          "l https 3a 2f 2fcdn iwanbanaran com 2f2025 2f06 2fhonda crf250 rally3 webp w 860",
+          " https 3a 2f 2fcdn iwanbanaran com 2f2025 2f06 2fhonda crf250 rally2 webp w 1398",
+          "iklan iwanbanaran 728x174p iwb webp",
+          " https 3a 2f 2fcdn iwanbanaran com 2f2025 2f06 2fhonda crf250 rally1 webp w 1488",
+          " https 3a 2f 2fcdn iwanbanaran com 2f2025 2f06 2fhonda crf250 rally5 webp w 1600",
+          "3a 2f 2fcdn iwanbanaran com 2f2025 2f06 2fhonda crf250 rally7 scaled webp w 1600",
+          " https 3a 2f 2fcdn iwanbanaran com 2f2025 2f06 2fhonda crf250 rally4 webp w 1456",
+          " https 3a 2f 2fcdn iwanbanaran com 2f2025 2f06 2fhonda crf250 rally6 webp w 1600"
+        ],
+        "title": "Breaking ! AHM Rilis New CRF250 RALLY 2025….edian Makin Sangarrr",
+        "date": "2025-06-17T00:00:00",
+        "source": "artikel"
+      },
       "title": "Sah! Harga Honda CRF250 Series Resmi Tembus Rp 100 Juta! AHM Ungkap Penyebabnya cak…",
       "previous_release": null
     },
@@ -410,7 +499,27 @@
       ],
       "image": "https://cdn.tmcblog.com/2026/11/Grand-Filano-Hybrid-x-Von-Dutch-Collaboration_5.avif",
       "highlight": false,
-      "detail": null,
+      "detail": {
+        "url": "https://tmcblog.com/2026/11/22/yamaha-grand-filano-hybrid-x-von-dutch-hadir-di-imos-2026-usung-konsep-american-hot-rod/?utm_source=rss&utm_medium=rss&utm_campaign=yamaha-grand-filano-hybrid-x-von-dutch-hadir-di-imos-2026-usung-konsep-american-hot-rod",
+        "intro": "Dunia skuter matik Tanah Air kembali diramaikan dengan langkah segar dari Yamaha Indonesia. Memanfaatkan momentum gelaran Indonesia Motorcycle Show (IMOS) 2026 yang berlangsung pada 20–29 November 2026, PT Yamaha Indonesia Motor Manufacturing (YIMM) resmi memperkenalkan proyek kolaborasi lintas budaya antara Yamaha Grand Filano Hybrid dengan brand lifestyle apparel legendaris asal Amerika Serikat, Von Dutch .",
+        "variants": [
+          {
+            "name": "Semua tipe",
+            "price": 37000000.0,
+            "colors": [],
+            "notes": []
+          }
+        ],
+        "spec_table": {},
+        "loose_colors": [],
+        "n_images": 3,
+        "image_keys": [
+          "tch collaboration 5 grand filano hybrid x von dutch collaboration 5 696x385 avif",
+          "grand filano hybrid x von dutch collaboration 5 avif",
+          "grand filano hybrid x von dutch collaboration 8 avif"
+        ],
+        "source": "TMC Blog"
+      },
       "prev_detail": {
         "name": "Yamaha Grand Filano",
         "url": "https://www.yamaha-motor.co.id/product/grand-filano/",
@@ -875,7 +984,7 @@
         "loose_colors": [],
         "n_images": 8,
         "image_keys": [
-          "tmc ads 440x110p tmc jpg webp",
+          "17951687641068 17951687641068 696x385 avif",
           "17951687591367 avif",
           "17951687641068 avif",
           "17951687762940 avif",
@@ -1313,9 +1422,9 @@
           "Tinggi Tempat Duduk": "770 mm",
           "Berat Isi": "135 Kg (",
           "Kapasitas Tangki Bensin": "7.1 L",
+          "Tipe Busi": "NGK/CPR8EA-9",
           "Sistem Pengapian": "TCI",
-          "Tipe Battery": "YTZ6V/YTZ7V",
-          "Tipe Busi": "NGK/CPR8EA-9"
+          "Tipe Battery": "YTZ6V/YTZ7V"
         },
         "date": "2026-11-13",
         "source": "official"
@@ -1354,18 +1463,19 @@
       },
       "compare": [
         "Secara kasat mata, tongkrongan SV-7S ini memang ora jauh beda dibanding SV650.",
-        "Tapi kalau dipelototi lebih detail, Suzuki ternyata sudah memberikan sentuhan pembaruan di beberapa titik: Lampu depan kini sudah mengadopsi teknologi LED , nggak lagi bohlam konvensional.",
+        "Tapi kalau dipelototi lebih detail, Suzuki ternyata sudah memberikan sentuhan pembaruan di beberapa titik: Advertisement Lampu depan kini sudah mengadopsi teknologi LED , nggak lagi bohlam konvensional.",
+        "Lampu depan kini sudah mengadopsi teknologi LED , nggak lagi bohlam konvensional.",
         "Oh iya, sebagai tambahan informasi, platform mesin V-Twin ini juga dikembangkan Suzuki ke segmen sport touring / adventure lewat sosok Suzuki SV-7GX yang turut melantai di EICMA."
       ],
       "articles": [
         {
-          "title": "Suzuki Unjuk Gigi…Rilis Suzuki SV-7S versi 2027, sasis ala Ducati Monster !!",
+          "title": "Suzuki Unjuk Gigi…Rilis Suzuki SV-7S versi 2027, sasis ala Ducati Monster",
           "url": "https://iwanbanaran.com/news/suzuki-unjuk-gigi-rilis-suzuki-sv-7s-versi-2027-sasis-ala-ducati-monster",
           "source": "Iwan Banaran",
           "published": "2026-11-20T06:45:27+07:00"
         }
       ],
-      "image": "https://cdn.iwanbanaran.com/2026/11/suzuki-sv7s-2027-15.webp",
+      "image": "https://iwanbanaran.com/api/og/suzuki-unjuk-gigi-rilis-suzuki-sv-7s-versi-2027-sasis-ala-ducati-monster",
       "highlight": false,
       "detail": {
         "url": "https://iwanbanaran.com/news/suzuki-unjuk-gigi-rilis-suzuki-sv-7s-versi-2027-sasis-ala-ducati-monster",
@@ -1474,7 +1584,7 @@
         "date": "2026-04-09T00:00:00",
         "source": "artikel"
       },
-      "title": "Suzuki Unjuk Gigi…Rilis Suzuki SV-7S versi 2027, sasis ala Ducati Monster !!",
+      "title": "Suzuki Unjuk Gigi…Rilis Suzuki SV-7S versi 2027, sasis ala Ducati Monster",
       "previous_release": null
     },
     {
