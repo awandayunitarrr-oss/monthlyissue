@@ -3,22 +3,98 @@
   "label": "1 – 15 Desember 2026",
   "start": "2026-12-01",
   "end": "2026-12-15",
-  "generated_at": "2026-12-02T21:06:12+07:00",
+  "generated_at": "2026-12-04T01:10:01+07:00",
   "sources": {
     "Iwan Banaran": {
-      "count": 8,
-      "method": "feed+listing"
+      "count": 10,
+      "method": "feed"
     },
     "Pertamax7": {
       "count": 0,
       "method": null
     },
     "TMC Blog": {
-      "count": 6,
+      "count": 10,
       "method": "feed"
     }
   },
   "articles": [
+    {
+      "id": "4311ad58dd93",
+      "title": "Ducati tergoncang…Marquez pensiun, para sponsor Hengkang ?!",
+      "url": "https://iwanbanaran.com/news/ducati-tergoncang-marquez-pensiun-para-sponsor-hengkang",
+      "source": "Iwan Banaran",
+      "published": "2026-12-03T07:00:07+07:00",
+      "summary": "Iwanbanaran.com – Cakkk….efek domino dari keputusan pensiun mendadak Marc Marquez ternyata benar-benar menghantam jantung pabrikan Borgo Panigale! Bukan cuma bikin pusing tujuh keliling soal siapa pengganti kursi pembalap musim 2027, hengkangnya sang juara dunia 10 kali ini kini mulai menggoyang dapur finansial Ducati Lenovo Team .",
+      "points": [
+        "Efek domino dari keputusan pensiun mendadak Marc Marquez ternyata benar-benar menghantam jantung pabrikan Borgo Panigale.",
+        "Dalam wawancara blak-blakannya bersama Sky Italia, Grassilli tidak menampik bahwa kotak masuk email manajemen Ducati langsung dibanjiri pesan bernada kaget sekaligus khawatir dari para mitra komersial begitu pengumuman pensiun Marquez pecah di Valencia.",
+        "Saat ini para sponsor besar Ducati memilih menahan diri sambil menunggu kepastian siapa tandem resmi Pedro Acosta untuk musim 2027 mendatang.",
+        "Grassilli membocorkan bahwa manajemen Ducati baru diberi tahu secara langsung oleh Marquez pada Kamis malam sebelum seri pamungkas Valencia dimulai, lalu diumumkan ke publik pada Jumat pagi menjelang FP1."
+      ],
+      "summary_by": "auto",
+      "image": "https://cdn.iwanbanaran.com/2026/01/marc.webp",
+      "brands": [
+        "Ducati"
+      ],
+      "countries": [
+        "Italia",
+        "Spanyol"
+      ],
+      "categories": [
+        "Racing & Motorsport"
+      ]
+    },
+    {
+      "id": "2afc09e57b6a",
+      "title": "Ducati Lagi Mumet : Sponsor Minta Re-Negosiasi Kontrak Pasca kehilangan Marc Marquez",
+      "url": "https://tmcblog.com/2026/12/03/ducati-lagi-mumet-sponsor-minta-re-negosiasi-kontrak-pasca-kehilangan-marc-marquez/?utm_source=rss&utm_medium=rss&utm_campaign=ducati-lagi-mumet-sponsor-minta-re-negosiasi-kontrak-pasca-kehilangan-marc-marquez",
+      "source": "TMC Blog",
+      "published": "2026-12-03T00:01:22+07:00",
+      "summary": "TMCBLOG.com – Bro sekalian, menyambung kabar panas yang beredar di paddock MotoGP usai pengumuman pensiunnya Marc Marquez di Valencia, ternyata efek dominonya tidak hanya terasa di atas lintasan balap saja. Dari laporan yang dilansir oleh Paddock GP, Ducati kini mulai merasakan dampak finansialnya secara langsung setelah sejumlah sponsor dikabarkan mulai meminta renegosiasi kontrak. Direktur Olahraga, Pemasaran, dan Komunikasi Ducati, Mauro Grassilli , berbicara kepada Sky Sport Italia mengakui bahwa kekhawatiran dan permintaan membuka kembali pembicaraan komersial sudah mulai masuk.",
+      "points": [
+        "Sekalian, menyambung kabar panas yang beredar di paddock MotoGP usai pengumuman pensiunnya Marc Marquez di Valencia, ternyata efek dominonya tidak hanya terasa di atas lintasan balap saja.",
+        "Dari laporan yang dilansir oleh Paddock GP, Ducati kini mulai merasakan dampak finansialnya secara langsung setelah sejumlah sponsor dikabarkan mulai meminta renegosiasi kontrak.",
+        "Upaya Menjaga Kedekatan & Potensi Red Bull Di sisi lain, Ducati tampak tidak ingin kehilangan jejak Marquez begitu saja setelah gantung helm.",
+        "Tiga PR Besar Borgo Panigale & Catatan untuk Kejuaraan Secara garis besar, Ducati kini menghadapi tiga tantangan sekaligus: Mencari pengganti Marquez yang punya kredibilitas kompetitif di lintasan."
+      ],
+      "summary_by": "auto",
+      "image": "https://cdn.tmcblog.com/2026/11/marc-3.avif",
+      "brands": [
+        "Ducati"
+      ],
+      "countries": [
+        "Italia",
+        "Spanyol"
+      ],
+      "categories": [
+        "Racing & Motorsport"
+      ]
+    },
+    {
+      "id": "2f802c794b80",
+      "title": "Makin Nggak Waras !! Rossi Larang Tim dan Pembalap Kasih Selamat ke Marquez !!",
+      "url": "https://iwanbanaran.com/news/makin-nggak-waras-rossi-larang-tim-dan-pembalap-kasih-selamat-ke-marquez",
+      "source": "Iwan Banaran",
+      "published": "2026-12-02T20:44:16+07:00",
+      "summary": "Iwanbanaran.com – Cakkk… Jagad MotoGP kembali memanas setelah mencuatnya cerita mengejutkan yang diungkapkan oleh Óscar Haro saat menjadi bintang tamu di podcast milik Nico Abad. Dalam obrolan tersebut, mantan direktur olahraga sekaligus manajer di paddock MotoGP ini membeberkan kisah di balik layar yang terjadi pada Sabtu malam di restoran La Orza de Ángel, Chiva, Valencia tepat pada akhir pekan seri penutup musim di Sirkuit Ricardo Tormo saat momen perpisahan/pensiun Marc Márquez dari MotoGP…!! Cerita ini langsung menyedot perhatian pembaca dan ramai diperbincangkan di berbagai media balap…",
+      "points": [
+        "Ia baru menyadari bahwa tidak ada satu pun pembalap dari kubu Valentino Rossi yang datang menghampiri untuk memberi selamat maupun mengucapkan selamat tinggal kepada Marc Márquez.",
+        "Kritik Keras Haro ke Valentino Rossi dan Manajemen VR46 Nada bicara Haro semakin tajam ketika ia mengomentari sikap Valentino Rossi, Uccio Salucci, hingga sosok tangan kanan Uccio asal Italia di manajemen tim.",
+        "Saya tidak tahu apa yang telah terjadi, karena sejak saya berada di paddock menangani seribu masalah sekaligus, saya tidak tahu bahwa ternyata tidak ada satu pun pembalap Valentino Rossi yang datang untuk memberi selamat dan mengucapkan selamat tinggal kepada Marc.",
+        "Sejauh ini kita masih menunggu Klarifikasi maupun respons resmi dari pihak Valentino Rossi, VR46, atau pembalap terkait yang menjadi bagian lain cerita ini."
+      ],
+      "summary_by": "auto",
+      "image": "https://cdn.iwanbanaran.com/2026/12/valentino-rossi-vr46-racing-te.webp",
+      "brands": [],
+      "countries": [
+        "Italia",
+        "Spanyol"
+      ],
+      "categories": [
+        "Racing & Motorsport"
+      ]
+    },
     {
       "id": "f43f8ddaf609",
       "title": "Mengintip Kekuatan MotoGP 2027 Pasca Test Valencia…Honda Bahaya !!",
@@ -70,8 +146,87 @@
         "Teknologi & Fitur",
         "Aftersales & Servis"
       ],
+      "highlight": true
+    },
+    {
+      "id": "13efaacc4428",
+      "title": "Pirelli Belum Berencana Hadirkan Ban Asimetrik di Era Baru MotoGP",
+      "url": "https://tmcblog.com/2026/12/02/pirelli-belum-berencana-hadirkan-ban-asimetrik-di-era-baru-motogp/?utm_source=rss&utm_medium=rss&utm_campaign=pirelli-belum-berencana-hadirkan-ban-asimetrik-di-era-baru-motogp",
+      "source": "TMC Blog",
+      "published": "2026-12-02T10:01:39+07:00",
+      "summary": "MCBLOG.com – Bro sekalian, memasuki era baru MotoGP di tahun 2027 dengan regulasi mesin 850cc sekaligus pergantian pemasok ban eksklusif ke Pirelli , ada satu hal teknis yang cukup menarik untuk kita cermati. Jajaran ban MotoGP baru dari Pirelli akan menghadirkan lima pilihan ban ‘DIABLO’ yang berbeda, baik untuk bagian depan maupun belakang. Akan tersedia tiga jenis kompon untuk ban slick (ban tanpa alur) depan dan belakang, ditambah dengan ban *intermediate* (untuk kondisi setengah basah) dan ban basah (wet).",
+      "points": [
+        "MCBLOG.com – Bro sekalian, memasuki era baru MotoGP di tahun 2027 dengan regulasi mesin 850cc sekaligus pergantian pemasok ban eksklusif ke Pirelli, ada satu hal teknis yang cukup menarik untuk kita cermati.",
+        "Jajaran ban MotoGP baru dari Pirelli akan menghadirkan lima pilihan ban ‘DIABLO’ yang berbeda, baik untuk bagian depan maupun belakang.",
+        "Terget Pirelli adalah berusaha mencakup 85-90% dari musim balap dengan lima pilihan ban depan dan lima pilihan ban belakang yang sama, meskipun spesifikasi untuk ban slick tipe soft, medium, atau hard mungkin akan disesuaikan untuk sirkuit-sirkuit tertentu.",
+        "Di tengah padatnya aktivitas Tes Valencia, Direktur Balap Motor Pirelli, Giorgio Barbier, mengonfirmasi bahwa pihaknya belum memiliki rencana untuk menghadirkan ban asimetrik bagi kelas MotoGP dalam waktu dekat."
+      ],
+      "summary_by": "auto",
+      "image": "https://cdn.tmcblog.com/2026/12/Pirelli-DIABLO-GP-tyre-range-5.avif",
+      "brands": [],
+      "countries": [
+        "Spanyol"
+      ],
+      "categories": [
+        "Racing & Motorsport",
+        "Aftersales & Servis",
+        "Regulasi & Kebijakan"
+      ]
+    },
+    {
+      "id": "58f4f5e1266f",
+      "title": "Analisis Pasar: Kenapa Dual Purpose 250 cc Masih Diminati Saat Sport Fairing & Naked 250 cc Tersendat?",
+      "url": "https://tmcblog.com/2026/12/02/analisis-pasar-kenapa-dual-purpose-250-cc-masih-diminati-saat-sport-fairing-naked-250-cc-tersendat/?utm_source=rss&utm_medium=rss&utm_campaign=analisis-pasar-kenapa-dual-purpose-250-cc-masih-diminati-saat-sport-fairing-naked-250-cc-tersendat",
+      "source": "TMC Blog",
+      "published": "2026-12-02T08:01:39+07:00",
+      "summary": "TMCBLOG.com – Bro sekalian, kalau kita membedah data makro penjualan sepeda motor nasional yang dirilis AISI dalam beberapa tahun terakhir hingga penghujung 2026 ini, angka total wholesales domestik memang terlihat sangat sehat—stabil dan Berpotensi tembus diatas 5,5 juta Unit di akhir Thaun. Namun, di balik angka agregat yang gemuk tersebut, terdapat pergeseran tektonik pada struktur pasar roda dua di Indonesia. Segmen skutik kini menguasai lebih dari 90-an% pangsa pasar nasional, sementara sisanya diperebutkan oleh segmen underbone (bebek) dan tipe sport .",
+      "points": [
+        "Kanibalisasi Internal oleh Skutik Maxi 250 cc Pasar sport naked dan full fairing 250 cc terjepit dari dua arah sekaligus.",
+        "Bagi mantan pengguna naked bike 250 cc yang dulunya mencari motor untuk komuter jarak menengah atau touring aspal jarak jauh, Skutik Maxi 250 cc menawarkan kepraktisan bagasi luas, perlindungan angin, transmisi otomatis yang bebas lelah di kemacetan, serta gengsi yang setara.",
+        "Faktor Analisis Sport Full Fairing & Naked 250 cc Dual Purpose / Adventure 250 cc Motivasi Pembelian Performa, top speed, estetika balap, gaya hidup urban.",
+        "Tersendatnya pasar sport full fairing dan naked 250 cc bukanlah tanda bahwa daya beli masyarakat di kelas menengah atas melemah, melainkan bukti bahwa uang konsumen sedang berpindah mencari fungsi dan pengalaman baru."
+      ],
+      "summary_by": "auto",
+      "image": "https://cdn.tmcblog.com/2026/12/504249_25YM_Honda_CRF300_Rally.avif",
+      "brands": [],
+      "countries": [
+        "Indonesia"
+      ],
+      "categories": [
+        "Penjualan & Pasar",
+        "Peluncuran Produk"
+      ],
       "highlight": true,
       "highlight_by": "auto"
+    },
+    {
+      "id": "87e5e0fd0ccc",
+      "title": "Fabio Quartararo dengan Honda RC214V Tercepat Tes Valencia MotoGP 2027",
+      "url": "https://tmcblog.com/2026/12/02/fabio-quartararo-dengan-honda-rc214v-tercepat-tes-valencia-motogp-2027/?utm_source=rss&utm_medium=rss&utm_campaign=fabio-quartararo-dengan-honda-rc214v-tercepat-tes-valencia-motogp-2027",
+      "source": "TMC Blog",
+      "published": "2026-12-02T05:32:45+07:00",
+      "summary": "TMCBLOG.com – Bro sekalian, lembaran sejarah baru kelas para raja resmi dibuka hari Selasa (1/12/2026) kemarin di Sirkuit Ricardo Tormo, Valencia. Setelah melewati hari yang penuh dengan perpindahan mengejutkan, perpisahan emosional, hingga kehadiran wajah-wajah baru di atas mesin regulasi anyar 850cc dan ban Pirelli , sesi tes pasca-musim ini langsung menyajikan drama yang sangat menarik untuk kita bedah satu per satu.",
+      "points": [
+        "Setelah melewati hari yang penuh dengan perpindahan mengejutkan, perpisahan emosional, hingga kehadiran wajah-wajah baru di atas mesin regulasi anyar 850cc dan ban Pirelli, sesi tes pasca-musim ini langsung menyajikan drama yang sangat menarik untuk kita bedah satu per satu.",
+        "Tak lain dan tak bukan adalah Fabio Quartararo (Honda HRC Castrol).",
+        "Honda HRC Castrol Salah satu cerita terbesar jelang musim 2027 dan pada tes kali ini tentu saja adalah kepindahan Fabio Quartararo ke Honda HRC Castrol.",
+        "Johann Zarco (God55 Castrol Honda LCR) tampil konsisten dan tak menunjukkan tanda-tanda melambat saat beradaptasi dengan RC214V 850cc."
+      ],
+      "summary_by": "auto",
+      "image": "https://cdn.tmcblog.com/2026/12/Honda-RC214V-5-goldgoose.avif",
+      "brands": [
+        "Honda"
+      ],
+      "countries": [
+        "Spanyol",
+        "Indonesia",
+        "Italia"
+      ],
+      "categories": [
+        "Racing & Motorsport",
+        "Peluncuran Produk",
+        "Regulasi & Kebijakan"
+      ]
     },
     {
       "id": "025ba9c1c3c8",
@@ -100,8 +255,7 @@
         "Peluncuran Produk",
         "Racing & Motorsport"
       ],
-      "highlight": true,
-      "highlight_by": "auto"
+      "highlight": true
     },
     {
       "id": "d4edacd2e683",
@@ -130,8 +284,7 @@
         "Harga & Promo",
         "Event & Komunitas"
       ],
-      "highlight": true,
-      "highlight_by": "auto"
+      "highlight": true
     },
     {
       "id": "e125b751ad12",
@@ -391,7 +544,7 @@
           "Nah, sekarang kita masuk ke sektor yang menjadi salah satu daya tarik utama Gold Wing cak.",
           "Honda juga menyediakan bagasi tambahan di kedua sisi dengan kapasitas total 60 liter."
         ],
-        "analyzed_at": "2026-12-02T14:06:12",
+        "analyzed_at": "2026-12-03T18:10:01",
         "full": true,
         "detail": {
           "url": "https://iwanbanaran.com/news/breaking-ahm-rilis-new-gold-wing-2027-jadi-makin-mewahhhh",
@@ -525,7 +678,7 @@
         "compare": [
           "Kami berharap, sentuhan baru ini semakin memperkuat daya tarik Honda Gold Wing dan melengkapi pengalaman berkendara bagi para pecinta big bike premium Honda,” ungkap Octavianus Dwi, sembari mengingatkan bahwa Honda Gold Wing telah menemani para pecinta touring jarak jauh selama 51 tahun."
         ],
-        "analyzed_at": "2026-12-02T14:06:12",
+        "analyzed_at": "2026-12-03T18:10:01",
         "full": true,
         "detail": {
           "url": "https://tmcblog.com/2026/12/01/ahm-hadirkan-penyegaran-warna-baru-honda-gold-wing-2026-makin-mewah-dengan-candy-ardent-red/?utm_source=rss&utm_medium=rss&utm_campaign=ahm-hadirkan-penyegaran-warna-baru-honda-gold-wing-2026-makin-mewah-dengan-candy-ardent-red",
