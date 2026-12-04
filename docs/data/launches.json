@@ -1,6 +1,427 @@
 {
-  "updated_at": "2026-12-03T18:11:37",
+  "updated_at": "2026-12-04T23:17:37",
   "launches": [
+    {
+      "id": "95750419b8f8",
+      "date": "2026-12-05T05:20:33+07:00",
+      "brand": "Yamaha",
+      "model": "Yamaha Mio M3 125",
+      "key": "yamaha|miom3125",
+      "ev": false,
+      "specs": {
+        "price": 18905000.0,
+        "engine": "125 cc",
+        "power": null,
+        "torque": null
+      },
+      "previous_from_article": {
+        "price": null,
+        "price_delta": null
+      },
+      "compare": [
+        "Mio M3 masih mengandalkan mesin 125cc SOHC berpendingin udara dengan teknologi Blue Core yang memang sudah teruji keiritan dan kepraktisannya untuk komuter harian di perkotaan.",
+        "Menurut Rifki Maulana selaku Manager Public Relations, YRA & Community PT YIMM, penyegaran kali ini bukan sekadar mengganti warna dasar bodi, melainkan meracik kombinasi grafis dan aksen warna baru agar lebih relevan dengan selera anak muda saat ini.",
+        "Satu hal yang patut dicatat dari penyegaran kali ini adalah detail grafisnya yang kini ikut menjangkau area spakbor depan ( front fender ), menyesuaikan tema warna masing-masing varian.",
+        "Sementara itu, dari sektor dapur pacu maupun dimensi sasis, tidak ada perubahan yang dilakukan oleh Yamaha."
+      ],
+      "articles": [
+        {
+          "title": "Usung tema Gaming & Sporty, Yamaha Indonesia Rilis Warna baru Mio M3 125",
+          "url": "https://tmcblog.com/2026/12/05/usung-tema-gaming-sporty-yamaha-indonesia-rilis-warna-baru-mio-m3-125/?utm_source=rss&utm_medium=rss&utm_campaign=usung-tema-gaming-sporty-yamaha-indonesia-rilis-warna-baru-mio-m3-125",
+          "source": "TMC Blog",
+          "published": "2026-12-05T05:20:33+07:00"
+        }
+      ],
+      "image": "https://cdn.tmcblog.com/2026/12/New-Colour-Mio-M3-2026_2.avif",
+      "highlight": false,
+      "detail": {
+        "url": "https://tmcblog.com/2026/12/05/usung-tema-gaming-sporty-yamaha-indonesia-rilis-warna-baru-mio-m3-125/?utm_source=rss&utm_medium=rss&utm_campaign=usung-tema-gaming-sporty-yamaha-indonesia-rilis-warna-baru-mio-m3-125",
+        "intro": "Memasuki penghujung tahun 2026 ini, PT Yamaha Indonesia Motor Manufacturing (YIMM) kembali melakukan penyegaran ringan ( minor change berupa pilihan warna baru/striping) untuk salah satu line-up skutik entry level legendaris mereka, yakni Yamaha Mio M3 125 .",
+        "variants": [
+          {
+            "name": "Sporty",
+            "price": null,
+            "colors": [
+              {
+                "name": "Orange Blue",
+                "new": true,
+                "image": "https://cdn.tmcblog.com/2026/12/New-Colour-Mio-M3-2026_Orange-Blue.avif"
+              },
+              {
+                "name": "Grey",
+                "new": true,
+                "image": null
+              },
+              {
+                "name": "Black",
+                "new": true,
+                "image": "https://cdn.tmcblog.com/2026/12/New-Colour-Mio-M3-2026_Black.avif"
+              }
+            ],
+            "notes": [
+              "Kalau kita perhatikan, pergerakan Yamaha di segmen skutik 125 cc memang cukup konsisten mempertahankan eksistensi Mio M3 sebagai opsi motor harian yang praktis dan terjangkau. Nah, untuk edisi akhir tahun 2026 ini, Yamaha menyematkan 4 pilihan warna dan grafis baru yang diklaim mengusung tema Gaming"
+            ]
+          }
+        ],
+        "spec_table": {},
+        "loose_colors": [
+          "Orange Blue",
+          "Grey",
+          "Blue",
+          "Black"
+        ],
+        "n_images": 6,
+        "image_keys": [
+          "new colour mio m3 2026 3 new colour mio m3 2026 3 696x385 avif",
+          "new colour mio m3 2026 2 avif",
+          "new colour mio m3 2026 3 avif",
+          "new colour mio m3 2026 orange blue avif",
+          "new colour mio m3 2026 blue avif",
+          "new colour mio m3 2026 black avif"
+        ],
+        "source": "TMC Blog"
+      },
+      "prev_detail": {
+        "name": "Yamaha Mio M3 125",
+        "url": "https://www.yamaha-motor.co.id/product/mio-m3/",
+        "variants": [
+          {
+            "name": "Mio M3 125",
+            "price": 18905000.0,
+            "colors": [
+              {
+                "name": "Orange Blue",
+                "hex": "#e03c06",
+                "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026120414421824788O95523.png",
+                "new": null
+              },
+              {
+                "name": "Blue",
+                "hex": "#1686c4",
+                "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026120414424894730O14678.png",
+                "new": null
+              },
+              {
+                "name": "Grey",
+                "hex": "#a4b0b8",
+                "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026120414440972458U52151.png",
+                "new": null
+              },
+              {
+                "name": "Black",
+                "hex": "#000000",
+                "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026120414443582113Q33942.png",
+                "new": null
+              },
+              {
+                "name": "Metallic Cyan",
+                "hex": "#008b8b",
+                "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2025051911283817688W57116.png",
+                "new": null
+              }
+            ],
+            "notes": []
+          }
+        ],
+        "spec_table": {
+          "Tipe Mesin": "Air cooled 4-stroke, SOHC",
+          "Diameter x Langkah": "52,4 x 57,9 mm",
+          "Perbandingan Kompresi": "9,5 : 1",
+          "Volume Silinder": "124,96 cc",
+          "Daya Maksimum": "7,0 kW / 8.000 rpm",
+          "Torsi Maksimum": "9.6 Nm / 5.500 rpm",
+          "Sistem Starter": "Electric & Kick Starter",
+          "Sistem Bahan Bakar": "Fuel Injection",
+          "Tipe Kopling": "Dry, Centrifugal Automatic",
+          "Tipe Transmisi": "V-Belt Automatic",
+          "Tipe Rangka": "Underbone",
+          "Suspensi Depan": "Teleskopic Fork",
+          "Suspensi Belakang": "Unit Swing",
+          "Ban Depan": "70/90-14 34P - Tubeless",
+          "Ban Belakang": "89/90-14 40P - Tubeless",
+          "Rem Depan": "Disc Brake",
+          "Rem Belakang": "Drum Brake",
+          "P x L x T": "1,905mm X 690mm X 1,035mm",
+          "Jarak Sumbu Roda": "1,275 mm",
+          "Jarak Terendah ke Tanah": "135 mm",
+          "Tinggi Tempat Duduk": "780 mm",
+          "Berat Isi": "101 kg",
+          "Kapasitas Tangki Bensin": "4,2 L",
+          "Tipe Battery": "YTZ4V/GTZ4V",
+          "Tipe Busi": "NGK/CR6HSA",
+          "Sistem Pengapian": "TCI"
+        },
+        "date": "2026-12-04",
+        "source": "official"
+      },
+      "title": "Usung tema Gaming & Sporty, Yamaha Indonesia Rilis Warna baru Mio M3 125",
+      "previous_release": null
+    },
+    {
+      "id": "86f1e7d8f2c9",
+      "date": "2026-12-04T06:33:25+07:00",
+      "brand": "Yamaha",
+      "model": "Yamaha Freego 125",
+      "key": "yamaha|freego125",
+      "ev": false,
+      "specs": {
+        "price": 24650000.0,
+        "engine": "125 cc",
+        "power": null,
+        "torque": null
+      },
+      "previous_from_article": {
+        "price": null,
+        "price_delta": null
+      },
+      "compare": [
+        "Untuk sektor dapur pacu, Yamaha FreeGo masih mengandalkan mesin Blue Core 125 cc.",
+        "Pada tipe Connected kini tersedia warna Matte Green , sementara tipe Standard mendapatkan pilihan Glossy Blue dan Glossy Black .",
+        "Yamaha FreeGo kini mendapatkan pilihan warna Matte Green yang mengusung nuansa hijau doff.",
+        "Apalagi tersedia Spacious Front Pocket sebagai ruang penyimpanan tambahan."
+      ],
+      "articles": [
+        {
+          "title": "Breaking !! Yamaha Rilis New Freego 125 versi Terbaru 2027…wihhh makin Kinclong !!",
+          "url": "https://iwanbanaran.com/news/breaking-yamaha-rilis-new-freego-125-versi-terbaru-2027-wihhh-makin-kinclong",
+          "source": "Iwan Banaran",
+          "published": "2026-12-04T06:33:25+07:00"
+        }
+      ],
+      "image": "https://cdn.iwanbanaran.com/2026/12/yamaha-new-freego2-1200x646.webp",
+      "highlight": false,
+      "detail": {
+        "url": "https://iwanbanaran.com/news/breaking-yamaha-rilis-new-freego-125-versi-terbaru-2027-wihhh-makin-kinclong",
+        "intro": "Cakkk…. Yamaha Indonesia kembali memberikan penyegaran pada salah satu skutik andalannya, yakni Yamaha FreeGo.",
+        "variants": [
+          {
+            "name": "Premium",
+            "price": null,
+            "colors": [
+              {
+                "name": "Matte Green",
+                "new": null,
+                "image": "https://iwanbanaran.com/api/proxy/image/d13f4d322ac9bd21.webp?url=https%3A%2F%2Fcdn.iwanbanaran.com%2F2026%2F12%2Fyamaha-new-freego1-1-1067x800.webp&w=1067"
+              },
+              {
+                "name": "Glossy Blue",
+                "new": null,
+                "image": "https://cdn.iwanbanaran.com/2025/12/728x174p-IWB.webp"
+              },
+              {
+                "name": "Glossy Black",
+                "new": true,
+                "image": null
+              }
+            ],
+            "notes": [
+              "Yang cukup menarik perhatian adalah penggunaan velg warna bronze. Kombinasi ini membuat tampilan FreeGo terlihat lebih berkelas dan memiliki sentuhan premium.",
+              "Pertama ada Glossy Blue dengan kombinasi biru cerah dan hitam. Grafis geometris berwarna biru muda serta abu-abu membuat tampilannya terlihat lebih energik dan berjiwa muda."
+            ]
+          },
+          {
+            "name": "Connected",
+            "price": 24650000.0,
+            "colors": [
+              {
+                "name": "Matte Green",
+                "new": null,
+                "image": null
+              }
+            ],
+            "notes": [
+              "Kita mulai dari varian Connected. Yamaha FreeGo kini mendapatkan pilihan warna Matte Green yang mengusung nuansa hijau doff. Warna ini memberikan kesan elegan sekaligus sporty, apalagi dipadukan dengan grafis minimalis berwarna biru keabu-abuan yang mengikuti lekukan bodi.",
+              "Bagi sampeyan yang menginginkan fitur lebih modern, varian Connected menjadi pilihan menarik."
+            ]
+          },
+          {
+            "name": "Standard",
+            "price": 22865000.0,
+            "colors": [
+              {
+                "name": "Glossy Black",
+                "new": null,
+                "image": null
+              }
+            ],
+            "notes": [
+              "Sementara untuk varian Standard, Yamaha menghadirkan dua pilihan warna baru.",
+              "Kemudian ada Glossy Black. Sesuai namanya, warna ini mengandalkan dominasi hitam dan abu-abu yang diperkuat aksen grafis merah. Hasilnya? Kesan maskulin dan tangguh semakin terasa. Kedua varian Standard ini juga menggunakan velg hitam untuk memperkuat aura modern."
+            ]
+          },
+          {
+            "name": "Sporty",
+            "price": null,
+            "colors": [
+              {
+                "name": "Blue",
+                "new": null,
+                "image": null
+              }
+            ],
+            "notes": [
+              "Selain itu, FreeGo mendapatkan Sporty LED Headlight dengan Blue Inner Lens pada LED Position Light. Tampilan depan pun terlihat lebih modern."
+            ]
+          },
+          {
+            "name": "Connected Punya",
+            "price": null,
+            "colors": [
+              {
+                "name": "Matte Green",
+                "new": true,
+                "image": null
+              },
+              {
+                "name": "Glossy Blue",
+                "new": true,
+                "image": null
+              },
+              {
+                "name": "Glossy Black",
+                "new": true,
+                "image": null
+              }
+            ],
+            "notes": [
+              "Melalui konektivitas smartphone dengan aplikasi Y-On, pengendara bisa mengakses berbagai informasi seperti rekomendasi perawatan, rincian berkendara hingga lokasi parkir terakhir.",
+              "Panel digital speedometer juga sudah mendukung tampilan informasi notifikasi pesan dan telepon, indikator baterai smartphone hingga jam digital.",
+              "Ada pula Stop & Start System yang secara otomatis mematikan mesin ketika motor berhenti lebih dari lima detik dan menghidupkannya kembali saat tuas gas diputar. Teknologi ini ditujukan untuk membantu mengoptimalkan efisiensi bahan bakar. Lalu piye dengan banderolnya?"
+            ]
+          }
+        ],
+        "spec_table": {},
+        "loose_colors": [
+          "Matte Green",
+          "Glossy Blue",
+          "Mesin Blue",
+          "Blue"
+        ],
+        "n_images": 13,
+        "image_keys": [
+          "rl https 3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fyamaha new freego2 webp w 860",
+          "2f 2fcdn iwanbanaran com 2f2026 2f12 2fyamaha new freego1 1 1067x800 webp w 1067",
+          "iklan iwanbanaran 728x174p iwb webp",
+          "a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fyamaha new freego4 1200x797 webp w 1200",
+          " 3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fyamaha new freego3 991x800 webp w 991",
+          "a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fyamaha new freego7 1200x654 webp w 1200",
+          "a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fyamaha new freego8 1200x716 webp w 1200",
+          "a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fyamaha new freego9 1150x800 webp w 1150",
+          " 3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fyamaha new freego1 768x576 webp w 768",
+          " 3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fyamaha new freego5 768x537 webp w 768",
+          " 3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fyamaha new freego6 768x514 webp w 768",
+          "3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fyamaha new freego11 768x588 webp w 768",
+          "3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fyamaha new freego12 744x600 webp w 744"
+        ],
+        "source": "Iwan Banaran"
+      },
+      "prev_detail": {
+        "name": "Yamaha FreeGo 125",
+        "url": "https://www.yamaha-motor.co.id/product/freego-125/",
+        "variants": [
+          {
+            "name": "Connected",
+            "price": 24650000.0,
+            "colors": [
+              {
+                "name": "Matte Green",
+                "hex": "#263336",
+                "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026120314005774863U71661.png",
+                "new": null
+              },
+              {
+                "name": "Magma Black",
+                "hex": "#2c2324",
+                "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2025060914385589502M90490.png",
+                "new": null
+              },
+              {
+                "name": "Silver",
+                "hex": "#c9c9cd",
+                "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2025060914390157601M77440.png",
+                "new": null
+              }
+            ],
+            "notes": []
+          },
+          {
+            "name": "Standard",
+            "price": 22865000.0,
+            "colors": [
+              {
+                "name": "Glossy Blue",
+                "hex": "#0054d1",
+                "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026120314344729735M56553.png",
+                "new": null
+              },
+              {
+                "name": "Glossy Black",
+                "hex": "#101010",
+                "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/202612031434009005K81805.png",
+                "new": null
+              },
+              {
+                "name": "White",
+                "hex": "#ffffff",
+                "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026120318315196338K23527.png",
+                "new": null
+              },
+              {
+                "name": "Red",
+                "hex": "#ff0000",
+                "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/202506091439118073C8496.png",
+                "new": null
+              },
+              {
+                "name": "Sand",
+                "hex": "#b5a89b",
+                "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2025060914391694380Z32312.png",
+                "new": null
+              },
+              {
+                "name": "Black",
+                "hex": "#000000",
+                "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/202506091439217808E18394.png",
+                "new": null
+              }
+            ],
+            "notes": []
+          }
+        ],
+        "spec_table": {
+          "Tipe Mesin": "Air Cooled 4-Stroke,SOHC",
+          "Diameter x Langkah": "52,4 x 57,9 mm",
+          "Perbandingan Kompresi": "9,5 : 1",
+          "Volume Silinder": "125 cc",
+          "Daya Maksimum": "7,0 kW / 8000 rpm",
+          "Torsi Maksimum": "9,5 Nm/ 5500 rpm",
+          "Sistem Starter": "Electric Starter",
+          "Sistem Bahan Bakar": "Fuel Injection",
+          "Tipe Kopling": "Dry, Centrifugal Automatic",
+          "Tipe Transmisi": "V-belt Automatic",
+          "Tipe Rangka": "Underbone",
+          "Suspensi Depan": "Telescopic Fork",
+          "Suspensi Belakang": "Unit Swing",
+          "Ban Depan": "100/90 - 12M/C 59J - Tubeless",
+          "Ban Belakang": "110/90-12M/C 64L - Tubeless",
+          "Rem Depan": "Disc Brake",
+          "Rem Belakang": "Drum Brake",
+          "P x L x T": "1905 x 690 x 1115 mm",
+          "Jarak Sumbu Roda": "1275 mm",
+          "Tinggi Tempat Duduk": "780 mm",
+          "Berat Isi": "101 Kg (FreeGo 125), 102 Kg (FreeGo 125 Connected)",
+          "Kapasitas Tangki Bensin": "4,2 L",
+          "Jarak Terendah ke Tanah": "135 mm",
+          "Tipe Busi": "NGK/ CR6HSA",
+          "Sistem Pengapian": "TCI",
+          "Tipe Battery": "YTZ4V, GTZ4V, NTZ4V (FreeGo 125), YTZ6V (FreeGo 125 Connected)"
+        },
+        "date": "2026-12-03",
+        "source": "official"
+      },
+      "title": "Breaking !! Yamaha Rilis New Freego 125 versi Terbaru 2027…wihhh makin Kinclong !!",
+      "previous_release": null
+    },
     {
       "id": "cd0f389ac2b2",
       "date": "2026-12-01T00:01:16+07:00",

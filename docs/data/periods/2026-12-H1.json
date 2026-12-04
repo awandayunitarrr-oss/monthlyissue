@@ -3,10 +3,10 @@
   "label": "1 – 15 Desember 2026",
   "start": "2026-12-01",
   "end": "2026-12-15",
-  "generated_at": "2026-12-04T01:10:01+07:00",
+  "generated_at": "2026-12-05T06:15:37+07:00",
   "sources": {
     "Iwan Banaran": {
-      "count": 10,
+      "count": 13,
       "method": "feed"
     },
     "Pertamax7": {
@@ -14,11 +14,786 @@
       "method": null
     },
     "TMC Blog": {
-      "count": 10,
+      "count": 19,
       "method": "feed"
     }
   },
   "articles": [
+    {
+      "id": "95750419b8f8",
+      "title": "Usung tema Gaming & Sporty, Yamaha Indonesia Rilis Warna baru Mio M3 125",
+      "url": "https://tmcblog.com/2026/12/05/usung-tema-gaming-sporty-yamaha-indonesia-rilis-warna-baru-mio-m3-125/?utm_source=rss&utm_medium=rss&utm_campaign=usung-tema-gaming-sporty-yamaha-indonesia-rilis-warna-baru-mio-m3-125",
+      "source": "TMC Blog",
+      "published": "2026-12-05T05:20:33+07:00",
+      "summary": "TMCBlog.com – Bro sekalian, memasuki penghujung tahun 2026 ini, PT Yamaha Indonesia Motor Manufacturing (YIMM) kembali melakukan penyegaran ringan ( minor change berupa pilihan warna baru/striping) untuk salah satu line-up skutik entry level legendaris mereka, yakni Yamaha Mio M3 125 . Kalau kita perhatikan, pergerakan Yamaha di segmen skutik 125 cc memang cukup konsisten mempertahankan eksistensi Mio M3 sebagai opsi motor harian yang praktis dan terjangkau. Nah, untuk edisi akhir tahun 2026 ini, Yamaha menyematkan 4 pilihan warna dan grafis baru yang diklaim mengusung tema Gaming & Sporty .",
+      "points": [
+        "Sekalian, memasuki penghujung tahun 2026 ini, PT Yamaha Indonesia Motor Manufacturing (YIMM) kembali melakukan penyegaran ringan ( minor change berupa pilihan warna baru/striping) untuk salah satu line-up skutik entry level legendaris mereka, yakni Yamaha Mio M3 125.",
+        "Untuk edisi akhir tahun 2026 ini, Yamaha menyematkan 4 pilihan warna dan grafis baru yang diklaim mengusung tema Gaming & Sporty.",
+        "Secara detail, berikut ini pembagian karakter dari keempat varian warna baru Yamaha Mio M3 125 versi akhir 2026: Mio M3 125 – Orange Blue Varian ini bisa dibilang yang paling ekspresif dan mencolok.",
+        "Untuk urusan banderol, Yamaha Mio M3 125 dengan 4 warna baru ini dipasarkan di angka Rp18.905.000 ( On The Road Jakarta)."
+      ],
+      "summary_by": "auto",
+      "image": "https://cdn.tmcblog.com/2026/12/New-Colour-Mio-M3-2026_2.avif",
+      "brands": [
+        "Yamaha"
+      ],
+      "countries": [
+        "Indonesia"
+      ],
+      "categories": [
+        "Peluncuran Produk"
+      ],
+      "launch": {
+        "model": "Yamaha Mio M3 125",
+        "key": "yamaha|miom3125",
+        "specs": {
+          "price": 18905000.0,
+          "engine": "125 cc",
+          "power": null,
+          "torque": null
+        },
+        "ev": false,
+        "previous_from_article": {
+          "price": null,
+          "price_delta": null
+        },
+        "compare": [
+          "Mio M3 masih mengandalkan mesin 125cc SOHC berpendingin udara dengan teknologi Blue Core yang memang sudah teruji keiritan dan kepraktisannya untuk komuter harian di perkotaan.",
+          "Menurut Rifki Maulana selaku Manager Public Relations, YRA & Community PT YIMM, penyegaran kali ini bukan sekadar mengganti warna dasar bodi, melainkan meracik kombinasi grafis dan aksen warna baru agar lebih relevan dengan selera anak muda saat ini.",
+          "Satu hal yang patut dicatat dari penyegaran kali ini adalah detail grafisnya yang kini ikut menjangkau area spakbor depan ( front fender ), menyesuaikan tema warna masing-masing varian.",
+          "Sementara itu, dari sektor dapur pacu maupun dimensi sasis, tidak ada perubahan yang dilakukan oleh Yamaha."
+        ],
+        "analyzed_at": "2026-12-04T23:15:37",
+        "full": true,
+        "detail": {
+          "url": "https://tmcblog.com/2026/12/05/usung-tema-gaming-sporty-yamaha-indonesia-rilis-warna-baru-mio-m3-125/?utm_source=rss&utm_medium=rss&utm_campaign=usung-tema-gaming-sporty-yamaha-indonesia-rilis-warna-baru-mio-m3-125",
+          "intro": "Memasuki penghujung tahun 2026 ini, PT Yamaha Indonesia Motor Manufacturing (YIMM) kembali melakukan penyegaran ringan ( minor change berupa pilihan warna baru/striping) untuk salah satu line-up skutik entry level legendaris mereka, yakni Yamaha Mio M3 125 .",
+          "variants": [
+            {
+              "name": "Sporty",
+              "price": null,
+              "colors": [
+                {
+                  "name": "Orange Blue",
+                  "new": true,
+                  "image": "https://cdn.tmcblog.com/2026/12/New-Colour-Mio-M3-2026_Orange-Blue.avif"
+                },
+                {
+                  "name": "Grey",
+                  "new": true,
+                  "image": null
+                },
+                {
+                  "name": "Blue",
+                  "new": true,
+                  "image": "https://cdn.tmcblog.com/2026/12/New-Colour-Mio-M3-2026_Blue.avif"
+                },
+                {
+                  "name": "Black",
+                  "new": true,
+                  "image": "https://cdn.tmcblog.com/2026/12/New-Colour-Mio-M3-2026_Black.avif"
+                }
+              ],
+              "notes": [
+                "Kalau kita perhatikan, pergerakan Yamaha di segmen skutik 125 cc memang cukup konsisten mempertahankan eksistensi Mio M3 sebagai opsi motor harian yang praktis dan terjangkau. Nah, untuk edisi akhir tahun 2026 ini, Yamaha menyematkan 4 pilihan warna dan grafis baru yang diklaim mengusung tema Gaming"
+              ]
+            }
+          ],
+          "spec_table": {},
+          "loose_colors": [
+            "Orange Blue",
+            "Grey",
+            "Blue",
+            "Black"
+          ],
+          "n_images": 6,
+          "image_keys": [
+            "new colour mio m3 2026 3 new colour mio m3 2026 3 696x385 avif",
+            "new colour mio m3 2026 2 avif",
+            "new colour mio m3 2026 3 avif",
+            "new colour mio m3 2026 orange blue avif",
+            "new colour mio m3 2026 blue avif",
+            "new colour mio m3 2026 black avif"
+          ]
+        },
+        "prev_detail": {
+          "url": "https://iwanbanaran.com/news/breaking-yamaha-rilis-generasi-terbaru-mio-m3-2025-makin-ganteng",
+          "intro": "Cakkk…akhirnya Yamaha Indonenesia kembali melakukan gebrakan dengan merilis generasi terbaru Skutik Legendaris Mio M3 2025. Sebuah matic yang memiliki umur sangat panjang dan terus diproduksi hingga sekarang menunjukkan eksistensinya tetap disambut dengan baik.",
+          "variants": [
+            {
+              "name": "Semua tipe",
+              "price": 18305000.0,
+              "colors": [
+                {
+                  "name": "Metalic Cyan",
+                  "new": true,
+                  "image": null
+                },
+                {
+                  "name": "Metalic Red",
+                  "new": true,
+                  "image": null
+                },
+                {
+                  "name": "Metalic Black",
+                  "new": true,
+                  "image": null
+                },
+                {
+                  "name": "Metalic White",
+                  "new": true,
+                  "image": null
+                },
+                {
+                  "name": "Silver",
+                  "new": true,
+                  "image": null
+                },
+                {
+                  "name": "Blue",
+                  "new": null,
+                  "image": null
+                }
+              ],
+              "notes": []
+            }
+          ],
+          "spec_table": {},
+          "loose_colors": [],
+          "n_images": 12,
+          "image_keys": [
+            " https 3a 2f 2fcdn iwanbanaran com 2f2025 2f05 2fmio m3 new color 4 1 webp w 860",
+            "https 3a 2f 2fcdn iwanbanaran com 2f2025 2f05 2fmio m3 new color 4 3 webp w 1300",
+            "iklan iwanbanaran 728x174p iwb webp",
+            "l https 3a 2f 2fcdn iwanbanaran com 2f2025 2f05 2fmio m3 new color 6 webp w 1200",
+            "https 3a 2f 2fcdn iwanbanaran com 2f2025 2f05 2fmio m3 new color 4 2 webp w 1300",
+            "https 3a 2f 2fcdn iwanbanaran com 2f2025 2f05 2fmio m3 new color 4 4 webp w 1300",
+            "https 3a 2f 2fcdn iwanbanaran com 2f2025 2f05 2fmio m3 new color 4 5 webp w 1300",
+            "https 3a 2f 2fcdn iwanbanaran com 2f2025 2f05 2fmio m3 new color 4 6 webp w 1300",
+            " 3a 2f 2fcdn iwanbanaran com 2f2025 2f05 2fmio m3 new color 4 scaled webp w 1600",
+            " 3a 2f 2fcdn iwanbanaran com 2f2025 2f05 2fmio m3 new color 3 scaled webp w 1600",
+            " 3a 2f 2fcdn iwanbanaran com 2f2025 2f05 2fmio m3 new color 2 scaled webp w 1600",
+            "rl https 3a 2f 2fcdn iwanbanaran com 2f2025 2f05 2fmio m3 new color 5 webp w 715"
+          ],
+          "title": "Breaking ! Yamaha Rilis Generasi Terbaru Mio M3 2025…Makin Ganteng ??",
+          "date": "2025-05-21T00:00:00",
+          "source": "Iwan Banaran"
+        },
+        "prev_official": {
+          "name": "Yamaha Mio M3 125",
+          "url": "https://www.yamaha-motor.co.id/product/mio-m3/",
+          "variants": [
+            {
+              "name": "Mio M3 125",
+              "price": 18905000.0,
+              "colors": [
+                {
+                  "name": "Orange Blue",
+                  "hex": "#e03c06",
+                  "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026120414421824788O95523.png",
+                  "new": null
+                },
+                {
+                  "name": "Blue",
+                  "hex": "#1686c4",
+                  "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026120414424894730O14678.png",
+                  "new": null
+                },
+                {
+                  "name": "Grey",
+                  "hex": "#a4b0b8",
+                  "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026120414440972458U52151.png",
+                  "new": null
+                },
+                {
+                  "name": "Black",
+                  "hex": "#000000",
+                  "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026120414443582113Q33942.png",
+                  "new": null
+                },
+                {
+                  "name": "Metallic Cyan",
+                  "hex": "#008b8b",
+                  "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2025051911283817688W57116.png",
+                  "new": null
+                }
+              ],
+              "notes": []
+            }
+          ],
+          "spec_table": {
+            "Tipe Mesin": "Air cooled 4-stroke, SOHC",
+            "Diameter x Langkah": "52,4 x 57,9 mm",
+            "Perbandingan Kompresi": "9,5 : 1",
+            "Volume Silinder": "124,96 cc",
+            "Daya Maksimum": "7,0 kW / 8.000 rpm",
+            "Torsi Maksimum": "9.6 Nm / 5.500 rpm",
+            "Sistem Starter": "Electric & Kick Starter",
+            "Sistem Bahan Bakar": "Fuel Injection",
+            "Tipe Kopling": "Dry, Centrifugal Automatic",
+            "Tipe Transmisi": "V-Belt Automatic",
+            "Tipe Rangka": "Underbone",
+            "Suspensi Depan": "Teleskopic Fork",
+            "Suspensi Belakang": "Unit Swing",
+            "Ban Depan": "70/90-14 34P - Tubeless",
+            "Ban Belakang": "89/90-14 40P - Tubeless",
+            "Rem Depan": "Disc Brake",
+            "Rem Belakang": "Drum Brake",
+            "P x L x T": "1,905mm X 690mm X 1,035mm",
+            "Jarak Sumbu Roda": "1,275 mm",
+            "Jarak Terendah ke Tanah": "135 mm",
+            "Tinggi Tempat Duduk": "780 mm",
+            "Berat Isi": "101 kg",
+            "Kapasitas Tangki Bensin": "4,2 L",
+            "Tipe Battery": "YTZ4V/GTZ4V",
+            "Tipe Busi": "NGK/CR6HSA",
+            "Sistem Pengapian": "TCI"
+          },
+          "date": "2026-12-04",
+          "source": "official"
+        },
+        "now_official": null
+      }
+    },
+    {
+      "id": "3986aa4fc437",
+      "title": "Antisipasi Bursa Transfer MotoGP yang Kacau, Mulai 2028 Manajer Pembalap Wajib Punya ‘Lisensi’!",
+      "url": "https://tmcblog.com/2026/12/05/antisipasi-bursa-transfer-motogp-yang-kacau-mulai-2028-manajer-pembalap-wajib-punya-lisensi/?utm_source=rss&utm_medium=rss&utm_campaign=antisipasi-bursa-transfer-motogp-yang-kacau-mulai-2028-manajer-pembalap-wajib-punya-lisensi",
+      "source": "TMC Blog",
+      "published": "2026-12-05T00:01:26+07:00",
+      "summary": "TMCBLOG.com – Bro sekalian, dinamika bursa transfer pembalap atau silly season di MotoGP belakangan ini memang terasa makin liar dan sulit diprediksi. Melihat berbagai drama negosiasi dan perpindahan pembalap yang terjadi tahun ini, para pemangku kepentingan di paddock akhirnya menyiapkan langkah antisipasi yang cukup revolusioner. Mulai musim 2028 mendatang, para manajer atau perwakilan pembalap di MotoGP direncanakan wajib mengantongi semacam “lisensi” resmi untuk bisa beroperasi di kejuaraan dunia ini.",
+      "points": [
+        "Sekalian, dinamika bursa transfer pembalap atau silly season di MotoGP belakangan ini memang terasa makin liar dan sulit diprediksi.",
+        "Mulai musim 2028 mendatang, para manajer atau perwakilan pembalap di MotoGP direncanakan wajib mengantongi semacam “lisensi” resmi untuk bisa beroperasi di kejuaraan dunia ini.",
+        "Layaknya pembalap dan tim peserta kejuaraan, para manajer atau agen pembalap nantinya wajib menandatangani protokol khusus yang diatur langsung oleh badan pengelola kejuaraan.",
+        "Karena regulasi dan lisensi ini nantinya akan diakui secara resmi oleh FIM dan MSEG, setiap manajer yang mewakili pembalap di paddock MotoGP harus tunduk pada kode etik serta aturan main yang telah disepakati bersama."
+      ],
+      "summary_by": "auto",
+      "image": "https://cdn.tmcblog.com/2026/12/jimmy-martinez-1.avif",
+      "brands": [],
+      "countries": [],
+      "categories": [
+        "Racing & Motorsport",
+        "Peluncuran Produk"
+      ]
+    },
+    {
+      "id": "69218c7b8eb6",
+      "title": "Debut Impresif Regulasi Teknis Baru MotoGP 850cc di Valencia: Catatan Waktu Makin Rapat!",
+      "url": "https://tmcblog.com/2026/12/04/debut-impresif-regulasi-teknis-baru-motogp-850cc-di-valencia-catatan-waktu-makin-rapat/?utm_source=rss&utm_medium=rss&utm_campaign=debut-impresif-regulasi-teknis-baru-motogp-850cc-di-valencia-catatan-waktu-makin-rapat",
+      "source": "TMC Blog",
+      "published": "2026-12-04T19:10:35+07:00",
+      "summary": "Bro sekalian, era baru MotoGP akhirnya resmi dimulai! Setelah penantian panjang, motor-motor generasi terbaru dengan spesifikasi regulasi teknis 2027 untuk pertama kalinya turun ke lintasan dalam sesi tes resmi di Sirkuit Ricardo Tormo, Valencia, pada hari Selasa kemarin. Dan yang bikin kita semua sebagai penggemar balap motor makin bersemangat, hasil catatan waktunya langsung menunjukkan kompetisi yang super ketat! Seperti yang sudah kita bahas berkali-kali di blog ini, regulasi baru ini membawa perubahan besar-besaran pada prototipe MotoGP: Kapasitas mesin turun dari 1.000cc menjadi 850cc .",
+      "points": [
+        "Setelah penantian panjang, motor-motor generasi terbaru dengan spesifikasi regulasi teknis 2027 untuk pertama kalinya turun ke lintasan dalam sesi tes resmi di Sirkuit Ricardo Tormo, Valencia, pada hari Selasa kemarin.",
+        "Seperti yang sudah kita bahas berkali-kali di blog ini, regulasi baru ini membawa perubahan besar-besaran pada prototipe MotoGP: Kapasitas mesin turun dari 1.000cc menjadi 850cc.",
+        "Buktinya, catatan waktu tercepat di sesi tes Valencia yang menyentuh angka 1:29,271 ternyata sudah lebih cepat dibandingkan rekor lap balapan ( Race Lap Record ) pada seri Grand Prix terakhir era mesin 1.000cc di sirkuit yang sama.",
+        "Komentar Petinggi MotoGP dan FIM Melihat kesuksesan debut perdana mesin 850cc dan ban Pirelli di Valencia ini, Carlos Ezpeleta selaku Deputy CEO MotoGP mengaku sangat antusias menyambut babak baru kejuaraan dunia ini."
+      ],
+      "summary_by": "auto",
+      "image": "https://cdn.tmcblog.com/2026/12/Honda-RC214V-5-goldgoose.avif",
+      "brands": [],
+      "countries": [
+        "Spanyol"
+      ],
+      "categories": [
+        "Racing & Motorsport",
+        "Peluncuran Produk",
+        "Regulasi & Kebijakan"
+      ]
+    },
+    {
+      "id": "75076618942f",
+      "title": "HOT….Bezzecchi Beberkan Perasaan Pecco Jajal Aprilia ” Dia Happy” !!",
+      "url": "https://iwanbanaran.com/news/hot-bezzecchi-beberkan-perasaan-pecco-jajal-aprilia-dia-happy",
+      "source": "Iwan Banaran",
+      "published": "2026-12-04T15:50:22+07:00",
+      "summary": "Iwanbanaran.com – Cakkk… Seperti yang sampean semua tahu, Francesco “Pecco” Bagnaia akhirnya sukses mencicipi motor Aprilia MotoGP untuk pertama kalinya dalam tes Valencia. Meski belum bisa memberikan komentar secara langsung kepada media, ternyata kesan pertama Pecco sudah mulai tercium dari rekan setim barunya, Marco Bezzecchi. Kira-kira apa yang disampaikan oleh Pecco ?? Berikut penuturan Marco… Menurut Bez, sapaan akrab Bezzecchi, Pecco terlihat cukup bahagia setelah menjalani tes perdana bersama Aprilia.",
+      "points": [
+        "Seperti yang sampean semua tahu, Francesco “Pecco” Bagnaia akhirnya sukses mencicipi motor Aprilia MotoGP untuk pertama kalinya dalam tes Valencia.",
+        "Menurut Bez, sapaan akrab Bezzecchi, Pecco terlihat cukup bahagia setelah menjalani tes perdana bersama Aprilia.",
+        "“Jujur aku tidak banyak berinteraksi dengan dia tapi aku lihat dia happy begitu juga dengan yang aku rasakan.” serunya Intinya, Bezzecchi melihat Pecco tampak senang.",
+        "Bezzecchi sudah lebih dahulu mengenal karakter motor Aprilia, sementara Pecco membawa pengalaman juara dunia dan segudang pengalaman mengembangkan motor Ducati."
+      ],
+      "summary_by": "auto",
+      "image": "https://cdn.iwanbanaran.com/2026/12/tes-valencia-20263-1200x675.webp",
+      "brands": [
+        "Vespa / Piaggio"
+      ],
+      "countries": [
+        "Italia",
+        "Spanyol",
+        "Austria"
+      ],
+      "categories": [
+        "Racing & Motorsport"
+      ]
+    },
+    {
+      "id": "c2a2f65f1330",
+      "title": "Astra Honda Pastikan Siap Rebut Gelar Juara Di Seri Pamungkas Buriram !!",
+      "url": "https://iwanbanaran.com/news/astra-honda-pastikan-siap-rebut-gelar-juara-di-seri-pamungkas-buriram",
+      "source": "Iwan Banaran",
+      "published": "2026-12-04T11:35:46+07:00",
+      "summary": "Iwanbanaran.com – Cakkk…. Pertarungan sengit bakal tersaji di Chang International Circuit, Buriram, Thailand. Astra Honda Racing Team (AHRT) bersiap menghadapi putaran keenam sekaligus seri pamungkas Asia Road Racing Championship (ARRC) 2026. Misi mereka jelas… mempertahankan mahkota juara umum tim di kelas Asia Production 250 (AP250)! Namun perjuangan kali ini dipastikan tidak akan mudah. Sebab posisi AHRT di puncak klasemen tim AP250 masih belum aman. Mereka hanya unggul 1 poin dengan total 214 poin! Artinya, seri terakhir ini bakal menjadi pertarungan penentuan.",
+      "points": [
+        "Astra Honda Racing Team (AHRT) bersiap menghadapi putaran keenam sekaligus seri pamungkas Asia Road Racing Championship (ARRC) 2026.",
+        "Setelah harus absen di beberapa seri akibat cedera, Arbi akhirnya siap kembali bertarung di seri penutup ARRC 2026.",
+        "Data tersebut tentu menjadi modal berharga bagi tim untuk mempersiapkan setelan motor dan strategi balap menghadapi seri pamungkas.",
+        "Last… seri pamungkas ARRC 2026 di Thailand bukan sekadar balapan penutup musim bagi Astra Honda Racing Team."
+      ],
+      "summary_by": "auto",
+      "image": "https://cdn.iwanbanaran.com/2026/08/arrc-ahrt5-1200x800.webp",
+      "brands": [
+        "Honda"
+      ],
+      "countries": [
+        "Indonesia",
+        "Thailand",
+        "Malaysia"
+      ],
+      "categories": [
+        "Racing & Motorsport"
+      ]
+    },
+    {
+      "id": "dcad36742cf0",
+      "title": "KTM Yang kecele atau Aprilia yang masih Simpan F-Duct Untuk Tes Sepang 2027 nanti?",
+      "url": "https://tmcblog.com/2026/12/04/ktm-yang-kecele-atau-aprilia-yang-masih-simpan-f-duct-untuk-tes-sepang-2027-nanti/?utm_source=rss&utm_medium=rss&utm_campaign=ktm-yang-kecele-atau-aprilia-yang-masih-simpan-f-duct-untuk-tes-sepang-2027-nanti",
+      "source": "TMC Blog",
+      "published": "2026-12-04T08:01:01+07:00",
+      "summary": "TMCBLOG.com – Sob, Di Test Valencia selasa kemarin, KTM Terlihat secara terang terangan Pakai F-Duct Buat RC16 850 MotoGP Mereka. Walaupun memang ini Bukan Pengetesan Pertama mereka Karena di Tes Privat Sebelumnya sudah terlihat . . namun ini jelas Ngikut atau minimal terinspirasi Aprilia . . . Tapi Ironinya sob, di Tes Valencia Malah Nggak kelihatan Tuh F-Duct Di Aprilia RSGP 27 850 cc . . .",
+      "points": [
+        "Di Test Valencia selasa kemarin, KTM Terlihat secara terang terangan Pakai F-Duct Buat RC16 850 MotoGP Mereka.",
+        "Tapi Ironinya sob, di Tes Valencia Malah Nggak kelihatan Tuh F-Duct Di Aprilia RSGP 27 850 cc.",
+        "Komparasi Desain: Aprilia RS-GP vs KTM RC16 850 cc Meskipun secara konseptual kedua pabrikan ini mengincar efek yang sama, eksekusi desain aerodinamika di lapangan menunjukkan pendekatan geometri yang berbeda berdasarkan karakter dasar motor masing-masing.",
+        "Apakah F-Duct ala KTM ini akan langsung terus diaplikasikan di Tes Sepang 2027, Apakah Aprilia RSGP 27 850 cc juga akan menghadirkan F-Duct juga di Tes Sepang 2027."
+      ],
+      "summary_by": "auto",
+      "image": "https://cdn.tmcblog.com/2026/12/KTM-850-11-goldgoose-1.avif",
+      "brands": [
+        "Vespa / Piaggio",
+        "KTM / Husqvarna"
+      ],
+      "countries": [
+        "Malaysia",
+        "Spanyol",
+        "Austria"
+      ],
+      "categories": [
+        "Racing & Motorsport"
+      ]
+    },
+    {
+      "id": "86f1e7d8f2c9",
+      "title": "Breaking !! Yamaha Rilis New Freego 125 versi Terbaru 2027…wihhh makin Kinclong !!",
+      "url": "https://iwanbanaran.com/news/breaking-yamaha-rilis-new-freego-125-versi-terbaru-2027-wihhh-makin-kinclong",
+      "source": "Iwan Banaran",
+      "published": "2026-12-04T06:33:25+07:00",
+      "summary": "Iwanbanaran.com – Cakkk…. Yamaha Indonesia kembali memberikan penyegaran pada salah satu skutik andalannya, yakni Yamaha FreeGo. Kali ini bukan facelift besar-besaran, melainkan penyegaran dari sisi tampilan melalui kehadiran tiga pilihan warna baru yang membuat sosok FreeGo terlihat semakin sporty dan berkelas. Yup…Yamaha Rilis New Freego 125 versi Terbaru 2027…wihhh makin Kinclong !! Menariknya, Yamaha menghadirkan warna baru tersebut untuk dua varian sekaligus. Pada tipe Connected kini tersedia warna Matte Green , sementara tipe Standard mendapatkan pilihan Glossy Blue dan Glossy Black .",
+      "points": [
+        "Yamaha Indonesia kembali memberikan penyegaran pada salah satu skutik andalannya, yakni Yamaha FreeGo.",
+        "Untuk sektor dapur pacu, Yamaha FreeGo masih mengandalkan mesin Blue Core 125 cc.",
+        "Ini dia cak harga rekomendasi OTR Jakarta untuk Yamaha FreeGo dengan pilihan warna terbaru: Yamaha FreeGo Connected: Rp24.650.000 Yamaha FreeGo Standard: Rp22.865.000 Harga tersebut merupakan rekomendasi OTR Jakarta.",
+        "Namun, bagi sampeyan yang mengutamakan tampilan, pilihan warna baru bisa menjadi alasan menarik untuk melirik kembali skutik 125 cc Yamaha ini."
+      ],
+      "summary_by": "auto",
+      "image": "https://cdn.iwanbanaran.com/2026/12/yamaha-new-freego2-1200x646.webp",
+      "brands": [
+        "Yamaha"
+      ],
+      "countries": [
+        "Indonesia"
+      ],
+      "categories": [
+        "Peluncuran Produk"
+      ],
+      "launch": {
+        "model": "Yamaha Freego 125",
+        "key": "yamaha|freego125",
+        "specs": {
+          "price": 24650000.0,
+          "engine": "125 cc",
+          "power": null,
+          "torque": null
+        },
+        "ev": false,
+        "previous_from_article": {
+          "price": null,
+          "price_delta": null
+        },
+        "compare": [
+          "Untuk sektor dapur pacu, Yamaha FreeGo masih mengandalkan mesin Blue Core 125 cc.",
+          "Pada tipe Connected kini tersedia warna Matte Green , sementara tipe Standard mendapatkan pilihan Glossy Blue dan Glossy Black .",
+          "Yamaha FreeGo kini mendapatkan pilihan warna Matte Green yang mengusung nuansa hijau doff.",
+          "Apalagi tersedia Spacious Front Pocket sebagai ruang penyimpanan tambahan."
+        ],
+        "analyzed_at": "2026-12-04T23:15:37",
+        "full": true,
+        "detail": {
+          "url": "https://iwanbanaran.com/news/breaking-yamaha-rilis-new-freego-125-versi-terbaru-2027-wihhh-makin-kinclong",
+          "intro": "Cakkk…. Yamaha Indonesia kembali memberikan penyegaran pada salah satu skutik andalannya, yakni Yamaha FreeGo.",
+          "variants": [
+            {
+              "name": "Premium",
+              "price": null,
+              "colors": [
+                {
+                  "name": "Matte Green",
+                  "new": null,
+                  "image": "https://iwanbanaran.com/api/proxy/image/d13f4d322ac9bd21.webp?url=https%3A%2F%2Fcdn.iwanbanaran.com%2F2026%2F12%2Fyamaha-new-freego1-1-1067x800.webp&w=1067"
+                },
+                {
+                  "name": "Glossy Blue",
+                  "new": null,
+                  "image": "https://cdn.iwanbanaran.com/2025/12/728x174p-IWB.webp"
+                },
+                {
+                  "name": "Glossy Black",
+                  "new": true,
+                  "image": null
+                }
+              ],
+              "notes": [
+                "Yang cukup menarik perhatian adalah penggunaan velg warna bronze. Kombinasi ini membuat tampilan FreeGo terlihat lebih berkelas dan memiliki sentuhan premium.",
+                "Pertama ada Glossy Blue dengan kombinasi biru cerah dan hitam. Grafis geometris berwarna biru muda serta abu-abu membuat tampilannya terlihat lebih energik dan berjiwa muda."
+              ]
+            },
+            {
+              "name": "Connected",
+              "price": 24650000.0,
+              "colors": [
+                {
+                  "name": "Matte Green",
+                  "new": null,
+                  "image": null
+                }
+              ],
+              "notes": [
+                "Kita mulai dari varian Connected. Yamaha FreeGo kini mendapatkan pilihan warna Matte Green yang mengusung nuansa hijau doff. Warna ini memberikan kesan elegan sekaligus sporty, apalagi dipadukan dengan grafis minimalis berwarna biru keabu-abuan yang mengikuti lekukan bodi.",
+                "Bagi sampeyan yang menginginkan fitur lebih modern, varian Connected menjadi pilihan menarik."
+              ]
+            },
+            {
+              "name": "Standard",
+              "price": 22865000.0,
+              "colors": [
+                {
+                  "name": "Glossy Black",
+                  "new": null,
+                  "image": null
+                }
+              ],
+              "notes": [
+                "Sementara untuk varian Standard, Yamaha menghadirkan dua pilihan warna baru.",
+                "Kemudian ada Glossy Black. Sesuai namanya, warna ini mengandalkan dominasi hitam dan abu-abu yang diperkuat aksen grafis merah. Hasilnya? Kesan maskulin dan tangguh semakin terasa. Kedua varian Standard ini juga menggunakan velg hitam untuk memperkuat aura modern."
+              ]
+            },
+            {
+              "name": "Sporty",
+              "price": null,
+              "colors": [
+                {
+                  "name": "Blue",
+                  "new": null,
+                  "image": null
+                }
+              ],
+              "notes": [
+                "Selain itu, FreeGo mendapatkan Sporty LED Headlight dengan Blue Inner Lens pada LED Position Light. Tampilan depan pun terlihat lebih modern."
+              ]
+            },
+            {
+              "name": "Connected Punya",
+              "price": null,
+              "colors": [
+                {
+                  "name": "Matte Green",
+                  "new": true,
+                  "image": null
+                },
+                {
+                  "name": "Glossy Blue",
+                  "new": true,
+                  "image": null
+                },
+                {
+                  "name": "Glossy Black",
+                  "new": true,
+                  "image": null
+                }
+              ],
+              "notes": [
+                "Melalui konektivitas smartphone dengan aplikasi Y-On, pengendara bisa mengakses berbagai informasi seperti rekomendasi perawatan, rincian berkendara hingga lokasi parkir terakhir.",
+                "Panel digital speedometer juga sudah mendukung tampilan informasi notifikasi pesan dan telepon, indikator baterai smartphone hingga jam digital.",
+                "Ada pula Stop & Start System yang secara otomatis mematikan mesin ketika motor berhenti lebih dari lima detik dan menghidupkannya kembali saat tuas gas diputar. Teknologi ini ditujukan untuk membantu mengoptimalkan efisiensi bahan bakar. Lalu piye dengan banderolnya?"
+              ]
+            }
+          ],
+          "spec_table": {},
+          "loose_colors": [
+            "Matte Green",
+            "Glossy Blue",
+            "Mesin Blue",
+            "Blue"
+          ],
+          "n_images": 13,
+          "image_keys": [
+            "rl https 3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fyamaha new freego2 webp w 860",
+            "2f 2fcdn iwanbanaran com 2f2026 2f12 2fyamaha new freego1 1 1067x800 webp w 1067",
+            "iklan iwanbanaran 728x174p iwb webp",
+            "a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fyamaha new freego4 1200x797 webp w 1200",
+            " 3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fyamaha new freego3 991x800 webp w 991",
+            "a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fyamaha new freego7 1200x654 webp w 1200",
+            "a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fyamaha new freego8 1200x716 webp w 1200",
+            "a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fyamaha new freego9 1150x800 webp w 1150",
+            " 3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fyamaha new freego1 768x576 webp w 768",
+            " 3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fyamaha new freego5 768x537 webp w 768",
+            " 3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fyamaha new freego6 768x514 webp w 768",
+            "3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fyamaha new freego11 768x588 webp w 768",
+            "3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fyamaha new freego12 744x600 webp w 744"
+          ]
+        },
+        "prev_detail": null,
+        "prev_official": {
+          "name": "Yamaha FreeGo 125",
+          "url": "https://www.yamaha-motor.co.id/product/freego-125/",
+          "variants": [
+            {
+              "name": "Connected",
+              "price": 24650000.0,
+              "colors": [
+                {
+                  "name": "Matte Green",
+                  "hex": "#263336",
+                  "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026120314005774863U71661.png",
+                  "new": null
+                },
+                {
+                  "name": "Magma Black",
+                  "hex": "#2c2324",
+                  "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2025060914385589502M90490.png",
+                  "new": null
+                },
+                {
+                  "name": "Silver",
+                  "hex": "#c9c9cd",
+                  "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2025060914390157601M77440.png",
+                  "new": null
+                }
+              ],
+              "notes": []
+            },
+            {
+              "name": "Standard",
+              "price": 22865000.0,
+              "colors": [
+                {
+                  "name": "Glossy Blue",
+                  "hex": "#0054d1",
+                  "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026120314344729735M56553.png",
+                  "new": null
+                },
+                {
+                  "name": "Glossy Black",
+                  "hex": "#101010",
+                  "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/202612031434009005K81805.png",
+                  "new": null
+                },
+                {
+                  "name": "White",
+                  "hex": "#ffffff",
+                  "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026120318315196338K23527.png",
+                  "new": null
+                },
+                {
+                  "name": "Red",
+                  "hex": "#ff0000",
+                  "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/202506091439118073C8496.png",
+                  "new": null
+                },
+                {
+                  "name": "Sand",
+                  "hex": "#b5a89b",
+                  "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2025060914391694380Z32312.png",
+                  "new": null
+                },
+                {
+                  "name": "Black",
+                  "hex": "#000000",
+                  "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/202506091439217808E18394.png",
+                  "new": null
+                }
+              ],
+              "notes": []
+            }
+          ],
+          "spec_table": {
+            "Tipe Mesin": "Air Cooled 4-Stroke,SOHC",
+            "Diameter x Langkah": "52,4 x 57,9 mm",
+            "Perbandingan Kompresi": "9,5 : 1",
+            "Volume Silinder": "125 cc",
+            "Daya Maksimum": "7,0 kW / 8000 rpm",
+            "Torsi Maksimum": "9,5 Nm/ 5500 rpm",
+            "Sistem Starter": "Electric Starter",
+            "Sistem Bahan Bakar": "Fuel Injection",
+            "Tipe Kopling": "Dry, Centrifugal Automatic",
+            "Tipe Transmisi": "V-belt Automatic",
+            "Tipe Rangka": "Underbone",
+            "Suspensi Depan": "Telescopic Fork",
+            "Suspensi Belakang": "Unit Swing",
+            "Ban Depan": "100/90 - 12M/C 59J - Tubeless",
+            "Ban Belakang": "110/90-12M/C 64L - Tubeless",
+            "Rem Depan": "Disc Brake",
+            "Rem Belakang": "Drum Brake",
+            "P x L x T": "1905 x 690 x 1115 mm",
+            "Jarak Sumbu Roda": "1275 mm",
+            "Tinggi Tempat Duduk": "780 mm",
+            "Berat Isi": "101 Kg (FreeGo 125), 102 Kg (FreeGo 125 Connected)",
+            "Kapasitas Tangki Bensin": "4,2 L",
+            "Jarak Terendah ke Tanah": "135 mm",
+            "Tipe Busi": "NGK/ CR6HSA",
+            "Sistem Pengapian": "TCI",
+            "Tipe Battery": "YTZ4V, GTZ4V, NTZ4V (FreeGo 125), YTZ6V (FreeGo 125 Connected)"
+          },
+          "date": "2026-12-03",
+          "source": "official"
+        },
+        "now_official": null
+      }
+    },
+    {
+      "id": "2822e3debc79",
+      "title": "Selisih 1 Poin di Klasemen Tim AP250, Astra Honda Racing Team Siap All-Out di Seri Pamungkas ARRC Buriram 2026",
+      "url": "https://tmcblog.com/2026/12/04/selisih-1-poin-di-klasemen-tim-ap250-astra-honda-racing-team-siap-all-out-di-seri-pamungkas-arrc-buriram-2026/?utm_source=rss&utm_medium=rss&utm_campaign=selisih-1-poin-di-klasemen-tim-ap250-astra-honda-racing-team-siap-all-out-di-seri-pamungkas-arrc-buriram-2026",
+      "source": "TMC Blog",
+      "published": "2026-12-04T05:50:57+07:00",
+      "summary": "TMCBLOG.com – Bro sekalian, akhir pekan ini atmosfer balap Asia akan mencapai titik didihnya. Putaran keenam sekaligus seri pamungkas FIM Asia Road Racing Championship (ARRC) 2026 siap digelar di Chang International Circuit, Buriram, Thailand. Bagi kubu Astra Honda Racing Team (AHRT) , seri penutup ini bukan sekadar balapan biasa, melainkan misi krusial untuk mempertahankan tahta juara umum tim di kelas Asia Production 250 (AP250) sekaligus memburu podium di seluruh kelas yang mereka ikuti. Pertarungan Habis-Habisan di Kelas AP250 Sorotan utama jelas tertuju pada kelas AP250 .",
+      "points": [
+        "Putaran keenam sekaligus seri pamungkas FIM Asia Road Racing Championship (ARRC) 2026 siap digelar di Chang International Circuit, Buriram, Thailand.",
+        "Bagi kubu Astra Honda Racing Team (AHRT), seri penutup ini bukan sekadar balapan biasa, melainkan misi krusial untuk mempertahankan tahta juara umum tim di kelas Asia Production 250 (AP250) sekaligus memburu podium di seluruh kelas yang mereka ikuti.",
+        "AHRT bertolak ke Buriram dengan status pemuncak klasemen umum tim dengan raihan 214 poin.",
+        "Dengan bekal data telemetri serta setelan motor yang sudah dikantongi sejak putaran kedua di Buriram pada awal musim lalu, skuad Astra Honda Racing Team punya modal teknis yang kuat untuk tampil kompetitif sejak sesi latihan bebas."
+      ],
+      "summary_by": "auto",
+      "image": "https://cdn.tmcblog.com/2026/12/hgerjun.avif",
+      "brands": [
+        "Honda"
+      ],
+      "countries": [
+        "Thailand",
+        "Indonesia",
+        "Malaysia"
+      ],
+      "categories": [
+        "Racing & Motorsport"
+      ]
+    },
+    {
+      "id": "d178c489ddc7",
+      "title": "Yamaha FreeGo Dapat Penyegaran Warna Baru, Ini Detailnya!",
+      "url": "https://tmcblog.com/2026/12/04/yamaha-freego-dapat-penyegaran-warna-baru-ini-detailnya/?utm_source=rss&utm_medium=rss&utm_campaign=yamaha-freego-dapat-penyegaran-warna-baru-ini-detailnya",
+      "source": "TMC Blog",
+      "published": "2026-12-04T00:01:39+07:00",
+      "summary": "TMCBlog.com – Sobat sekalian, PT Yamaha Indonesia Motor Mfg. (YIMM) baru saja merilis penyegaran warna untuk salah satu lini skutik fungsional mereka, Yamaha FreeGo . Penyegaran ini menyasar dua varian yang dipasarkan, yakni varian Connected dan varian Standard , dengan total tiga pilihan kelir baru. Langkah penyegaran livery dan warna pada skutik seperti FreeGo ini menarik untuk dicermati. Di segmen skutik harian, fungsionalitas seperti dek rata, kapasitas bagasi, hingga tangki BBM di depan memang menjadi nilai jual utama.",
+      "points": [
+        "(YIMM) baru saja merilis penyegaran warna untuk salah satu lini skutik fungsional mereka, Yamaha FreeGo.",
+        "Melalui penyegaran warna Yamaha FreeGo, kami ingin menghadirkan pilihan skutik yang semakin sporty dan berkelas, sehingga konsumen dapat tampil lebih percaya diri dalam menjalani berbagai aktivitas sehari-hari.",
+        "Detail Tiga Pilihan Warna Baru Yamaha FreeGo Berikut adalah rincian perbedaan karakter tampilan dari masing-masing warna baru yang dirilis Yamaha Indonesia: Varian Connected – Matte Green: Hadir dengan balutan warna hijau matte yang memberikan kesan sporty sekaligus elegan.",
+        "Untuk banderolnya, Yamaha FreeGo warna baru ini dipasarkan dengan harga: Yamaha FreeGo Connected: Rp24.650.000 Yamaha FreeGo Standard: Rp22.865.000* Nah, menurut Sobat TMCBlog, dari ketiga pilihan warna baru ini—Matte Green, Glossy Blue, atau Glossy Black—mana yang paling pas dengan selera berkendara harian Sobat?."
+      ],
+      "summary_by": "auto",
+      "image": "https://cdn.tmcblog.com/2026/12/freego-FreeGo-Connected-New.avif",
+      "brands": [
+        "Yamaha"
+      ],
+      "countries": [
+        "Indonesia"
+      ],
+      "categories": [
+        "Regulasi & Kebijakan"
+      ]
+    },
+    {
+      "id": "0e8aa2fe8d1b",
+      "title": "[Opini ] Apakah Performa Bulega Di Tes Valencia Kurang Penuhi Ekspektasi?",
+      "url": "https://tmcblog.com/2026/12/03/opini-apakah-performa-bulega-di-tes-valencia-kurang-penuhi-ekspektasi/?utm_source=rss&utm_medium=rss&utm_campaign=opini-apakah-performa-bulega-di-tes-valencia-kurang-penuhi-ekspektasi",
+      "source": "TMC Blog",
+      "published": "2026-12-03T13:01:22+07:00",
+      "summary": "TMCBLOG.com – Bro sekalian, ada satu potongan pernyataan dari Tes Valencia pasca-musim 2026 yang sangat menarik perhatian—dan di sisi lain juga memancing tanda tanya besar: “Butuh sepuluh menit bagi para pembalap MotoGP untuk memahami ban Pirelli…” (kalimat bernada serupa yang mencerminkan betapa cepatnya rider reguler MotoGP beradaptasi dengan Pirelli saat debut 850cc di Valencia). Jika kita melihat ekspektasi awal di atas kertas, wajar jika banyak pihak merasa kurang puas atau bahkan kecewa melihat hasil Nicolo Bulega di Sirkuit Ricardo Tormo.",
+      "points": [
+        "Jika kita melihat ekspektasi awal di atas kertas, wajar jika banyak pihak merasa kurang puas atau bahkan kecewa melihat hasil Nicolo Bulega di Sirkuit Ricardo Tormo.",
+        "Ban Pirelli 850cc MotoGP Berbeda dengan Pirelli WorldSBK Ini sering kali luput disadari: ban Pirelli untuk motor 850cc MotoGP bukanlah ban yang sama persis dengan ban komersial/balap WorldSBK yang selama ini dipakai Bulega.",
+        "Pengalaman Tes 850cc Tidak Otomatis Jadi “Keunggulan Mutlak” di Valencia Bulega memang punya jam terbang pengembangan 850cc bersama Ducati, tetapi konteks lintasannya tidak selalu ideal.",
+        "Fermin Aldeguer & Pedro Acosta: Keduanya adalah pembalap muda dengan pace agresif, adaptasi tinggi terhadap karakter motor MotoGP modern, dan langsung klop dengan paket motor yang mereka kendarai di Valencia (Aldeguer di P2 dan Acosta di P3 pada hasil akhir tes 850cc Valencia, hanya terpaut tipis di papan atas)."
+      ],
+      "summary_by": "auto",
+      "image": "https://cdn.tmcblog.com/2026/12/bulega4c.avif",
+      "brands": [],
+      "countries": [
+        "Spanyol",
+        "Italia"
+      ],
+      "categories": [
+        "Racing & Motorsport",
+        "Peluncuran Produk",
+        "Aftersales & Servis"
+      ]
+    },
+    {
+      "id": "7a957db8aaa3",
+      "title": "Alex Marquez Tutup Pintu Untuk Potensi Gantikan Marc di Lenovo Ducati",
+      "url": "https://tmcblog.com/2026/12/03/alex-marquez-tutup-pintu-untuk-potensi-gantikan-marc-di-lenovo-ducati/?utm_source=rss&utm_medium=rss&utm_campaign=alex-marquez-tutup-pintu-untuk-potensi-gantikan-marc-di-lenovo-ducati",
+      "source": "TMC Blog",
+      "published": "2026-12-03T10:01:18+07:00",
+      "summary": "TMCBLOG.com – Bro sekalian, dinamika silly season pasca-musim 2026 benar-benar menghadirkan plot twist yang tidak terduga di paddock MotoGP. Keputusan mendadak sang Juara Dunia Marc Marquez untuk pensiun di penghujung musim 2026 praktis menyisakan satu kursi panas yang sangat strategis di garasi tim pabrikan Ducati Lenovo Team untuk menyongsong era regulasi baru 850cc dan ban Pirelli pada musim 2027 mendatang.",
+      "points": [
+        "Keputusan mendadak sang Juara Dunia Marc Marquez untuk pensiun di penghujung musim 2026 praktis menyisakan satu kursi panas yang sangat strategis di garasi tim pabrikan Ducati Lenovo Team untuk menyongsong era regulasi baru 850cc dan ban Pirelli pada musim 2027 mendatang.",
+        "Secara logika di atas kertas, Alex punya rekam jejak empat musim yang solid bersama Gresini Racing—termasuk status runner-up musim 2025 yang memberinya motor spek pabrikan di 2026—ditambah faktor kedekatan emosional dan teknis dengan sang kakak, Marc Marquez.",
+        "Namun, spekulasi tersebut langsung dipatahkan oleh Alex Marquez sendiri usai menjalani sesi tes pramusim pertama era 850cc di Sirkuit Ricardo Tormo, Valencia, Selasa kemarin.",
+        "Duet eks-Ducati, Alex Marquez dan Fabio Di Giannantonio, dipastikan solid untuk membangun pondasi era 850cc mereka mulai tes Sepang awal tahun depan."
+      ],
+      "summary_by": "auto",
+      "image": "https://cdn.tmcblog.com/2026/12/alex-marquez5.avif",
+      "brands": [
+        "Ducati"
+      ],
+      "countries": [
+        "Spanyol",
+        "Austria",
+        "Malaysia"
+      ],
+      "categories": [
+        "Regulasi & Kebijakan",
+        "Racing & Motorsport",
+        "Aftersales & Servis"
+      ]
+    },
+    {
+      "id": "deab2fb6fef7",
+      "title": "Honda XL750 Transalp 2027 Dapat Update Skema Warna & Grafis baru",
+      "url": "https://tmcblog.com/2026/12/03/honda-xl750-transalp-2027-dapat-update-skema-warna-grafis-baru/?utm_source=rss&utm_medium=rss&utm_campaign=honda-xl750-transalp-2027-dapat-update-skema-warna-grafis-baru",
+      "source": "TMC Blog",
+      "published": "2026-12-03T08:01:23+07:00",
+      "summary": "TMCBLOG.com – Bro sekalian, menyambung informasi rilis resmi yang baru saja mendarat di newsroom TMCBlog dari Honda Eropa, salah satu motor adventure kelas menengah andalan pabrikan sayap mengepak, yakni Honda XL750 Transalp , dipastikan mendapatkan penyegaran untuk model tahun 27YM (2027 Model Year) . Setelah pada model tahun sebelumnya (26YM) motor ini mendapatkan upgrade teknis yang cukup signifikan, untuk musim 2027 ini Honda fokus memberikan fresh look melalui pilihan skema warna baru.",
+      "points": [
+        "Sekalian, menyambung informasi rilis resmi yang baru saja mendarat di newsroom TMCBlog dari Honda Eropa, salah satu motor adventure kelas menengah andalan pabrikan sayap mengepak, yakni Honda XL750 Transalp, dipastikan mendapatkan penyegaran untuk model tahun 27YM (2027 Model Year).",
+        "Setelah pada model tahun sebelumnya (26YM) motor ini mendapatkan upgrade teknis yang cukup signifikan, untuk musim 2027 ini Honda fokus memberikan fresh look melalui pilihan skema warna baru.",
+        "27YM Honda XL750 Transalp Hadirnya penyegaran warna untuk 27YM ini jelas menjaga momentum Honda XL750 Transalp agar tetap kompetitif di segmen middleweight adventure yang persaingannya makin ketat.",
+        "Kita tunggu saja apakah skema warna baru untuk 27YM ini juga akan segera diboyong oleh PT Astra Honda Motor (AHM) untuk pasar Big Bike Indonesia di tahun depan."
+      ],
+      "summary_by": "auto",
+      "image": "https://cdn.tmcblog.com/2026/12/607014_27YM_Honda_XL750_Transalp.avif",
+      "brands": [
+        "Honda"
+      ],
+      "countries": [
+        "Eropa"
+      ],
+      "categories": [
+        "Peluncuran Produk"
+      ]
+    },
     {
       "id": "4311ad58dd93",
       "title": "Ducati tergoncang…Marquez pensiun, para sponsor Hengkang ?!",
@@ -196,8 +971,7 @@
         "Penjualan & Pasar",
         "Peluncuran Produk"
       ],
-      "highlight": true,
-      "highlight_by": "auto"
+      "highlight": true
     },
     {
       "id": "87e5e0fd0ccc",
@@ -544,7 +1318,7 @@
           "Nah, sekarang kita masuk ke sektor yang menjadi salah satu daya tarik utama Gold Wing cak.",
           "Honda juga menyediakan bagasi tambahan di kedua sisi dengan kapasitas total 60 liter."
         ],
-        "analyzed_at": "2026-12-03T18:10:01",
+        "analyzed_at": "2026-12-04T23:15:37",
         "full": true,
         "detail": {
           "url": "https://iwanbanaran.com/news/breaking-ahm-rilis-new-gold-wing-2027-jadi-makin-mewahhhh",
@@ -678,7 +1452,7 @@
         "compare": [
           "Kami berharap, sentuhan baru ini semakin memperkuat daya tarik Honda Gold Wing dan melengkapi pengalaman berkendara bagi para pecinta big bike premium Honda,” ungkap Octavianus Dwi, sembari mengingatkan bahwa Honda Gold Wing telah menemani para pecinta touring jarak jauh selama 51 tahun."
         ],
-        "analyzed_at": "2026-12-03T18:10:01",
+        "analyzed_at": "2026-12-04T23:15:37",
         "full": true,
         "detail": {
           "url": "https://tmcblog.com/2026/12/01/ahm-hadirkan-penyegaran-warna-baru-honda-gold-wing-2026-makin-mewah-dengan-candy-ardent-red/?utm_source=rss&utm_medium=rss&utm_campaign=ahm-hadirkan-penyegaran-warna-baru-honda-gold-wing-2026-makin-mewah-dengan-candy-ardent-red",
