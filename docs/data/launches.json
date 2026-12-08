@@ -1,8 +1,211 @@
 {
-  "updated_at": "2026-12-06T22:49:29",
+  "updated_at": "2026-12-08T05:03:25",
   "launches": [
     {
-      "id": "95750419b8f8",
+      "id": "e33b3bcfe188",
+      "date": "2026-12-06T13:07:01+07:00",
+      "brand": "Yamaha",
+      "model": "Yamaha MX King 150",
+      "key": "yamaha|mxking150",
+      "ev": false,
+      "specs": {
+        "price": 29200000.0,
+        "engine": "150 cc",
+        "power": "11,3 KW",
+        "torque": "13,8 Nm"
+      },
+      "previous_from_article": {
+        "price": null,
+        "price_delta": null
+      },
+      "compare": [
+        "MX King 150 Blue Pada varian identitas khas Yamaha ini, laburan warna biru yang digunakan kini dibuat lebih gelap ( dark blue ) dibandingkan generasi sebelumnya sehingga memunculkan kesan yang lebih maskulin.",
+        "Tidak ada perubahan dari sisi teknis mesin maupun sasis, Yamaha masih mempertahankan DNA sporty pada MX King 150 dan memfokuskan pembaruan pada permainan colorway yang lebih ekspresif untuk menyambut tahun baru.",
+        "Berikut detail ubahan tampilan pada masing-masing varian warna baru Yamaha MX King 150: 1.",
+        "Nah, dibandingkan versi sebelumnya, Yamaha kini memberikan dominasi warna biru yang terlihat lebih gelap.",
+        "Tampilannya lebih kalem dibanding Cyber City, tetapi tetap memiliki aura agresif khas MX King.",
+        "Dengan harga Rp 29,2 juta OTR Jakarta, kini tinggal selera sampeyan yang menentukan."
+      ],
+      "articles": [
+        {
+          "title": "Yamaha Indonesia Rilis Warna Baru MX King 150 Model 2027",
+          "url": "https://ninja250r.wordpress.com/2026/12/06/yamaha-indonesia-rilis-warna-baru-mx-king-150-model-2027/",
+          "source": "TMC Blog",
+          "published": "2026-12-06T13:07:01+07:00"
+        },
+        {
+          "title": "Breaking !! Yamaha Indonesia Rilis New MX-King 2027….Sangarrrrr !",
+          "url": "https://iwanbanaran.com/news/breaking-yamaha-indonesia-rilis-new-mx-king-2027-sangarrrrr",
+          "source": "Iwan Banaran",
+          "published": "2026-12-07T05:36:29+07:00"
+        }
+      ],
+      "image": "https://ninja250r.wordpress.com/wp-content/uploads/2026/12/mx-king-150-cyber-city.jpg",
+      "highlight": false,
+      "detail": {
+        "url": "https://ninja250r.wordpress.com/2026/12/06/yamaha-indonesia-rilis-warna-baru-mx-king-150-model-2027/",
+        "intro": "Memasuki penghujung tahun 2026, PT Yamaha Indonesia Motor Manufacturing (YIMM) kembali melakukan langkah penyegaran visual ( refreshment ) pada lini produk bebek super andalan mereka. Kali ini giliran sang “Raja Jalanan”, Yamaha MX King 150 , yang resmi mendapatkan tiga pilihan kombinasi warna dan grafis teranyar mulai bulan Desember 2026 ini.",
+        "variants": [
+          {
+            "name": "Cyber City",
+            "price": 29200000.0,
+            "colors": [
+              {
+                "name": "Blue",
+                "new": true,
+                "image": null
+              },
+              {
+                "name": "Black Grey",
+                "new": true,
+                "image": null
+              }
+            ],
+            "notes": [
+              "Tidak ada perubahan dari sisi teknis mesin maupun sasis, Yamaha masih mempertahankan DNA sporty pada MX King 150 dan memfokuskan pembaruan pada permainan colorway yang lebih ekspresif untuk menyambut tahun baru. Ketiga varian warna baru tersebut adalah Blue , Black Grey , dan Cyber City .",
+              "3. MX King 150 Cyber City Melanjutkan tren livery ikonik Yamaha, varian Cyber City tetap dipertahankan dengan eksplorasi warna-warna cerah bernuansa futuristik. Varian ini tampil paling mencolok berkat laburan warna oranye terang pada kedua velg (depan dan belakang) serta aksen di bagian bodi. Warna",
+              "Harga dan Ketersediaan Ketiga pilihan warna terbaru Yamaha MX King 150 (Blue, Black Grey, dan Cyber City) ini sudah mulai didistribusikan ke jaringan diler resmi Yamaha per Desember 2026. Untuk banderolnya, Yamaha memasarkan MX King 150 terbaru ini di angka Rp 29.200.000 ( On The Road Jakarta)."
+            ]
+          },
+          {
+            "name": "Black Grey",
+            "price": null,
+            "colors": [
+              {
+                "name": "Black Grey",
+                "new": null,
+                "image": null
+              }
+            ],
+            "notes": [
+              "2. MX King 150 Black Grey Bagi sobat yang menyukai tampilan lebih garang dan stealth , varian Black Grey hadir mendominasi sekujur bodi dengan perpaduan warna hitam dan abu-abu. Untuk memecah kesan monoton sekaligus memberikan aura agresif, disematkan grafis berwarna merah menyala yang dipadukan den"
+            ]
+          }
+        ],
+        "spec_table": {},
+        "loose_colors": [
+          "Blue"
+        ],
+        "n_images": 0,
+        "image_keys": [],
+        "source": "TMC Blog"
+      },
+      "prev_detail": {
+        "name": "Yamaha MX King 150",
+        "url": "https://www.yamaha-motor.co.id/product/mx-king-150/",
+        "variants": [
+          {
+            "name": "MX King 150 Prima Pramac Livery",
+            "price": null,
+            "colors": [
+              {
+                "name": "Prima Pramac",
+                "hex": "#1a26cb",
+                "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026062207303160354M62891.png",
+                "new": null
+              }
+            ],
+            "notes": []
+          },
+          {
+            "name": "MX King 150 70th Livery",
+            "price": 29400000.0,
+            "colors": [
+              {
+                "name": "70th Livery",
+                "hex": "#ff0000",
+                "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026012212570650164D72125.png",
+                "new": null
+              }
+            ],
+            "notes": []
+          },
+          {
+            "name": "MX King 150",
+            "price": 29200000.0,
+            "colors": [
+              {
+                "name": "Blue Orange",
+                "hex": "#505ba6",
+                "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026120515504440330T62848.png",
+                "new": null
+              },
+              {
+                "name": "Blue (New)",
+                "hex": "#253ea5",
+                "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026120515502254367C84972.png",
+                "new": null
+              },
+              {
+                "name": "Black Grey",
+                "hex": "#000000",
+                "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026120515493512845T2170.png",
+                "new": null
+              },
+              {
+                "name": "Blue",
+                "hex": "#000088",
+                "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2025120815501128784Y48788.png",
+                "new": null
+              },
+              {
+                "name": "CyberCity",
+                "hex": "#5e51ab",
+                "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2025120815502299713A93187.png",
+                "new": null
+              }
+            ],
+            "notes": []
+          }
+        ],
+        "spec_table": {
+          "Tipe Mesin": "Berpendingin cairan, 4 langkah, SOHC, 4 Klep",
+          "Volume Silinder": "149,79 cc",
+          "Perbandingan Kompresi": "10,4 : 1",
+          "Daya Maksimum": "11,3 kW / 8500 rpm",
+          "Torsi Maksimum": "13,8 Nm / 7000 rpm",
+          "Kapasitas Tangki Bensin": "4,2 L",
+          "Sistem Starter": "Elektrik Starter & Kick Starter",
+          "Tipe Battery": "GTZ4V / YTZ4V",
+          "Tipe Rangka": "Backbone",
+          "Suspensi Depan": "Teleskopik",
+          "Suspensi Belakang": "Monoshock",
+          "Rem Depan": "Rem Cakram",
+          "Rem Belakang": "Rem Cakram",
+          "Ban Depan": "90/80-17M/C (46P)",
+          "Ban Belakang": "120/70-17M/C (58P)",
+          "Sistem Bahan Bakar": "Fuel Injection",
+          "Tipe Kopling": "Basah, Kopling Manual , Multiplat",
+          "Tipe Transmisi": "Constant Mesh, 5-kecepatan",
+          "Diameter x Langkah": "57,0 x 58,7 mm",
+          "P x L x T": "1985 mm X 670 mm X 1100 mm",
+          "Jarak Sumbu Roda": "1290 mm",
+          "Jarak Terendah ke Tanah": "155 mm",
+          "Tinggi Tempat Duduk": "795 mm",
+          "Berat Isi": "118 kg",
+          "Tipe Busi": "NGK/CR8E",
+          "Sistem Pengapian": "TCI"
+        },
+        "date": "2026-12-05",
+        "source": "official"
+      },
+      "title": "Yamaha Indonesia Rilis Warna Baru MX King 150 Model 2027",
+      "previous_release": {
+        "id": "7f7af9c4e853",
+        "date": "2026-07-14T12:40:16+07:00",
+        "model": "Yamaha MX King 150",
+        "specs": {
+          "price": 32000000.0,
+          "engine": "150 cc",
+          "power": "15,4 PS",
+          "torque": "13,8 Nm"
+        },
+        "url": "https://iwanbanaran.com/news/breaking-yamaha-rilis-new-mx-king-150-terbaru-2027-edian-warna-gold",
+        "title": "Breaking ! Yamaha Rilis new MX King 150 Terbaru 2027….edian warna gold"
+      }
+    },
+    {
+      "id": "86a6c70efedc",
       "date": "2026-12-05T05:20:33+07:00",
       "brand": "Yamaha",
       "model": "Yamaha Mio M3 125",
@@ -27,12 +230,18 @@
       "articles": [
         {
           "title": "Usung tema Gaming & Sporty, Yamaha Indonesia Rilis Warna baru Mio M3 125",
+          "url": "https://ninja250r.wordpress.com/2026/12/05/usung-tema-gaming-sporty-yamaha-indonesia-rilis-warna-baru-mio-m3-125/",
+          "source": "TMC Blog",
+          "published": "2026-12-05T05:20:33+07:00"
+        },
+        {
+          "title": "Usung tema Gaming & Sporty, Yamaha Indonesia Rilis Warna baru Mio M3 125",
           "url": "https://tmcblog.com/2026/12/05/usung-tema-gaming-sporty-yamaha-indonesia-rilis-warna-baru-mio-m3-125/?utm_source=rss&utm_medium=rss&utm_campaign=usung-tema-gaming-sporty-yamaha-indonesia-rilis-warna-baru-mio-m3-125",
           "source": "TMC Blog",
           "published": "2026-12-05T05:20:33+07:00"
         }
       ],
-      "image": "https://cdn.tmcblog.com/2026/12/New-Colour-Mio-M3-2026_2.avif",
+      "image": "https://ninja250r.wordpress.com/wp-content/uploads/2026/12/129c8-new-colour-mio-m3-2026_3.avif",
       "highlight": false,
       "detail": {
         "url": "https://tmcblog.com/2026/12/05/usung-tema-gaming-sporty-yamaha-indonesia-rilis-warna-baru-mio-m3-125/?utm_source=rss&utm_medium=rss&utm_campaign=usung-tema-gaming-sporty-yamaha-indonesia-rilis-warna-baru-mio-m3-125",
@@ -423,7 +632,7 @@
       "previous_release": null
     },
     {
-      "id": "cd0f389ac2b2",
+      "id": "504517171d5b",
       "date": "2026-12-01T00:01:16+07:00",
       "brand": "Honda",
       "model": "Honda Gold Wing",
@@ -449,6 +658,12 @@
       "articles": [
         {
           "title": "AHM Hadirkan Penyegaran Warna Baru Honda Gold Wing 2026: Makin Mewah dengan Candy Ardent Red!",
+          "url": "https://ninja250r.wordpress.com/2026/12/01/ahm-hadirkan-penyegaran-warna-baru-honda-gold-wing-2026-makin-mewah-dengan-candy-ardent-red/",
+          "source": "TMC Blog",
+          "published": "2026-12-01T00:01:16+07:00"
+        },
+        {
+          "title": "AHM Hadirkan Penyegaran Warna Baru Honda Gold Wing 2026: Makin Mewah dengan Candy Ardent Red!",
           "url": "https://tmcblog.com/2026/12/01/ahm-hadirkan-penyegaran-warna-baru-honda-gold-wing-2026-makin-mewah-dengan-candy-ardent-red/?utm_source=rss&utm_medium=rss&utm_campaign=ahm-hadirkan-penyegaran-warna-baru-honda-gold-wing-2026-makin-mewah-dengan-candy-ardent-red",
           "source": "TMC Blog",
           "published": "2026-12-01T00:01:16+07:00"
@@ -460,7 +675,7 @@
           "published": "2026-12-01T05:35:34+07:00"
         }
       ],
-      "image": "https://cdn.tmcblog.com/2026/11/2026-GOLDWING_studio_A002_Tour_DCTAirBag_R-367C_CANDY_ARDENT_RED_Silver_Trim_Silver_Head_RhSide_S.avif",
+      "image": "https://ninja250r.wordpress.com/wp-content/uploads/2026/12/a96fd-2026-goldwing_studio_a004_tour_dctairbag_r-367c_candy_ardent_red_silver_trim_silver_head_sidestand_s.avif",
       "highlight": true,
       "detail": {
         "url": "https://iwanbanaran.com/news/breaking-ahm-rilis-new-gold-wing-2027-jadi-makin-mewahhhh",
