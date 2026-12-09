@@ -1,8 +1,191 @@
 {
-  "updated_at": "2026-12-08T05:03:27",
+  "updated_at": "2026-12-09T01:53:57",
   "launches": [
     {
-      "id": "e33b3bcfe188",
+      "id": "52af26cc28c3",
+      "date": "2026-12-08T15:00:34+07:00",
+      "brand": "Honda",
+      "model": "Honda Vario 125 Street",
+      "key": "honda|vario125street",
+      "ev": false,
+      "specs": {
+        "price": 32900000.0,
+        "engine": "124,9 cc",
+        "power": "8,5 KW",
+        "torque": null
+      },
+      "previous_from_article": {
+        "price": null,
+        "price_delta": null
+      },
+      "compare": [
+        "Nggak heran kalau Honda memberikan sentuhan kosmetik warna yang jauh lebih berani dan fresh dibanding versi standar!",
+        "Ditambah lagi dengan striping samping berdesain kontemporer serta lampu depan LED tajam yang klaimnya punya sorot lampu jauh ( high beam ) 10% lebih terang dibanding generasi sebelumnya, tongkrongan motor ini langsung naik kelas!"
+      ],
+      "articles": [
+        {
+          "title": "Honda Rilis New Vario 125 Street (Click 125 Street)..Pilihan Warnanya bikin Ngiler Cak!!",
+          "url": "https://iwanbanaran.com/news/honda-rilis-new-vario-125-street-click-125-street-pilihan-warnanya-bikin-ngiler-cak",
+          "source": "Iwan Banaran",
+          "published": "2026-12-08T15:00:34+07:00"
+        }
+      ],
+      "image": "https://cdn.iwanbanaran.com/2026/12/honda-Vario-Street-10.webp",
+      "highlight": false,
+      "detail": {
+        "url": "https://iwanbanaran.com/news/honda-rilis-new-vario-125-street-click-125-street-pilihan-warnanya-bikin-ngiler-cak",
+        "intro": "Cakkk… pergerakan Honda di kawasan Asia Tenggara memang nggak pernah bisa ditebak dan selalu bikin heboh! Setelah sukses mencuri perhatian publik di Indonesia, Filipina, hingga meluncur resmi di Malaysia pada April 2026 lalu, kini negeri Jiran kembali merilis New Honda Click 125 Street (di tanah air kita kenal sebagai Vario 125 Street ) terbaru.",
+        "variants": [
+          {
+            "name": "Sporty",
+            "price": null,
+            "colors": [
+              {
+                "name": "Pearl Metalloid White",
+                "new": null,
+                "image": null
+              },
+              {
+                "name": "Putih",
+                "new": null,
+                "image": null
+              }
+            ],
+            "notes": [
+              "Pearl Metalloid White (Putih Mutiara Grafis Sporty) Buat sampeyan yang demen tampilan bersih, cerah, tapi tetap teriak aura street-style , kelir putih mutiara ini juaranya! Cat dasarnya punya pendaran mutiara yang mewah saat terkena sinar matahari, lalu dipadukan dengan grafis striping modern di sis"
+            ]
+          }
+        ],
+        "spec_table": {},
+        "loose_colors": [
+          "Mat Cyber Grape Metallic",
+          "Ungu",
+          "Pearl Metalloid White"
+        ],
+        "n_images": 16,
+        "image_keys": [
+          "https 3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fhonda vario street 10 webp w 860",
+          "iklan iwanbanaran 728x174p iwb webp",
+          "tps 3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fhonda vario street 1 2 webp w 1027",
+          "tps 3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fhonda vario street 5 1 webp w 1106",
+          "https 3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fhonda vario street 1 webp w 1448",
+          "a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fhonda vario street 7 768x502 webp w 768",
+          "2f 2fcdn iwanbanaran com 2f2026 2f12 2fhonda vario street 2 1 768x576 webp w 768",
+          "a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fhonda vario street 6 768x495 webp w 768",
+          "2f 2fcdn iwanbanaran com 2f2026 2f12 2fhonda vario street 1 1 768x576 webp w 768",
+          "2f 2fcdn iwanbanaran com 2f2026 2f12 2fhonda vario street 4 1 768x512 webp w 768",
+          "a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fhonda vario street 5 768x576 webp w 768",
+          "2f 2fcdn iwanbanaran com 2f2026 2f12 2fhonda vario street 3 1 768x548 webp w 768",
+          "a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fhonda vario street 3 768x576 webp w 768",
+          "2f 2fcdn iwanbanaran com 2f2026 2f12 2fhonda vario street 2 2 768x589 webp w 768",
+          "a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fhonda vario street 8 768x469 webp w 768",
+          "a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fhonda vario street 9 768x576 webp w 768"
+        ],
+        "source": "Iwan Banaran"
+      },
+      "prev_detail": {
+        "url": "https://iwanbanaran.com/news/bedah-perbedaan-honda-new-vario-125-street-vs-standart-honda-memang-kurang-ajar",
+        "intro": "Cakk….ternyata cukup banyak yang bertanya ke IWB tentang perbedaan Honda New Vario 125 Street vs Standart. Hal ini memang penting cak karena gara-gara perbedaan konstruksi stang, feel riding memang berbeda total (sudah IWB bahas pada artikel sebelumnya disini ).",
+        "variants": [
+          {
+            "name": "Sporty",
+            "price": null,
+            "colors": [
+              {
+                "name": "Street Black Purple",
+                "new": null,
+                "image": null
+              },
+              {
+                "name": "Street Black White",
+                "new": null,
+                "image": null
+              },
+              {
+                "name": "Advance Matte Red",
+                "new": null,
+                "image": null
+              },
+              {
+                "name": "Advance Blue",
+                "new": null,
+                "image": null
+              },
+              {
+                "name": "Sporty Black",
+                "new": null,
+                "image": null
+              }
+            ],
+            "notes": [
+              "Pilihan Warna | Warna-warna dengan aksen yang lebih berani/ekspresif (Street Black Coral, Street Black Purple, Street Black White). | Warna-warna standar yang sporty (Advance Matte Red, Advance Blue, Sporty Black, dll.)."
+            ]
+          },
+          {
+            "name": "Standard",
+            "price": 26400000.0,
+            "colors": [],
+            "notes": [
+              "Setang Kemudi | Naked Handlebar (Setang Telanjang) | berbahan aluminium. Lebih lebar (+70 mm), lebih tinggi (+41 mm), dan lebih mundur (+64 mm). | Konvensional | (Tertutup cover plastik).",
+              "Speedometer | Desain | terpisah | (lebih tinggi dengan cover khusus menyesuaikan setang naked). | Desain menyatu dengan cover setang (konvensional).",
+              "Gaya/Tampilan | Lebih berkarakter | street-style | , ekspresif, minimalis, dan energik. Seringkali menggunakan warna velg yang kontras/cerah. | Lebih berkarakter | sporty | dan elegan dengan desain cover setang yang futuristik."
+            ]
+          },
+          {
+            "name": "Vario",
+            "price": 26400000.0,
+            "colors": [],
+            "notes": []
+          },
+          {
+            "name": "Smart Key",
+            "price": 24000000.0,
+            "colors": [],
+            "notes": []
+          },
+          {
+            "name": "CBS",
+            "price": 26000000.0,
+            "colors": [],
+            "notes": [
+              "Sistem Pengereman: Sama-sama menggunakan Combi Brake System (CBS) dan Wavy Disc Brake di depan."
+            ]
+          }
+        ],
+        "spec_table": {},
+        "loose_colors": [],
+        "n_images": 28,
+        "image_keys": [
+          "fcdn iwanbanaran com 2f2025 2f12 2fvario 125 street vs vario standart webp w 860",
+          " 2fcdn iwanbanaran com 2f2025 2f12 2fvario street vs vario standar 7 webp w 1200",
+          " 2fcdn iwanbanaran com 2f2025 2f12 2fvario street vs vario standar 4 webp w 1200",
+          "iklan iwanbanaran 728x174p iwb webp",
+          " 2fcdn iwanbanaran com 2f2025 2f12 2fvario street vs vario standar 1 webp w 1200",
+          "naran com 2f2025 2f12 2fvario street dan new vario sandart 17 300x353 webp w 300",
+          "dn iwanbanaran com 2f2025 2f12 2fnew vario 125 street 2026 11 300x401 webp w 300",
+          "naran com 2f2025 2f12 2fvario street dan new vario sandart 14 300x187 webp w 300",
+          "naran com 2f2025 2f12 2fvario street dan new vario sandart 15 300x198 webp w 300",
+          "naran com 2f2025 2f12 2fvario street dan new vario sandart 13 300x417 webp w 300",
+          "anaran com 2f2025 2f12 2fvario street dan new vario sandart 2 271x420 webp w 271",
+          "naran com 2f2025 2f12 2fvario street dan new vario sandart 19 290x420 webp w 290",
+          "anaran com 2f2025 2f12 2fvario street dan new vario sandart 10 100x70 webp w 200",
+          "anaran com 2f2025 2f12 2fvario street dan new vario sandart 8 300x202 webp w 300",
+          "banaran com 2f2025 2f12 2fvario street dan new vario sandart 9 100x70 webp w 200",
+          "anaran com 2f2025 2f12 2fvario street dan new vario sandart 7 300x199 webp w 300",
+          "banaran com 2f2025 2f12 2fvario street dan new vario sandart 6 100x70 webp w 200",
+          "anaran com 2f2025 2f12 2fvario street dan new vario sandart 5 300x193 webp w 300",
+          "anaran com 2f2025 2f12 2fvario street dan new vario sandart 4 300x198 webp w 300",
+          "naran com 2f2025 2f12 2fvario street dan new vario sandart 24 300x203 webp w 300"
+        ],
+        "title": "Bedah Perbedaan Honda New Vario 125 Street vs Standart…Honda memang kurang ajar",
+        "date": "2025-12-10T00:00:00",
+        "source": "artikel"
+      },
+      "title": "Honda Rilis New Vario 125 Street (Click 125 Street)..Pilihan Warnanya bikin Ngiler Cak!!",
+      "previous_release": null
+    },
+    {
+      "id": "7387212dd9ca",
       "date": "2026-12-06T13:07:01+07:00",
       "brand": "Yamaha",
       "model": "Yamaha MX King 150",
@@ -29,6 +212,12 @@
       "articles": [
         {
           "title": "Yamaha Indonesia Rilis Warna Baru MX King 150 Model 2027",
+          "url": "https://tmcblog.com/2026/12/06/yamaha-indonesia-rilis-warna-baru-mx-king-150-model-2027/",
+          "source": "TMC Blog",
+          "published": "2026-12-06T13:07:01+07:00"
+        },
+        {
+          "title": "Yamaha Indonesia Rilis Warna Baru MX King 150 Model 2027",
           "url": "https://ninja250r.wordpress.com/2026/12/06/yamaha-indonesia-rilis-warna-baru-mx-king-150-model-2027/",
           "source": "TMC Blog",
           "published": "2026-12-06T13:07:01+07:00"
@@ -40,10 +229,10 @@
           "published": "2026-12-07T05:36:29+07:00"
         }
       ],
-      "image": "https://ninja250r.wordpress.com/wp-content/uploads/2026/12/mx-king-150-cyber-city.jpg",
+      "image": "https://tmcblog.com/wp-content/uploads/2026/12/8ec28-mx-king-150-blue.avif",
       "highlight": false,
       "detail": {
-        "url": "https://ninja250r.wordpress.com/2026/12/06/yamaha-indonesia-rilis-warna-baru-mx-king-150-model-2027/",
+        "url": "https://tmcblog.com/2026/12/06/yamaha-indonesia-rilis-warna-baru-mx-king-150-model-2027/",
         "intro": "Memasuki penghujung tahun 2026, PT Yamaha Indonesia Motor Manufacturing (YIMM) kembali melakukan langkah penyegaran visual ( refreshment ) pada lini produk bebek super andalan mereka. Kali ini giliran sang “Raja Jalanan”, Yamaha MX King 150 , yang resmi mendapatkan tiga pilihan kombinasi warna dan grafis teranyar mulai bulan Desember 2026 ini.",
         "variants": [
           {
@@ -205,7 +394,7 @@
       }
     },
     {
-      "id": "86a6c70efedc",
+      "id": "d5ea65d48f5f",
       "date": "2026-12-05T05:20:33+07:00",
       "brand": "Yamaha",
       "model": "Yamaha Mio M3 125",
@@ -230,6 +419,12 @@
       "articles": [
         {
           "title": "Usung tema Gaming & Sporty, Yamaha Indonesia Rilis Warna baru Mio M3 125",
+          "url": "https://tmcblog.com/2026/12/05/usung-tema-gaming-sporty-yamaha-indonesia-rilis-warna-baru-mio-m3-125/",
+          "source": "TMC Blog",
+          "published": "2026-12-05T05:20:33+07:00"
+        },
+        {
+          "title": "Usung tema Gaming & Sporty, Yamaha Indonesia Rilis Warna baru Mio M3 125",
           "url": "https://ninja250r.wordpress.com/2026/12/05/usung-tema-gaming-sporty-yamaha-indonesia-rilis-warna-baru-mio-m3-125/",
           "source": "TMC Blog",
           "published": "2026-12-05T05:20:33+07:00"
@@ -241,7 +436,7 @@
           "published": "2026-12-05T05:20:33+07:00"
         }
       ],
-      "image": "https://ninja250r.wordpress.com/wp-content/uploads/2026/12/129c8-new-colour-mio-m3-2026_3.avif",
+      "image": "https://tmcblog.com/wp-content/uploads/2026/12/c1b2c-new-colour-mio-m3-2026_2.avif",
       "highlight": false,
       "detail": {
         "url": "https://tmcblog.com/2026/12/05/usung-tema-gaming-sporty-yamaha-indonesia-rilis-warna-baru-mio-m3-125/?utm_source=rss&utm_medium=rss&utm_campaign=usung-tema-gaming-sporty-yamaha-indonesia-rilis-warna-baru-mio-m3-125",
@@ -632,7 +827,7 @@
       "previous_release": null
     },
     {
-      "id": "504517171d5b",
+      "id": "3c827aa3d00d",
       "date": "2026-12-01T00:01:16+07:00",
       "brand": "Honda",
       "model": "Honda Gold Wing",
@@ -658,6 +853,12 @@
       "articles": [
         {
           "title": "AHM Hadirkan Penyegaran Warna Baru Honda Gold Wing 2026: Makin Mewah dengan Candy Ardent Red!",
+          "url": "https://tmcblog.com/2026/12/01/ahm-hadirkan-penyegaran-warna-baru-honda-gold-wing-2026-makin-mewah-dengan-candy-ardent-red/",
+          "source": "TMC Blog",
+          "published": "2026-12-01T00:01:16+07:00"
+        },
+        {
+          "title": "AHM Hadirkan Penyegaran Warna Baru Honda Gold Wing 2026: Makin Mewah dengan Candy Ardent Red!",
           "url": "https://ninja250r.wordpress.com/2026/12/01/ahm-hadirkan-penyegaran-warna-baru-honda-gold-wing-2026-makin-mewah-dengan-candy-ardent-red/",
           "source": "TMC Blog",
           "published": "2026-12-01T00:01:16+07:00"
@@ -675,7 +876,7 @@
           "published": "2026-12-01T05:35:34+07:00"
         }
       ],
-      "image": "https://ninja250r.wordpress.com/wp-content/uploads/2026/12/a96fd-2026-goldwing_studio_a004_tour_dctairbag_r-367c_candy_ardent_red_silver_trim_silver_head_sidestand_s.avif",
+      "image": "https://tmcblog.com/wp-content/uploads/2026/12/2f0c1-2026-goldwing_studio_a002_tour_dctairbag_r-367c_candy_ardent_red_silver_trim_silver_head_rhside_s.avif",
       "highlight": true,
       "detail": {
         "url": "https://iwanbanaran.com/news/breaking-ahm-rilis-new-gold-wing-2027-jadi-makin-mewahhhh",
