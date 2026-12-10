@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-09T08:53:58+07:00",
+  "updated_at": "2026-12-10T13:19:07+07:00",
   "periods": [
     {
       "period": "2026-12-H1",
       "label": "1 – 15 Desember 2026",
       "start": "2026-12-01",
       "end": "2026-12-15",
-      "count": 121,
-      "generated_at": "2026-12-09T08:51:40+07:00",
+      "count": 129,
+      "generated_at": "2026-12-10T13:16:34+07:00",
       "file": "data/periods/2026-12-H1.json"
     },
     {
