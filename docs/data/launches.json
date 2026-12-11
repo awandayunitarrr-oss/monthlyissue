@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T06:19:10",
+  "updated_at": "2026-12-11T08:07:40",
   "launches": [
     {
       "id": "52af26cc28c3",
@@ -84,101 +84,35 @@
         "source": "Iwan Banaran"
       },
       "prev_detail": {
-        "url": "https://iwanbanaran.com/news/bedah-perbedaan-honda-new-vario-125-street-vs-standart-honda-memang-kurang-ajar",
-        "intro": "Cakk….ternyata cukup banyak yang bertanya ke IWB tentang perbedaan Honda New Vario 125 Street vs Standart. Hal ini memang penting cak karena gara-gara perbedaan konstruksi stang, feel riding memang berbeda total (sudah IWB bahas pada artikel sebelumnya disini ).",
+        "url": "https://iwanbanaran.com/news/breaking-honda-rilis-new-vario-125-terbaru-2025-keren-cakkk",
+        "intro": "Cakkkk….disaat kita kasak-kusuk menerawang New Vario 125, dilalah perkemarin dipastikan Honda bikin kejutan dengan meluncurkan generasi terbaru Vario. Generasi yang disebut versi 2025…wowww keren cak.",
         "variants": [
           {
-            "name": "Sporty",
-            "price": null,
-            "colors": [
-              {
-                "name": "Street Black Purple",
-                "new": null,
-                "image": null
-              },
-              {
-                "name": "Street Black White",
-                "new": null,
-                "image": null
-              },
-              {
-                "name": "Advance Matte Red",
-                "new": null,
-                "image": null
-              },
-              {
-                "name": "Advance Blue",
-                "new": null,
-                "image": null
-              },
-              {
-                "name": "Sporty Black",
-                "new": null,
-                "image": null
-              }
-            ],
-            "notes": [
-              "Pilihan Warna | Warna-warna dengan aksen yang lebih berani/ekspresif (Street Black Coral, Street Black Purple, Street Black White). | Warna-warna standar yang sporty (Advance Matte Red, Advance Blue, Sporty Black, dll.)."
-            ]
-          },
-          {
-            "name": "Standard",
-            "price": 26400000.0,
-            "colors": [],
-            "notes": [
-              "Setang Kemudi | Naked Handlebar (Setang Telanjang) | berbahan aluminium. Lebih lebar (+70 mm), lebih tinggi (+41 mm), dan lebih mundur (+64 mm). | Konvensional | (Tertutup cover plastik).",
-              "Speedometer | Desain | terpisah | (lebih tinggi dengan cover khusus menyesuaikan setang naked). | Desain menyatu dengan cover setang (konvensional).",
-              "Gaya/Tampilan | Lebih berkarakter | street-style | , ekspresif, minimalis, dan energik. Seringkali menggunakan warna velg yang kontras/cerah. | Lebih berkarakter | sporty | dan elegan dengan desain cover setang yang futuristik."
-            ]
-          },
-          {
-            "name": "Vario",
-            "price": 26400000.0,
-            "colors": [],
-            "notes": []
-          },
-          {
-            "name": "Smart Key",
+            "name": "Semua tipe",
             "price": 24000000.0,
             "colors": [],
             "notes": []
-          },
-          {
-            "name": "CBS",
-            "price": 26000000.0,
-            "colors": [],
-            "notes": [
-              "Sistem Pengereman: Sama-sama menggunakan Combi Brake System (CBS) dan Wavy Disc Brake di depan."
-            ]
           }
         ],
         "spec_table": {},
         "loose_colors": [],
-        "n_images": 28,
+        "n_images": 12,
         "image_keys": [
-          "fcdn iwanbanaran com 2f2025 2f12 2fvario 125 street vs vario standart webp w 860",
-          " 2fcdn iwanbanaran com 2f2025 2f12 2fvario street vs vario standar 7 webp w 1200",
-          " 2fcdn iwanbanaran com 2f2025 2f12 2fvario street vs vario standar 4 webp w 1200",
+          "url https 3a 2f 2fcdn iwanbanaran com 2f2025 2f07 2fnew vario 125 1 2 webp w 860",
           "iklan iwanbanaran 728x174p iwb webp",
-          " 2fcdn iwanbanaran com 2f2025 2f12 2fvario street vs vario standar 1 webp w 1200",
-          "naran com 2f2025 2f12 2fvario street dan new vario sandart 17 300x353 webp w 300",
-          "dn iwanbanaran com 2f2025 2f12 2fnew vario 125 street 2026 11 300x401 webp w 300",
-          "naran com 2f2025 2f12 2fvario street dan new vario sandart 14 300x187 webp w 300",
-          "naran com 2f2025 2f12 2fvario street dan new vario sandart 15 300x198 webp w 300",
-          "naran com 2f2025 2f12 2fvario street dan new vario sandart 13 300x417 webp w 300",
-          "anaran com 2f2025 2f12 2fvario street dan new vario sandart 2 271x420 webp w 271",
-          "naran com 2f2025 2f12 2fvario street dan new vario sandart 19 290x420 webp w 290",
-          "anaran com 2f2025 2f12 2fvario street dan new vario sandart 10 100x70 webp w 200",
-          "anaran com 2f2025 2f12 2fvario street dan new vario sandart 8 300x202 webp w 300",
-          "banaran com 2f2025 2f12 2fvario street dan new vario sandart 9 100x70 webp w 200",
-          "anaran com 2f2025 2f12 2fvario street dan new vario sandart 7 300x199 webp w 300",
-          "banaran com 2f2025 2f12 2fvario street dan new vario sandart 6 100x70 webp w 200",
-          "anaran com 2f2025 2f12 2fvario street dan new vario sandart 5 300x193 webp w 300",
-          "anaran com 2f2025 2f12 2fvario street dan new vario sandart 4 300x198 webp w 300",
-          "naran com 2f2025 2f12 2fvario street dan new vario sandart 24 300x203 webp w 300"
+          " url https 3a 2f 2fcdn iwanbanaran com 2f2025 2f07 2fnew vario 125 4 webp w 1300",
+          "ps 3a 2f 2fcdn iwanbanaran com 2f2025 2f07 2fnew vario 125 4 2 100x70 webp w 200",
+          "s 3a 2f 2fcdn iwanbanaran com 2f2025 2f07 2fnew vario 125 2 2 628x420 webp w 628",
+          "ps 3a 2f 2fcdn iwanbanaran com 2f2025 2f07 2fnew vario 125 4 3 100x70 webp w 200",
+          "tps 3a 2f 2fcdn iwanbanaran com 2f2025 2f07 2fnew vario 125 2 3 80x60 webp w 200",
+          "s 3a 2f 2fcdn iwanbanaran com 2f2025 2f07 2fnew vario 125 1 3 666x420 webp w 666",
+          "tps 3a 2f 2fcdn iwanbanaran com 2f2025 2f07 2fnew vario 125 3 2 80x60 webp w 200",
+          "https 3a 2f 2fcdn iwanbanaran com 2f2025 2f07 2fnew vario 125 3 80x60 webp w 200",
+          "tps 3a 2f 2fcdn iwanbanaran com 2f2025 2f07 2fnew vario 125 1 218x150 webp w 218",
+          "tps 3a 2f 2fcdn iwanbanaran com 2f2025 2f07 2fnew vario 125 5 356x220 webp w 356"
         ],
-        "title": "Bedah Perbedaan Honda New Vario 125 Street vs Standart…Honda memang kurang ajar",
-        "date": "2025-12-10T00:00:00",
+        "title": "Breaking ! Honda Rilis New Vario 125 Terbaru 2025…Keren Cakkk",
+        "date": "2025-07-08T00:00:00",
         "source": "artikel"
       },
       "title": "Honda Rilis New Vario 125 Street (Click 125 Street)..Pilihan Warnanya bikin Ngiler Cak!!",
