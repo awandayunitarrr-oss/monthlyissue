@@ -1,6 +1,79 @@
 {
-  "updated_at": "2026-12-12T08:16:45",
+  "updated_at": "2026-12-13T06:28:24",
   "launches": [
+    {
+      "id": "d78cb659b77d",
+      "date": "2026-12-12T17:46:35+07:00",
+      "brand": "Kawasaki",
+      "model": "Kawasaki Ninja ZX-10R",
+      "key": "kawasaki|ninjazx10r",
+      "ev": false,
+      "specs": {
+        "price": 582000000.0,
+        "engine": "998 cc",
+        "power": null,
+        "torque": null
+      },
+      "previous_from_article": {
+        "price": null,
+        "price_delta": null
+      },
+      "compare": [
+        "Pabrikan hanya memberikan data komparasi relatif terhadap generasi sebelumnya (model 2021–2025 yang masih menggunakan integrated winglets di dalam cowling ), dengan rincian sebagai berikut: Peningkatan Downforce : Sekitar 25% lebih besar dibandingkan winglet terintegrasi pada generasi sebelumnya.",
+        "Peningkatan Drag (Hambatan Udara): Sangat minim, hanya naik sekitar 0,3% dibandingkan model sebelumnya meskipun ukuran winglet eksternalnya jauh lebih besar.",
+        "Kawasaki Ninja ZX-10R Model 2026 Downforce Winglet Lebih Besar, Harga Rp 582 Jutaan.",
+        "Berikut poin-poin ubahan dan detail utama dari Ninja ZX-10R MY 2026 Yang dijual KMI Untuk Pasar Indonesia : Aerodinamika & Sasis: Ubahan visual paling mencolok ada di fascia depan yang kini mengadopsi winglet aerodinamis berukuran lebih besar untuk mendongkrak downforce di kecepatan tinggi.",
+        "Mesin 998cc Inline Four Tetap Dipertahankan Masuk ke sektor jantung pacu, Kawasaki masih mengandalkan mesin 998cc, liquid-cooled, 4-stroke, In-Line Four.",
+        "Motor yang punya DNA kental WorldSBK ini mendapatkan sejumlah pembaruan penting."
+      ],
+      "articles": [
+        {
+          "title": "Resmi Rilis di Indonesia! Kawasaki Ninja ZX-10R Model 2026 Downforce Winglet Lebih Besar, Harga Rp 582 Jutaan",
+          "url": "https://tmcblog.com/2026/12/12/resmi-rilis-di-indonesia-kawasaki-ninja-zx-10r-model-2026-downforce-winglet-lebih-besar-harga-rp-582-jutaan/",
+          "source": "TMC Blog",
+          "published": "2026-12-12T17:46:35+07:00"
+        },
+        {
+          "title": "Kawasaki Ninja ZX-10R 2026 Resmi Meluncur di Indonesia, Winglet Makin Gede, Harga Tembus Rp582 Juta!",
+          "url": "https://iwanbanaran.com/news/kawasaki-ninja-zx-10r-2026-resmi-meluncur-di-indonesia-winglet-makin-gede-harga-tembus-rp582-juta",
+          "source": "Iwan Banaran",
+          "published": "2026-12-13T06:02:41+07:00"
+        }
+      ],
+      "image": "https://i0.wp.com/tmcblog.com/wp-content/uploads/2026/12/26-ZX1003A-G202-GN1.jpg?resize=1024%2C683&ssl=1",
+      "highlight": false,
+      "detail": {
+        "url": "https://tmcblog.com/2026/12/12/resmi-rilis-di-indonesia-kawasaki-ninja-zx-10r-model-2026-downforce-winglet-lebih-besar-harga-rp-582-jutaan/",
+        "intro": "Hari ini (12/12/2026) PT Kawasaki Motor Indonesia (KMI) secara resmi memperkenalkan Kawasaki Ninja ZX-10R Model Year 2026 untuk pasar tanah air. Bawa DNA kental dari ajang WorldSBK, versi penyegaran ini fokus pada sektor aerodinamika, revisi geometri sasis, serta upgrade perangkat elektronik.",
+        "variants": [
+          {
+            "name": "Semua tipe",
+            "price": 582100000.0,
+            "colors": [
+              {
+                "name": "Lime Green",
+                "new": null,
+                "image": null
+              },
+              {
+                "name": "Blue",
+                "new": null,
+                "image": null
+              }
+            ],
+            "notes": []
+          }
+        ],
+        "spec_table": {},
+        "loose_colors": [],
+        "n_images": 0,
+        "image_keys": [],
+        "source": "TMC Blog"
+      },
+      "prev_detail": null,
+      "title": "Resmi Rilis di Indonesia! Kawasaki Ninja ZX-10R Model 2026 Downforce Winglet Lebih Besar, Harga Rp 582 Jutaan",
+      "previous_release": null
+    },
     {
       "id": "52af26cc28c3",
       "date": "2026-12-08T15:00:34+07:00",
