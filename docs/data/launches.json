@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T06:28:26",
+  "updated_at": "2026-12-14T06:43:44",
   "launches": [
     {
       "id": "d78cb659b77d",
@@ -34,7 +34,7 @@
           "published": "2026-12-12T17:46:35+07:00"
         },
         {
-          "title": "Kawasaki Ninja ZX-10R 2026 Resmi Meluncur di Indonesia, Winglet Makin Gede, Harga Tembus Rp582 Juta!",
+          "title": "Kawasaki Ninja ZX-10R 2026 Resmi Meluncur di Indonesia, Winglet Makin Gede, Harga Tembus Rp582 Juta",
           "url": "https://iwanbanaran.com/news/kawasaki-ninja-zx-10r-2026-resmi-meluncur-di-indonesia-winglet-makin-gede-harga-tembus-rp582-juta",
           "source": "Iwan Banaran",
           "published": "2026-12-13T06:02:41+07:00"
@@ -97,13 +97,13 @@
       ],
       "articles": [
         {
-          "title": "Honda Rilis New Vario 125 Street (Click 125 Street)..Pilihan Warnanya bikin Ngiler Cak!!",
+          "title": "Honda Rilis New Vario 125 Street (Click 125 Street) — Pilihan Warnanya bikin Ngiler Cak",
           "url": "https://iwanbanaran.com/news/honda-rilis-new-vario-125-street-click-125-street-pilihan-warnanya-bikin-ngiler-cak",
           "source": "Iwan Banaran",
           "published": "2026-12-08T15:00:34+07:00"
         }
       ],
-      "image": "https://cdn.iwanbanaran.com/2026/12/honda-Vario-Street-10.webp",
+      "image": "https://iwanbanaran.com/api/og/honda-rilis-new-vario-125-street-click-125-street-pilihan-warnanya-bikin-ngiler-cak",
       "highlight": false,
       "detail": {
         "url": "https://iwanbanaran.com/news/honda-rilis-new-vario-125-street-click-125-street-pilihan-warnanya-bikin-ngiler-cak",
@@ -157,38 +157,104 @@
         "source": "Iwan Banaran"
       },
       "prev_detail": {
-        "url": "https://iwanbanaran.com/news/breaking-honda-rilis-new-vario-125-terbaru-2025-keren-cakkk",
-        "intro": "Cakkkk….disaat kita kasak-kusuk menerawang New Vario 125, dilalah perkemarin dipastikan Honda bikin kejutan dengan meluncurkan generasi terbaru Vario. Generasi yang disebut versi 2025…wowww keren cak.",
+        "url": "https://iwanbanaran.com/news/bedah-perbedaan-honda-new-vario-125-street-vs-standart-honda-memang-kurang-ajar",
+        "intro": "Cakk….ternyata cukup banyak yang bertanya ke IWB tentang perbedaan Honda New Vario 125 Street vs Standart. Hal ini memang penting cak karena gara-gara perbedaan konstruksi stang, feel riding memang berbeda total (sudah IWB bahas pada artikel sebelumnya disini ).",
         "variants": [
           {
-            "name": "Semua tipe",
+            "name": "Sporty",
+            "price": null,
+            "colors": [
+              {
+                "name": "Street Black Purple",
+                "new": null,
+                "image": null
+              },
+              {
+                "name": "Street Black White",
+                "new": null,
+                "image": null
+              },
+              {
+                "name": "Advance Matte Red",
+                "new": null,
+                "image": null
+              },
+              {
+                "name": "Advance Blue",
+                "new": null,
+                "image": null
+              },
+              {
+                "name": "Sporty Black",
+                "new": null,
+                "image": null
+              }
+            ],
+            "notes": [
+              "Pilihan Warna | Warna-warna dengan aksen yang lebih berani/ekspresif (Street Black Coral, Street Black Purple, Street Black White). | Warna-warna standar yang sporty (Advance Matte Red, Advance Blue, Sporty Black, dll.)."
+            ]
+          },
+          {
+            "name": "Standard",
+            "price": 26400000.0,
+            "colors": [],
+            "notes": [
+              "Setang Kemudi | Naked Handlebar (Setang Telanjang) | berbahan aluminium. Lebih lebar (+70 mm), lebih tinggi (+41 mm), dan lebih mundur (+64 mm). | Konvensional | (Tertutup cover plastik).",
+              "Speedometer | Desain | terpisah | (lebih tinggi dengan cover khusus menyesuaikan setang naked). | Desain menyatu dengan cover setang (konvensional).",
+              "Gaya/Tampilan | Lebih berkarakter | street-style | , ekspresif, minimalis, dan energik. Seringkali menggunakan warna velg yang kontras/cerah. | Lebih berkarakter | sporty | dan elegan dengan desain cover setang yang futuristik."
+            ]
+          },
+          {
+            "name": "Vario",
+            "price": 26400000.0,
+            "colors": [],
+            "notes": []
+          },
+          {
+            "name": "Smart Key",
             "price": 24000000.0,
             "colors": [],
             "notes": []
+          },
+          {
+            "name": "CBS",
+            "price": 26000000.0,
+            "colors": [],
+            "notes": [
+              "Sistem Pengereman: Sama-sama menggunakan Combi Brake System (CBS) dan Wavy Disc Brake di depan."
+            ]
           }
         ],
         "spec_table": {},
         "loose_colors": [],
-        "n_images": 12,
+        "n_images": 28,
         "image_keys": [
-          "url https 3a 2f 2fcdn iwanbanaran com 2f2025 2f07 2fnew vario 125 1 2 webp w 860",
+          "fcdn iwanbanaran com 2f2025 2f12 2fvario 125 street vs vario standart webp w 860",
+          " 2fcdn iwanbanaran com 2f2025 2f12 2fvario street vs vario standar 7 webp w 1200",
+          " 2fcdn iwanbanaran com 2f2025 2f12 2fvario street vs vario standar 4 webp w 1200",
           "iklan iwanbanaran 728x174p iwb webp",
-          " url https 3a 2f 2fcdn iwanbanaran com 2f2025 2f07 2fnew vario 125 4 webp w 1300",
-          "ps 3a 2f 2fcdn iwanbanaran com 2f2025 2f07 2fnew vario 125 4 2 100x70 webp w 200",
-          "s 3a 2f 2fcdn iwanbanaran com 2f2025 2f07 2fnew vario 125 2 2 628x420 webp w 628",
-          "ps 3a 2f 2fcdn iwanbanaran com 2f2025 2f07 2fnew vario 125 4 3 100x70 webp w 200",
-          "tps 3a 2f 2fcdn iwanbanaran com 2f2025 2f07 2fnew vario 125 2 3 80x60 webp w 200",
-          "s 3a 2f 2fcdn iwanbanaran com 2f2025 2f07 2fnew vario 125 1 3 666x420 webp w 666",
-          "tps 3a 2f 2fcdn iwanbanaran com 2f2025 2f07 2fnew vario 125 3 2 80x60 webp w 200",
-          "https 3a 2f 2fcdn iwanbanaran com 2f2025 2f07 2fnew vario 125 3 80x60 webp w 200",
-          "tps 3a 2f 2fcdn iwanbanaran com 2f2025 2f07 2fnew vario 125 1 218x150 webp w 218",
-          "tps 3a 2f 2fcdn iwanbanaran com 2f2025 2f07 2fnew vario 125 5 356x220 webp w 356"
+          " 2fcdn iwanbanaran com 2f2025 2f12 2fvario street vs vario standar 1 webp w 1200",
+          "naran com 2f2025 2f12 2fvario street dan new vario sandart 17 300x353 webp w 300",
+          "dn iwanbanaran com 2f2025 2f12 2fnew vario 125 street 2026 11 300x401 webp w 300",
+          "naran com 2f2025 2f12 2fvario street dan new vario sandart 14 300x187 webp w 300",
+          "naran com 2f2025 2f12 2fvario street dan new vario sandart 15 300x198 webp w 300",
+          "naran com 2f2025 2f12 2fvario street dan new vario sandart 13 300x417 webp w 300",
+          "anaran com 2f2025 2f12 2fvario street dan new vario sandart 2 271x420 webp w 271",
+          "naran com 2f2025 2f12 2fvario street dan new vario sandart 19 290x420 webp w 290",
+          "anaran com 2f2025 2f12 2fvario street dan new vario sandart 10 100x70 webp w 200",
+          "anaran com 2f2025 2f12 2fvario street dan new vario sandart 8 300x202 webp w 300",
+          "banaran com 2f2025 2f12 2fvario street dan new vario sandart 9 100x70 webp w 200",
+          "anaran com 2f2025 2f12 2fvario street dan new vario sandart 7 300x199 webp w 300",
+          "banaran com 2f2025 2f12 2fvario street dan new vario sandart 6 100x70 webp w 200",
+          "anaran com 2f2025 2f12 2fvario street dan new vario sandart 5 300x193 webp w 300",
+          "anaran com 2f2025 2f12 2fvario street dan new vario sandart 4 300x198 webp w 300",
+          "naran com 2f2025 2f12 2fvario street dan new vario sandart 24 300x203 webp w 300"
         ],
-        "title": "Breaking ! Honda Rilis New Vario 125 Terbaru 2025…Keren Cakkk",
-        "date": "2025-07-08T00:00:00",
+        "title": "Bedah Perbedaan Honda New Vario 125 Street vs Standart…Honda memang kurang ajar",
+        "date": "2025-12-10T00:00:00",
         "source": "artikel"
       },
-      "title": "Honda Rilis New Vario 125 Street (Click 125 Street)..Pilihan Warnanya bikin Ngiler Cak!!",
+      "title": "Honda Rilis New Vario 125 Street (Click 125 Street) — Pilihan Warnanya bikin Ngiler Cak",
       "previous_release": null
     },
     {
@@ -214,7 +280,7 @@
         "Berikut detail ubahan tampilan pada masing-masing varian warna baru Yamaha MX King 150: 1.",
         "Nah, dibandingkan versi sebelumnya, Yamaha kini memberikan dominasi warna biru yang terlihat lebih gelap.",
         "Tampilannya lebih kalem dibanding Cyber City, tetapi tetap memiliki aura agresif khas MX King.",
-        "Dengan harga Rp 29,2 juta OTR Jakarta, kini tinggal selera sampeyan yang menentukan."
+        "21 suka P Pengguna Facebook 7 Des 2026 Muhammad Ahyani motor baru model lama tepatnya, bukan motor tua bos P Pengguna Facebook 7 Des 2026 Ya iya."
       ],
       "articles": [
         {
@@ -230,7 +296,7 @@
           "published": "2026-12-06T13:07:01+07:00"
         },
         {
-          "title": "Breaking !! Yamaha Indonesia Rilis New MX-King 2027….Sangarrrrr !",
+          "title": "Breaking ! Yamaha Indonesia Rilis New MX-King 2027….Sangarrrrr",
           "url": "https://iwanbanaran.com/news/breaking-yamaha-indonesia-rilis-new-mx-king-2027-sangarrrrr",
           "source": "Iwan Banaran",
           "published": "2026-12-07T05:36:29+07:00"
@@ -593,13 +659,13 @@
       ],
       "articles": [
         {
-          "title": "Breaking !! Yamaha Rilis New Freego 125 versi Terbaru 2027…wihhh makin Kinclong !!",
+          "title": "Breaking ! Yamaha Rilis New Freego 125 versi Terbaru 2027…wihhh makin Kinclong",
           "url": "https://iwanbanaran.com/news/breaking-yamaha-rilis-new-freego-125-versi-terbaru-2027-wihhh-makin-kinclong",
           "source": "Iwan Banaran",
           "published": "2026-12-04T06:33:25+07:00"
         }
       ],
-      "image": "https://cdn.iwanbanaran.com/2026/12/yamaha-new-freego2-1200x646.webp",
+      "image": "https://iwanbanaran.com/api/og/breaking-yamaha-rilis-new-freego-125-versi-terbaru-2027-wihhh-makin-kinclong",
       "highlight": false,
       "detail": {
         "url": "https://iwanbanaran.com/news/breaking-yamaha-rilis-new-freego-125-versi-terbaru-2027-wihhh-makin-kinclong",
@@ -830,7 +896,7 @@
         "date": "2026-12-03",
         "source": "official"
       },
-      "title": "Breaking !! Yamaha Rilis New Freego 125 versi Terbaru 2027…wihhh makin Kinclong !!",
+      "title": "Breaking ! Yamaha Rilis New Freego 125 versi Terbaru 2027…wihhh makin Kinclong",
       "previous_release": null
     },
     {
@@ -877,7 +943,7 @@
           "published": "2026-12-01T00:01:16+07:00"
         },
         {
-          "title": "Breaking !! AHM Rilis New Gold Wing 2027….jadi Makin Mewahhhh !!",
+          "title": "Breaking ! AHM Rilis New Gold Wing 2027….jadi Makin Mewahhhh",
           "url": "https://iwanbanaran.com/news/breaking-ahm-rilis-new-gold-wing-2027-jadi-makin-mewahhhh",
           "source": "Iwan Banaran",
           "published": "2026-12-01T05:35:34+07:00"
@@ -982,7 +1048,7 @@
         "date": "2025-05-21T00:00:00",
         "source": "artikel"
       },
-      "title": "Breaking !! AHM Rilis New Gold Wing 2027….jadi Makin Mewahhhh !!",
+      "title": "Breaking ! AHM Rilis New Gold Wing 2027….jadi Makin Mewahhhh",
       "previous_release": null
     },
     {
