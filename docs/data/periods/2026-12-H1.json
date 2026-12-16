@@ -3,7 +3,7 @@
   "label": "1 – 15 Desember 2026",
   "start": "2026-12-01",
   "end": "2026-12-15",
-  "generated_at": "2026-12-15T19:43:12+07:00",
+  "generated_at": "2026-12-16T14:45:26+07:00",
   "sources": {
     "Iwan Banaran": {
       "count": 45,
@@ -554,7 +554,7 @@
           "Nah, yang paling mencuri perhatian tentu saja bagian depan dengan winglet berukuran lebih besar.",
           "Winglet Lebih Besar, Aerodinamika Jadi Fokus Utama Pada model 2026, perubahan paling mencolok terlihat dari sektor wajah."
         ],
-        "analyzed_at": "2026-12-15T12:43:12",
+        "analyzed_at": "2026-12-16T07:45:26",
         "full": true,
         "detail": {
           "url": "https://iwanbanaran.com/news/kawasaki-ninja-zx-10r-2026-resmi-meluncur-di-indonesia-winglet-makin-gede-harga-tembus-rp582-juta",
@@ -676,7 +676,7 @@
           "Kawasaki Ninja ZX-10R Model 2026 Downforce Winglet Lebih Besar, Harga Rp 582 Jutaan.",
           "Berikut poin-poin ubahan dan detail utama dari Ninja ZX-10R MY 2026 Yang dijual KMI Untuk Pasar Indonesia : Aerodinamika & Sasis: Ubahan visual paling mencolok ada di fascia depan yang kini mengadopsi winglet aerodinamis berukuran lebih besar untuk mendongkrak downforce di kecepatan tinggi."
         ],
-        "analyzed_at": "2026-12-15T12:43:12",
+        "analyzed_at": "2026-12-16T07:45:26",
         "full": true,
         "detail": {
           "url": "https://tmcblog.com/2026/12/12/resmi-rilis-di-indonesia-kawasaki-ninja-zx-10r-model-2026-downforce-winglet-lebih-besar-harga-rp-582-jutaan/",
@@ -1604,7 +1604,7 @@
           "Nggak heran kalau Honda memberikan sentuhan kosmetik warna yang jauh lebih berani dan fresh dibanding versi standar!",
           "Ditambah lagi dengan striping samping berdesain kontemporer serta lampu depan LED tajam yang klaimnya punya sorot lampu jauh ( high beam ) 10% lebih terang dibanding generasi sebelumnya, tongkrongan motor ini langsung naik kelas!"
         ],
-        "analyzed_at": "2026-12-15T12:43:12",
+        "analyzed_at": "2026-12-16T07:45:26",
         "full": true,
         "detail": {
           "url": "https://iwanbanaran.com/news/honda-rilis-new-vario-125-street-click-125-street-pilihan-warnanya-bikin-ngiler-cak",
@@ -1657,35 +1657,106 @@
           ]
         },
         "prev_detail": {
-          "url": "https://iwanbanaran.com/news/breaking-honda-rilis-new-vario-125-terbaru-2025-keren-cakkk",
-          "intro": "Cakkkk….disaat kita kasak-kusuk menerawang New Vario 125, dilalah perkemarin dipastikan Honda bikin kejutan dengan meluncurkan generasi terbaru Vario. Generasi yang disebut versi 2025…wowww keren cak.",
+          "url": "https://iwanbanaran.com/news/bedah-perbedaan-honda-new-vario-125-street-vs-standart-honda-memang-kurang-ajar",
+          "intro": "Cakk….ternyata cukup banyak yang bertanya ke IWB tentang perbedaan Honda New Vario 125 Street vs Standart. Hal ini memang penting cak karena gara-gara perbedaan konstruksi stang, feel riding memang berbeda total (sudah IWB bahas pada artikel sebelumnya disini ).",
           "variants": [
             {
-              "name": "Semua tipe",
+              "name": "Standard",
+              "price": 26400000.0,
+              "colors": [],
+              "notes": [
+                "Setang Kemudi | Naked Handlebar (Setang Telanjang) | berbahan aluminium. Lebih lebar (+70 mm), lebih tinggi (+41 mm), dan lebih mundur (+64 mm). | Konvensional | (Tertutup cover plastik).",
+                "Speedometer | Desain | terpisah | (lebih tinggi dengan cover khusus menyesuaikan setang naked). | Desain menyatu dengan cover setang (konvensional).",
+                "Gaya/Tampilan | Lebih berkarakter | street-style | , ekspresif, minimalis, dan energik. Seringkali menggunakan warna velg yang kontras/cerah. | Lebih berkarakter | sporty | dan elegan dengan desain cover setang yang futuristik."
+              ]
+            },
+            {
+              "name": "Sporty",
+              "price": null,
+              "colors": [
+                {
+                  "name": "Street Black",
+                  "new": null,
+                  "image": null
+                },
+                {
+                  "name": "Street Black Purple",
+                  "new": null,
+                  "image": null
+                },
+                {
+                  "name": "Street Black White",
+                  "new": null,
+                  "image": null
+                },
+                {
+                  "name": "Advance Matte Red",
+                  "new": null,
+                  "image": null
+                },
+                {
+                  "name": "Advance Blue",
+                  "new": null,
+                  "image": null
+                },
+                {
+                  "name": "Sporty Black",
+                  "new": null,
+                  "image": null
+                }
+              ],
+              "notes": [
+                "Pilihan Warna | Warna-warna dengan aksen yang lebih berani/ekspresif (Street Black Coral, Street Black Purple, Street Black White). | Warna-warna standar yang sporty (Advance Matte Red, Advance Blue, Sporty Black, dll.)."
+              ]
+            },
+            {
+              "name": "Vario",
+              "price": 26400000.0,
+              "colors": [],
+              "notes": []
+            },
+            {
+              "name": "Smart Key",
               "price": 24000000.0,
               "colors": [],
               "notes": []
+            },
+            {
+              "name": "CBS",
+              "price": 26000000.0,
+              "colors": [],
+              "notes": [
+                "Sistem Pengereman: Sama-sama menggunakan Combi Brake System (CBS) dan Wavy Disc Brake di depan."
+              ]
             }
           ],
           "spec_table": {},
           "loose_colors": [],
-          "n_images": 12,
+          "n_images": 28,
           "image_keys": [
-            "url https 3a 2f 2fcdn iwanbanaran com 2f2025 2f07 2fnew vario 125 1 2 webp w 860",
+            "fcdn iwanbanaran com 2f2025 2f12 2fvario 125 street vs vario standart webp w 860",
+            " 2fcdn iwanbanaran com 2f2025 2f12 2fvario street vs vario standar 7 webp w 1200",
+            " 2fcdn iwanbanaran com 2f2025 2f12 2fvario street vs vario standar 4 webp w 1200",
             "iklan iwanbanaran 728x174p iwb webp",
-            " url https 3a 2f 2fcdn iwanbanaran com 2f2025 2f07 2fnew vario 125 4 webp w 1300",
-            "ps 3a 2f 2fcdn iwanbanaran com 2f2025 2f07 2fnew vario 125 4 2 100x70 webp w 200",
-            "s 3a 2f 2fcdn iwanbanaran com 2f2025 2f07 2fnew vario 125 2 2 628x420 webp w 628",
-            "ps 3a 2f 2fcdn iwanbanaran com 2f2025 2f07 2fnew vario 125 4 3 100x70 webp w 200",
-            "tps 3a 2f 2fcdn iwanbanaran com 2f2025 2f07 2fnew vario 125 2 3 80x60 webp w 200",
-            "s 3a 2f 2fcdn iwanbanaran com 2f2025 2f07 2fnew vario 125 1 3 666x420 webp w 666",
-            "tps 3a 2f 2fcdn iwanbanaran com 2f2025 2f07 2fnew vario 125 3 2 80x60 webp w 200",
-            "https 3a 2f 2fcdn iwanbanaran com 2f2025 2f07 2fnew vario 125 3 80x60 webp w 200",
-            "tps 3a 2f 2fcdn iwanbanaran com 2f2025 2f07 2fnew vario 125 1 218x150 webp w 218",
-            "tps 3a 2f 2fcdn iwanbanaran com 2f2025 2f07 2fnew vario 125 5 356x220 webp w 356"
+            " 2fcdn iwanbanaran com 2f2025 2f12 2fvario street vs vario standar 1 webp w 1200",
+            "naran com 2f2025 2f12 2fvario street dan new vario sandart 17 300x353 webp w 300",
+            "dn iwanbanaran com 2f2025 2f12 2fnew vario 125 street 2026 11 300x401 webp w 300",
+            "naran com 2f2025 2f12 2fvario street dan new vario sandart 14 300x187 webp w 300",
+            "naran com 2f2025 2f12 2fvario street dan new vario sandart 15 300x198 webp w 300",
+            "naran com 2f2025 2f12 2fvario street dan new vario sandart 13 300x417 webp w 300",
+            "anaran com 2f2025 2f12 2fvario street dan new vario sandart 2 271x420 webp w 271",
+            "naran com 2f2025 2f12 2fvario street dan new vario sandart 19 290x420 webp w 290",
+            "anaran com 2f2025 2f12 2fvario street dan new vario sandart 10 100x70 webp w 200",
+            "anaran com 2f2025 2f12 2fvario street dan new vario sandart 8 300x202 webp w 300",
+            "banaran com 2f2025 2f12 2fvario street dan new vario sandart 9 100x70 webp w 200",
+            "anaran com 2f2025 2f12 2fvario street dan new vario sandart 7 300x199 webp w 300",
+            "banaran com 2f2025 2f12 2fvario street dan new vario sandart 6 100x70 webp w 200",
+            "anaran com 2f2025 2f12 2fvario street dan new vario sandart 5 300x193 webp w 300",
+            "anaran com 2f2025 2f12 2fvario street dan new vario sandart 4 300x198 webp w 300",
+            "naran com 2f2025 2f12 2fvario street dan new vario sandart 24 300x203 webp w 300"
           ],
-          "title": "Breaking ! Honda Rilis New Vario 125 Terbaru 2025…Keren Cakkk",
-          "date": "2025-07-08T00:00:00",
+          "title": "Bedah Perbedaan Honda New Vario 125 Street vs Standart…Honda memang kurang ajar",
+          "date": "2025-12-10T00:00:00",
           "source": "Iwan Banaran"
         }
       }
@@ -2175,7 +2246,7 @@
           "Tampilannya lebih kalem dibanding Cyber City, tetapi tetap memiliki aura agresif khas MX King.",
           "Dengan harga Rp 29,2 juta OTR Jakarta, kini tinggal selera sampeyan yang menentukan."
         ],
-        "analyzed_at": "2026-12-15T12:43:12",
+        "analyzed_at": "2026-12-16T07:45:26",
         "full": true,
         "detail": {
           "url": "https://iwanbanaran.com/news/breaking-yamaha-indonesia-rilis-new-mx-king-2027-sangarrrrr",
@@ -2223,45 +2294,51 @@
           ]
         },
         "prev_detail": {
-          "url": "https://iwanbanaran.com/news/breaking-yamaha-indonesia-rilis-new-mx-king-2025-ini-yang-kalian-tunggu",
-          "intro": "Cakkk…Dalam rangka untuk terus meningkatkan ketertarikan konsumen terhadap sepeda motor bebek, Yamaha selalu berkomitmen untuk memberikan berbagai pembaruan secara konsisten pada jajaran line-upnya. Pada bulan Desember ini, guna menjawab kebutuhan gaya hidup konsumen untuk tampil semakin sporty & berani, PT Yamaha Indonesia Motor Mfg. meluncurkan sentuhan warna baru untuk motor bebek Yamaha MX King 150.",
+          "url": "https://iwanbanaran.com/news/breaking-new-mx-king-155-terbaru-2027-gempur-malaysia-gilaa-pakai-shockbraker-ohlins",
+          "intro": "Cakkkk….. Ternyata ogah menunggu lama, Hong Leong Yamaha Motor (HLYM) di Malaysia baru saja secara resmi meluncurkan Yamaha Y16ZR-R 2026 (saudara kandung MX King kalau di Indonesia).",
           "variants": [
             {
-              "name": "Semua tipe",
-              "price": 1000000000.0,
-              "colors": [
-                {
-                  "name": "Silver",
-                  "new": true,
-                  "image": null
-                },
-                {
-                  "name": "Red",
-                  "new": true,
-                  "image": null
-                },
-                {
-                  "name": "All Black",
-                  "new": null,
-                  "image": null
-                }
-              ],
-              "notes": []
+              "name": "Limited GP",
+              "price": 48000000.0,
+              "colors": [],
+              "notes": [
+                "• Varian Limited GP Edition (Pramac Racing Replica) : RM 13,388 (Sekitar Rp 48 Jutaan)"
+              ]
             }
           ],
-          "spec_table": {},
-          "loose_colors": [],
-          "n_images": 6,
-          "image_keys": [
-            "bp url https 3a 2f 2fcdn iwanbanaran com 2f2024 2f12 2fyamaha mx king2 jpg w 860",
-            "iklan iwanbanaran 728x174p iwb webp",
-            "p url https 3a 2f 2fcdn iwanbanaran com 2f2024 2f12 2fyamaha mx king3 jpg w 1600",
-            "p url https 3a 2f 2fcdn iwanbanaran com 2f2024 2f12 2fyamaha mx king5 jpg w 1200",
-            "p url https 3a 2f 2fcdn iwanbanaran com 2f2024 2f12 2fyamaha mx king1 jpg w 1600",
-            "p url https 3a 2f 2fcdn iwanbanaran com 2f2024 2f12 2fyamaha mx king4 jpg w 1200"
+          "spec_table": {
+            "Daya Maksimum": "18.2 HP @ 9.500 rpm (Naik dari versi sebelumnya 17.7 HP)"
+          },
+          "loose_colors": [
+            "Kouka Grey",
+            "Raijin Green",
+            "Yoru Black"
           ],
-          "title": "Breaking ! Yamaha Indonesia rilis New MX King 2025…ini yang kalian tunggu ??",
-          "date": "2024-12-12T00:00:00",
+          "n_images": 23,
+          "image_keys": [
+            "l https 3a 2f 2fcdn iwanbanaran com 2f2026 2f08 2fmx king malaysia2 1 webp w 860",
+            "rl https 3a 2f 2fcdn iwanbanaran com 2f2026 2f08 2fmx king malaysia2 webp w 1600",
+            "iklan iwanbanaran 728x174p iwb webp",
+            "rl https 3a 2f 2fcdn iwanbanaran com 2f2026 2f08 2fmx king malaysia1 webp w 1600",
+            "f 2fcdn iwanbanaran com 2f2026 2f08 2fmx king malaysia y16zr1 800x600 webp w 800",
+            "f 2fcdn iwanbanaran com 2f2026 2f08 2fmx king malaysia y16zr2 795x600 webp w 795",
+            "n iwanbanaran com 2f2026 2f08 2fnew yamaha mx king malaysia10 800x589 webp w 800",
+            "dn iwanbanaran com 2f2026 2f08 2fnew yamaha mx king malaysia9 768x543 webp w 768",
+            "f 2fcdn iwanbanaran com 2f2026 2f08 2fmx king malaysia y16zr3 424x600 webp w 424",
+            "dn iwanbanaran com 2f2026 2f08 2fnew yamaha mx king malaysia8 768x563 webp w 768",
+            "f 2fcdn iwanbanaran com 2f2026 2f08 2fmx king malaysia y16zr4 424x600 webp w 424",
+            "f 2fcdn iwanbanaran com 2f2026 2f08 2fmx king malaysia y16zr5 768x276 webp w 768",
+            "dn iwanbanaran com 2f2026 2f08 2fnew yamaha mx king malaysia7 768x528 webp w 768",
+            "f 2fcdn iwanbanaran com 2f2026 2f08 2fmx king malaysia y16zr6 768x276 webp w 768",
+            "dn iwanbanaran com 2f2026 2f08 2fnew yamaha mx king malaysia5 768x536 webp w 768",
+            "dn iwanbanaran com 2f2026 2f08 2fnew yamaha mx king malaysia2 370x600 webp w 370",
+            "2fcdn iwanbanaran com 2f2026 2f08 2fmx king malaysia y16zr2 1 768x579 webp w 768",
+            "dn iwanbanaran com 2f2026 2f08 2fnew yamaha mx king malaysia1 768x499 webp w 768",
+            " iwanbanaran com 2f2026 2f08 2fnew yamaha mx king malaysia2 1 370x600 webp w 370",
+            "dn iwanbanaran com 2f2026 2f08 2fnew yamaha mx king malaysia3 768x534 webp w 768"
+          ],
+          "title": "Breaking ! New MX King 155 Terbaru 2027 Gempur Malaysia…Gilaa Pakai Shockbraker Ohlins",
+          "date": "2026-08-11T00:00:00",
           "source": "Iwan Banaran"
         },
         "prev_official": {
@@ -2641,7 +2718,7 @@
           "Tidak ada perubahan dari sisi teknis mesin maupun sasis, Yamaha masih mempertahankan DNA sporty pada MX King 150 dan memfokuskan pembaruan pada permainan colorway yang lebih ekspresif untuk menyambut tahun baru.",
           "Berikut detail ubahan tampilan pada masing-masing varian warna baru Yamaha MX King 150: 1."
         ],
-        "analyzed_at": "2026-12-15T12:43:12",
+        "analyzed_at": "2026-12-16T07:45:26",
         "full": true,
         "detail": {
           "url": "https://tmcblog.com/2026/12/06/yamaha-indonesia-rilis-warna-baru-mx-king-150-model-2027/",
@@ -2691,45 +2768,51 @@
           "image_keys": []
         },
         "prev_detail": {
-          "url": "https://iwanbanaran.com/news/breaking-yamaha-indonesia-rilis-new-mx-king-2025-ini-yang-kalian-tunggu",
-          "intro": "Cakkk…Dalam rangka untuk terus meningkatkan ketertarikan konsumen terhadap sepeda motor bebek, Yamaha selalu berkomitmen untuk memberikan berbagai pembaruan secara konsisten pada jajaran line-upnya. Pada bulan Desember ini, guna menjawab kebutuhan gaya hidup konsumen untuk tampil semakin sporty & berani, PT Yamaha Indonesia Motor Mfg. meluncurkan sentuhan warna baru untuk motor bebek Yamaha MX King 150.",
+          "url": "https://iwanbanaran.com/news/breaking-new-mx-king-155-terbaru-2027-gempur-malaysia-gilaa-pakai-shockbraker-ohlins",
+          "intro": "Cakkkk….. Ternyata ogah menunggu lama, Hong Leong Yamaha Motor (HLYM) di Malaysia baru saja secara resmi meluncurkan Yamaha Y16ZR-R 2026 (saudara kandung MX King kalau di Indonesia).",
           "variants": [
             {
-              "name": "Semua tipe",
-              "price": 1000000000.0,
-              "colors": [
-                {
-                  "name": "Silver",
-                  "new": true,
-                  "image": null
-                },
-                {
-                  "name": "Red",
-                  "new": true,
-                  "image": null
-                },
-                {
-                  "name": "All Black",
-                  "new": null,
-                  "image": null
-                }
-              ],
-              "notes": []
+              "name": "Limited GP",
+              "price": 48000000.0,
+              "colors": [],
+              "notes": [
+                "• Varian Limited GP Edition (Pramac Racing Replica) : RM 13,388 (Sekitar Rp 48 Jutaan)"
+              ]
             }
           ],
-          "spec_table": {},
-          "loose_colors": [],
-          "n_images": 6,
-          "image_keys": [
-            "bp url https 3a 2f 2fcdn iwanbanaran com 2f2024 2f12 2fyamaha mx king2 jpg w 860",
-            "iklan iwanbanaran 728x174p iwb webp",
-            "p url https 3a 2f 2fcdn iwanbanaran com 2f2024 2f12 2fyamaha mx king3 jpg w 1600",
-            "p url https 3a 2f 2fcdn iwanbanaran com 2f2024 2f12 2fyamaha mx king5 jpg w 1200",
-            "p url https 3a 2f 2fcdn iwanbanaran com 2f2024 2f12 2fyamaha mx king1 jpg w 1600",
-            "p url https 3a 2f 2fcdn iwanbanaran com 2f2024 2f12 2fyamaha mx king4 jpg w 1200"
+          "spec_table": {
+            "Daya Maksimum": "18.2 HP @ 9.500 rpm (Naik dari versi sebelumnya 17.7 HP)"
+          },
+          "loose_colors": [
+            "Kouka Grey",
+            "Raijin Green",
+            "Yoru Black"
           ],
-          "title": "Breaking ! Yamaha Indonesia rilis New MX King 2025…ini yang kalian tunggu ??",
-          "date": "2024-12-12T00:00:00",
+          "n_images": 23,
+          "image_keys": [
+            "l https 3a 2f 2fcdn iwanbanaran com 2f2026 2f08 2fmx king malaysia2 1 webp w 860",
+            "rl https 3a 2f 2fcdn iwanbanaran com 2f2026 2f08 2fmx king malaysia2 webp w 1600",
+            "iklan iwanbanaran 728x174p iwb webp",
+            "rl https 3a 2f 2fcdn iwanbanaran com 2f2026 2f08 2fmx king malaysia1 webp w 1600",
+            "f 2fcdn iwanbanaran com 2f2026 2f08 2fmx king malaysia y16zr1 800x600 webp w 800",
+            "f 2fcdn iwanbanaran com 2f2026 2f08 2fmx king malaysia y16zr2 795x600 webp w 795",
+            "n iwanbanaran com 2f2026 2f08 2fnew yamaha mx king malaysia10 800x589 webp w 800",
+            "dn iwanbanaran com 2f2026 2f08 2fnew yamaha mx king malaysia9 768x543 webp w 768",
+            "f 2fcdn iwanbanaran com 2f2026 2f08 2fmx king malaysia y16zr3 424x600 webp w 424",
+            "dn iwanbanaran com 2f2026 2f08 2fnew yamaha mx king malaysia8 768x563 webp w 768",
+            "f 2fcdn iwanbanaran com 2f2026 2f08 2fmx king malaysia y16zr4 424x600 webp w 424",
+            "f 2fcdn iwanbanaran com 2f2026 2f08 2fmx king malaysia y16zr5 768x276 webp w 768",
+            "dn iwanbanaran com 2f2026 2f08 2fnew yamaha mx king malaysia7 768x528 webp w 768",
+            "f 2fcdn iwanbanaran com 2f2026 2f08 2fmx king malaysia y16zr6 768x276 webp w 768",
+            "dn iwanbanaran com 2f2026 2f08 2fnew yamaha mx king malaysia5 768x536 webp w 768",
+            "dn iwanbanaran com 2f2026 2f08 2fnew yamaha mx king malaysia2 370x600 webp w 370",
+            "2fcdn iwanbanaran com 2f2026 2f08 2fmx king malaysia y16zr2 1 768x579 webp w 768",
+            "dn iwanbanaran com 2f2026 2f08 2fnew yamaha mx king malaysia1 768x499 webp w 768",
+            " iwanbanaran com 2f2026 2f08 2fnew yamaha mx king malaysia2 1 370x600 webp w 370",
+            "dn iwanbanaran com 2f2026 2f08 2fnew yamaha mx king malaysia3 768x534 webp w 768"
+          ],
+          "title": "Breaking ! New MX King 155 Terbaru 2027 Gempur Malaysia…Gilaa Pakai Shockbraker Ohlins",
+          "date": "2026-08-11T00:00:00",
           "source": "Iwan Banaran"
         },
         "prev_official": {
@@ -3498,7 +3581,7 @@
           "Satu hal yang patut dicatat dari penyegaran kali ini adalah detail grafisnya yang kini ikut menjangkau area spakbor depan ( front fender ), menyesuaikan tema warna masing-masing varian.",
           "Sementara itu, dari sektor dapur pacu maupun dimensi sasis, tidak ada perubahan yang dilakukan oleh Yamaha."
         ],
-        "analyzed_at": "2026-12-15T12:43:12",
+        "analyzed_at": "2026-12-16T07:45:26",
         "full": true,
         "detail": {
           "url": "https://tmcblog.com/2026/12/05/usung-tema-gaming-sporty-yamaha-indonesia-rilis-warna-baru-mio-m3-125/",
@@ -4463,8 +4546,132 @@
           "Yamaha FreeGo kini mendapatkan pilihan warna Matte Green yang mengusung nuansa hijau doff.",
           "Apalagi tersedia Spacious Front Pocket sebagai ruang penyimpanan tambahan."
         ],
-        "analyzed_at": "2026-12-15T12:43:12",
+        "analyzed_at": "2026-12-16T07:45:26",
         "full": true,
+        "detail": {
+          "url": "https://iwanbanaran.com/news/breaking-yamaha-rilis-new-freego-125-versi-terbaru-2027-wihhh-makin-kinclong",
+          "intro": "Cakkk…. Yamaha Indonesia kembali memberikan penyegaran pada salah satu skutik andalannya, yakni Yamaha FreeGo.",
+          "variants": [
+            {
+              "name": "Premium",
+              "price": null,
+              "colors": [
+                {
+                  "name": "Matte Green",
+                  "new": null,
+                  "image": "https://iwanbanaran.com/api/proxy/image/d13f4d322ac9bd21.webp?url=https%3A%2F%2Fcdn.iwanbanaran.com%2F2026%2F12%2Fyamaha-new-freego1-1-1067x800.webp&w=1067"
+                },
+                {
+                  "name": "Glossy Blue",
+                  "new": null,
+                  "image": "https://cdn.iwanbanaran.com/2025/12/728x174p-IWB.webp"
+                },
+                {
+                  "name": "Glossy Black",
+                  "new": true,
+                  "image": null
+                }
+              ],
+              "notes": [
+                "Yang cukup menarik perhatian adalah penggunaan velg warna bronze. Kombinasi ini membuat tampilan FreeGo terlihat lebih berkelas dan memiliki sentuhan premium.",
+                "Pertama ada Glossy Blue dengan kombinasi biru cerah dan hitam. Grafis geometris berwarna biru muda serta abu-abu membuat tampilannya terlihat lebih energik dan berjiwa muda."
+              ]
+            },
+            {
+              "name": "Connected",
+              "price": 24650000.0,
+              "colors": [
+                {
+                  "name": "Matte Green",
+                  "new": null,
+                  "image": null
+                }
+              ],
+              "notes": [
+                "Kita mulai dari varian Connected. Yamaha FreeGo kini mendapatkan pilihan warna Matte Green yang mengusung nuansa hijau doff. Warna ini memberikan kesan elegan sekaligus sporty, apalagi dipadukan dengan grafis minimalis berwarna biru keabu-abuan yang mengikuti lekukan bodi.",
+                "Bagi sampeyan yang menginginkan fitur lebih modern, varian Connected menjadi pilihan menarik."
+              ]
+            },
+            {
+              "name": "Standard",
+              "price": 22865000.0,
+              "colors": [
+                {
+                  "name": "Glossy Black",
+                  "new": null,
+                  "image": null
+                }
+              ],
+              "notes": [
+                "Sementara untuk varian Standard, Yamaha menghadirkan dua pilihan warna baru.",
+                "Kemudian ada Glossy Black. Sesuai namanya, warna ini mengandalkan dominasi hitam dan abu-abu yang diperkuat aksen grafis merah. Hasilnya? Kesan maskulin dan tangguh semakin terasa. Kedua varian Standard ini juga menggunakan velg hitam untuk memperkuat aura modern."
+              ]
+            },
+            {
+              "name": "Sporty",
+              "price": null,
+              "colors": [
+                {
+                  "name": "Blue",
+                  "new": null,
+                  "image": null
+                }
+              ],
+              "notes": [
+                "Selain itu, FreeGo mendapatkan Sporty LED Headlight dengan Blue Inner Lens pada LED Position Light. Tampilan depan pun terlihat lebih modern."
+              ]
+            },
+            {
+              "name": "Connected Punya",
+              "price": null,
+              "colors": [
+                {
+                  "name": "Matte Green",
+                  "new": true,
+                  "image": null
+                },
+                {
+                  "name": "Glossy Blue",
+                  "new": true,
+                  "image": null
+                },
+                {
+                  "name": "Glossy Black",
+                  "new": true,
+                  "image": null
+                }
+              ],
+              "notes": [
+                "Melalui konektivitas smartphone dengan aplikasi Y-On, pengendara bisa mengakses berbagai informasi seperti rekomendasi perawatan, rincian berkendara hingga lokasi parkir terakhir.",
+                "Panel digital speedometer juga sudah mendukung tampilan informasi notifikasi pesan dan telepon, indikator baterai smartphone hingga jam digital.",
+                "Ada pula Stop & Start System yang secara otomatis mematikan mesin ketika motor berhenti lebih dari lima detik dan menghidupkannya kembali saat tuas gas diputar. Teknologi ini ditujukan untuk membantu mengoptimalkan efisiensi bahan bakar. Lalu piye dengan banderolnya?"
+              ]
+            }
+          ],
+          "spec_table": {},
+          "loose_colors": [
+            "Matte Green",
+            "Glossy Blue",
+            "Mesin Blue",
+            "Blue"
+          ],
+          "n_images": 13,
+          "image_keys": [
+            "rl https 3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fyamaha new freego2 webp w 860",
+            "2f 2fcdn iwanbanaran com 2f2026 2f12 2fyamaha new freego1 1 1067x800 webp w 1067",
+            "iklan iwanbanaran 728x174p iwb webp",
+            "a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fyamaha new freego4 1200x797 webp w 1200",
+            " 3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fyamaha new freego3 991x800 webp w 991",
+            "a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fyamaha new freego7 1200x654 webp w 1200",
+            "a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fyamaha new freego8 1200x716 webp w 1200",
+            "a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fyamaha new freego9 1150x800 webp w 1150",
+            " 3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fyamaha new freego1 768x576 webp w 768",
+            " 3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fyamaha new freego5 768x537 webp w 768",
+            " 3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fyamaha new freego6 768x514 webp w 768",
+            "3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fyamaha new freego11 768x588 webp w 768",
+            "3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fyamaha new freego12 744x600 webp w 744"
+          ]
+        },
         "prev_detail": null,
         "prev_official": {
           "name": "Yamaha FreeGo 125",
@@ -5963,9 +6170,95 @@
           "Nah, sekarang kita masuk ke sektor yang menjadi salah satu daya tarik utama Gold Wing cak.",
           "Honda juga menyediakan bagasi tambahan di kedua sisi dengan kapasitas total 60 liter."
         ],
-        "analyzed_at": "2026-12-15T12:43:12",
+        "analyzed_at": "2026-12-16T07:45:26",
         "full": true,
-        "prev_detail": null
+        "detail": {
+          "url": "https://iwanbanaran.com/news/breaking-ahm-rilis-new-gold-wing-2027-jadi-makin-mewahhhh",
+          "intro": "Kalau ngomongin motor touring paling premium dari Honda, rasanya nama Gold Wing nggak perlu diragukan lagi. Motor yang satu ini memang bukan sekadar alat transportasi, melainkan simbol kemewahan, kenyamanan dan prestise bagi para pecinta big bike kelas atas.",
+          "variants": [
+            {
+              "name": "Premium",
+              "price": null,
+              "colors": [
+                {
+                  "name": "Gold",
+                  "new": null,
+                  "image": "https://iwanbanaran.com/api/proxy/image/5d2d0381f0df3843.webp?url=https%3A%2F%2Fcdn.iwanbanaran.com%2F2026%2F12%2Fgold-wing-2027-red-candy6.webp&w=860"
+                }
+              ],
+              "notes": [
+                "Mengusung konsep The Honda Premium Tourer , Gold Wing memang dirancang sebagai teman perjalanan jarak jauh yang menawarkan kenyamanan kelas satu. Mulai dari desain bodi aerodinamis, performa mesin besar hingga seabrek fitur elektronik canggih, semuanya diracik untuk memberikan pengalaman touring yan"
+              ]
+            }
+          ],
+          "spec_table": {},
+          "loose_colors": [
+            "Gold",
+            "Candy Ardent Red"
+          ],
+          "n_images": 11,
+          "image_keys": [
+            "s 3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fgold wing 2027 red candy6 webp w 860",
+            "iklan iwanbanaran 728x174p iwb webp",
+            "cdn iwanbanaran com 2f2026 2f12 2fgold wing 2027 red candy9 1143x800 webp w 1143",
+            " 3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fgold wing 2027 red candy3 webp w 1320",
+            " 3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fgold wing 2027 red candy4 webp w 1320",
+            " 3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fgold wing 2027 red candy5 webp w 1320",
+            "cdn iwanbanaran com 2f2026 2f12 2fgold wing 2027 red candy1 1191x800 webp w 1191",
+            "cdn iwanbanaran com 2f2026 2f12 2fgold wing 2027 red candy2 1115x800 webp w 1115",
+            " 3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fgold wing 2027 red candy7 webp w 1320",
+            " 3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fgold wing 2027 red candy8 webp w 1320",
+            "3a 2f 2fcdn iwanbanaran com 2f2026 2f12 2fgold wing 2027 red candy10 webp w 1320"
+          ]
+        },
+        "prev_detail": {
+          "url": "https://iwanbanaran.com/news/breaking-ahm-rilis-new-gold-wing-versi-special-edition-harga-11-milyar",
+          "intro": "Cakkk….PT Astra Honda Motor (AHM) memasarkan Honda Gold Wing edisi spesial perayaan 50 tahun di Indonesia. Hadir sejak tahun 1975 secara global sebagai partner berkendara bagi pecinta sepeda motor cruiser Honda, model premium flagship big bike Honda di dunia ini memiliki desain spesial yang membuat tampilannya semakin mewah dan canggih.",
+          "variants": [
+            {
+              "name": "C",
+              "price": null,
+              "colors": [
+                {
+                  "name": "Gold",
+                  "new": null,
+                  "image": "https://iwanbanaran.com/api/proxy/image/e1eda42be2281a9d.webp?url=https%3A%2F%2Fcdn.iwanbanaran.com%2F2025%2F05%2FAHM_01-2.webp&w=860"
+                },
+                {
+                  "name": "Bordeaux Red Metallic",
+                  "new": null,
+                  "image": null
+                }
+              ],
+              "notes": [
+                "Fitur canggih dan melimpah menjadi ciri khas sepeda motor ini, yang sesuai dengan keinginan penggunanya. Terkoneksi dengan menggunakan Apple CarPlay dan juga Android Auto, memberi kenyamanan optimal selama perjalanan menggunakan Honda Gold Wing. Dua slot USB Type C pada top box memastikan pengguna t"
+              ]
+            }
+          ],
+          "spec_table": {},
+          "loose_colors": [
+            "Gold",
+            "Hadirnya Honda Gold"
+          ],
+          "n_images": 12,
+          "image_keys": [
+            "a9d webp url https 3a 2f 2fcdn iwanbanaran com 2f2025 2f05 2fahm 01 2 webp w 860",
+            "iklan iwanbanaran 728x174p iwb webp",
+            "2025 2f05 2f2025 gl1800 location goldwing tour red features 0005 s 2 webp w 1300",
+            "2f2025 2f05 2f2025 gl1800 location goldwing tour red features 0002 s webp w 1300",
+            "aran com 2f2025 2f05 2f2025 gl1800 location goldwing tour red 0024 l webp w 1149",
+            "1596 webp url https 3a 2f 2fcdn iwanbanaran com 2f2025 2f05 2fahm 04 webp w 1300",
+            "3928 webp url https 3a 2f 2fcdn iwanbanaran com 2f2025 2f05 2fahm 05 webp w 1300",
+            "aran com 2f2025 2f05 2f2025 gl1800 location goldwing tour red 0004 s webp w 1300",
+            "aran com 2f2025 2f05 2f2025 gl1800 location goldwing tour red 0002 s webp w 1300",
+            "7e82 webp url https 3a 2f 2fcdn iwanbanaran com 2f2025 2f05 2fahm 01 webp w 1300",
+            "aran com 2f2025 2f05 2f2025 gl1800 location goldwing tour red 0014 s webp w 1300",
+            "an com 2f2025 2f05 2f2025 gl1800 location goldwing tour red 0011 s 1 webp w 1300"
+          ],
+          "title": "Breaking ! AHM Rilis new Gold Wing versi Special Edition…harga 1,1 Milyar",
+          "date": "2025-05-21T00:00:00",
+          "source": "Iwan Banaran"
+        }
       }
     },
     {
@@ -6010,7 +6303,7 @@
         "compare": [
           "Kami berharap, sentuhan baru ini semakin memperkuat daya tarik Honda Gold Wing dan melengkapi pengalaman berkendara bagi para pecinta big bike premium Honda,” ungkap Octavianus Dwi, sembari mengingatkan bahwa Honda Gold Wing telah menemani para pecinta touring jarak jauh selama 51 tahun."
         ],
-        "analyzed_at": "2026-12-15T12:43:12",
+        "analyzed_at": "2026-12-16T07:45:26",
         "full": true,
         "detail": {
           "url": "https://tmcblog.com/2026/12/01/ahm-hadirkan-penyegaran-warna-baru-honda-gold-wing-2026-makin-mewah-dengan-candy-ardent-red/",
