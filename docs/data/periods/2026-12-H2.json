@@ -3,10 +3,10 @@
   "label": "16 – 31 Desember 2026",
   "start": "2026-12-16",
   "end": "2026-12-31",
-  "generated_at": "2026-12-16T14:45:24+07:00",
+  "generated_at": "2026-12-17T06:03:19+07:00",
   "sources": {
     "Iwan Banaran": {
-      "count": 1,
+      "count": 3,
       "method": "feed"
     },
     "Pertamax7": {
@@ -14,11 +14,133 @@
       "method": null
     },
     "TMC Blog": {
-      "count": 2,
+      "count": 5,
       "method": "feed"
     }
   },
   "articles": [
+    {
+      "id": "ceb755605ed0",
+      "title": "Jorge Lorenzo Menjawab Narasi MotoGP 2015 Valentino Rossi dengan Data Statistik",
+      "url": "https://tmcblog.com/2026/12/17/jorge-lorenzo-menjawab-narasi-motogp-2015-valentino-rossi-dengan-data-statistik/",
+      "source": "TMC Blog",
+      "published": "2026-12-17T06:01:00+07:00",
+      "summary": "TMCBlog.com – Perdebatan soal musim MotoGP 2015 kembali mencuat ke permukaan setelah Valentino Rossi beberapa kali menyinggung kegagalan meraih gelar juara dunia ke-10 dalam sejumlah penampilan podcast, termasuk merespons wacana mediasi dari Giacomo Agostini terkait hubungannya dengan Marc Marquez. Kali ini, mantan rekan setimnya di Yamaha, Jorge Lorenzo , angkat bicara dalam podcast Duralavita dan menilai sikap tersebut sebagai sesuatu yang “menyedihkan” sekaligus mencoba mereduksi narasi “lebih layak juara” menggunakan catatan data sepanjang musim 2015.",
+      "points": [
+        "Perdebatan soal musim MotoGP 2015 kembali mencuat ke permukaan setelah Valentino Rossi beberapa kali menyinggung kegagalan meraih gelar juara dunia ke-10 dalam sejumlah penampilan podcast, termasuk merespons wacana mediasi dari Giacomo Agostini terkait hubungannya dengan Marc Marquez.",
+        "Kali ini, mantan rekan setimnya di Yamaha, Jorge Lorenzo, angkat bicara dalam podcast Duralavita dan menilai sikap tersebut sebagai sesuatu yang “menyedihkan” sekaligus mencoba mereduksi narasi “lebih layak juara” menggunakan catatan data sepanjang musim 2015.",
+        "Evaluasi Kualifikasi dan Pace Balapan Seri Valencia Selain statistik kumulatif musim, Lorenzo juga menyoroti performa Rossi pada seri penutup di Valencia ketika Rossi harus memulai balapan dari posisi paling belakang akibat penalti.",
+        "Bagaimana menurut sobat sekalian, apakah argumen berbasis statistik musim 2015 dari Jorge Lorenzo ini cukup menjawab narasi yang terus bergulir, atau justru dinamika di luar angka tetap menjadi bagian tak terpisahkan dari cerita musim tersebut?."
+      ],
+      "summary_by": "auto",
+      "image": "https://i0.wp.com/tmcblog.com/wp-content/uploads/2026/12/lorenzo1.jpg?resize=1024%2C577&ssl=1",
+      "brands": [
+        "Yamaha"
+      ],
+      "countries": [
+        "Spanyol"
+      ],
+      "categories": [
+        "Racing & Motorsport"
+      ]
+    },
+    {
+      "id": "f3347fee58aa",
+      "title": "Penyegaran WR155 R Sambut 2027: Analisis Grafis Baru, Arsitektur Mesin VVA, dan Paket Sasis Dual Purpose",
+      "url": "https://tmcblog.com/2026/12/17/penyegaran-wr155-r-sambut-2027-analisis-grafis-baru-arsitektur-mesin-vva-dan-paket-sasis-dual-purpose/",
+      "source": "TMC Blog",
+      "published": "2026-12-17T00:01:00+07:00",
+      "summary": "TMCBLOG.com – Menjelang pergantian tahun 2027, PT Yamaha Indonesia Motor Manufacturing (YIMM) merilis penyegaran visual untuk lini dual purpose 155 cc mereka, Yamaha WR155 R , lewat rilis bertanggal 18 Desember 2026. Langkah ini melanjutkan rangkaian penyegaran warna model Yamaha sebelumnya—seperti keluarga NMAX dan XMAX di ajang IMOS 2026—dengan fokus pada pembaruan skema warna dan grafis tanpa mengubah fondasi teknis utamanya. 1.",
+      "points": [
+        "Menjelang pergantian tahun 2027, PT Yamaha Indonesia Motor Manufacturing (YIMM) merilis penyegaran visual untuk lini dual purpose 155 cc mereka, Yamaha WR155 R, lewat rilis bertanggal 18 Desember 2026.",
+        "Pembaruan Warna dan Grafis: Dari DNA YZ hingga Clash of Vibrance Jika sebelumnya WR155 R dipasarkan dalam dua opsi warna, kini pilihannya bertambah menjadi tiga varian : Blue, Black Cyan, dan Black Purple.",
+        "Dari kacamata produk, strategi ini cukup masuk akal untuk menjaga shelf appeal di segmen dual purpose 150 cc—memberi opsi klasik racing bagi penggemar heritage Yamaha, sekaligus opsi kontras tinggi bagi rider yang menginginkan tampilan lebih mencolok di jalan raya maupun jalur tanah.",
+        "Bedah Teknis: Output Mesin VVA 155 cc dan Karakter Torsi Di balik baju barunya, jantung pacu WR155 R tetap mengandalkan konfigurasi 155 cc, 4-langkah, berpendingin cairan ( liquid cooled ), dengan teknologi Variable Valve Actuation (VVA)."
+      ],
+      "summary_by": "auto",
+      "image": "https://i0.wp.com/tmcblog.com/wp-content/uploads/2026/12/00-WR155R-Blue.jpg?resize=800%2C577&ssl=1",
+      "brands": [
+        "Yamaha"
+      ],
+      "countries": [
+        "Indonesia"
+      ],
+      "categories": [
+        "Peluncuran Produk"
+      ],
+      "highlight": true,
+      "highlight_by": "auto"
+    },
+    {
+      "id": "7c1a1d1e2260",
+      "title": "Podcast TMCBLOG: Bursa Pembalap MotoGP Memanas",
+      "url": "https://tmcblog.com/2026/12/16/podcast-tmcblog-bursa-pembalap-motogp-memanas/",
+      "source": "TMC Blog",
+      "published": "2026-12-16T20:51:44+07:00",
+      "summary": "TMCBLOG.com – Berikut adalah Episode Percobaan Perdana Podcast AI bertema MotoGP mengenai berita berita Paddock apa yang beredar di awal Sesi Liburan Musim Dingin sepekan terakhir . .Silahkan dikunyah kunyah dan ditunggu Feedbacknya sob.",
+      "points": [
+        "Berikut adalah Episode Percobaan Perdana Podcast AI bertema MotoGP mengenai berita berita Paddock apa yang beredar di awal Sesi Liburan Musim Dingin sepekan terakhir.Silahkan dikunyah kunyah dan ditunggu Feedbacknya sob."
+      ],
+      "summary_by": "auto",
+      "image": "https://tmcblog.com/wp-content/uploads/2026/12/posts-to-podcast-1797424535.wav",
+      "brands": [],
+      "countries": [],
+      "categories": [
+        "Racing & Motorsport"
+      ]
+    },
+    {
+      "id": "9bd7992df1c1",
+      "title": "Lorenzo Akhirnya Serang Rossi….” Dia Menyedihkan..” !!",
+      "url": "https://iwanbanaran.com/news/lorenzo-akhirnya-serang-rossi-dia-menyedihkan",
+      "source": "Iwan Banaran",
+      "published": "2026-12-16T15:20:49+07:00",
+      "summary": "Iwanbanaran.com – Cakkk…. Akhirnya Jorge Lorenzo buka suara! Setelah cukup lama memilih diam, juara dunia MotoGP 2015 tersebut kini melontarkan kritik tajam terhadap Valentino Rossi yang kembali mengungkit kontroversi perebutan gelar juara dunia 2015. Bahkan Lorenzo menyebut sikap Rossi sebagai sesuatu yang sad alias menyedihkan. Bukan tanpa alasan, X-Fuera merasa pencapaiannya selama satu musim penuh seolah terus diremehkan. Dan kali ini Lorenzo tidak sekadar membalas dengan kata-kata. Dia membawa angka statistik untuk memperkuat argumennya. Seperti apa? Kita bedah! Jadi begini Cak.",
+      "points": [
+        "Setelah cukup lama memilih diam, juara dunia MotoGP 2015 tersebut kini melontarkan kritik tajam terhadap Valentino Rossi yang kembali mengungkit kontroversi perebutan gelar juara dunia 2015.",
+        "Bahkan Lorenzo menyebut sikap Rossi sebagai sesuatu yang sad alias menyedihkan.",
+        "Menurutnya, jika Rossi merasa paling pantas menjadi juara dunia, seharusnya dia mampu menunjukkan kecepatan luar biasa meskipun harus memulai balapan dari belakang.",
+        "Ada Rossi dengan sembilan gelar juara dunia, Lorenzo yang merebut mahkota 2015, serta Marquez yang namanya terus terseret dalam perdebatan tersebut."
+      ],
+      "summary_by": "auto",
+      "image": "https://cdn.iwanbanaran.com/2026/12/LORENZO.webp",
+      "brands": [],
+      "countries": [
+        "Spanyol"
+      ],
+      "categories": [
+        "Racing & Motorsport"
+      ]
+    },
+    {
+      "id": "905e73412c9f",
+      "title": "Brand Inggris LUCAS Resmi Masuk Indonesia, Umur 150 Tahun! Siapkan Sparepart CVT Hingga Komstir…",
+      "url": "https://iwanbanaran.com/news/brand-inggris-lucas-resmi-masuk-indonesia-umur-150-tahun-siapkan-sparepart-cvt-hingga-komstir",
+      "source": "Iwan Banaran",
+      "published": "2026-12-16T11:00:05+07:00",
+      "summary": "Iwanbanaran.com – Cakkk…. Ada pemain baru yang meramaikan pasar aftermarket roda dua tanah air. Bukan brand kemarin sore, melainkan nama yang ternyata punya sejarah panjang di industri otomotif dunia. Yup, LUCAS! Brand asal Inggris yang sudah eksis sejak 1875 ini resmi hadir di Indonesia dengan membawa berbagai pilihan suku cadang untuk motor matic hingga motor sport manual. Menariknya cak, bukan cuma jual nama besar karena LUCAS juga menawarkan sejumlah teknologi pada komponen yang mereka pasarkan.",
+      "points": [
+        "Brand asal Inggris yang sudah eksis sejak 1875 ini resmi hadir di Indonesia dengan membawa berbagai pilihan suku cadang untuk motor matic hingga motor sport manual.",
+        "Berdiri sejak tahun 1875 di Inggris, brand ini sudah memiliki pengalaman sekitar 150 tahun dalam industri komponen kendaraan.",
+        "Beberapa produk yang disiapkan antara lain: V-Belt Roller CVT Slide Piece Per CVT Per sentri CVT Busi Komstir atau Stem Bearing Bohlam lampu Untuk sektor V-Belt, LUCAS menggunakan material EPDM (Ethylene Propylene Diene Monomer).",
+        "KOMSTIR ANTI OBLAK, SLIDE PIECE LEBIH TAHAN GESEKAN Tidak berhenti di CVT, LUCAS juga menyediakan Stem Bearing alias komstir."
+      ],
+      "summary_by": "auto",
+      "image": "https://cdn.iwanbanaran.com/2026/12/lucas-part.webp",
+      "brands": [],
+      "countries": [
+        "Indonesia",
+        "Inggris",
+        "Italia"
+      ],
+      "categories": [
+        "Peluncuran Produk",
+        "Aftersales & Servis",
+        "Teknologi & Fitur"
+      ],
+      "highlight": true,
+      "highlight_by": "auto"
+    },
     {
       "id": "2a335955f7a5",
       "title": "Fakta Menarik: Presiden HRC Baru Mulai 2027 Ternyata Pernah Jadi Orang Nomor Satu di AHM",
@@ -46,8 +168,7 @@
         "Peluncuran Produk",
         "Racing & Motorsport"
       ],
-      "highlight": true,
-      "highlight_by": "auto"
+      "highlight": true
     },
     {
       "id": "43d4df65105e",
@@ -71,8 +192,7 @@
         "Motor Listrik",
         "Harga & Promo"
       ],
-      "highlight": true,
-      "highlight_by": "auto"
+      "highlight": true
     },
     {
       "id": "afa8133dcbe0",
