@@ -3,10 +3,10 @@
   "label": "16 – 31 Desember 2026",
   "start": "2026-12-16",
   "end": "2026-12-31",
-  "generated_at": "2026-12-17T06:03:19+07:00",
+  "generated_at": "2026-12-18T03:34:21+07:00",
   "sources": {
     "Iwan Banaran": {
-      "count": 3,
+      "count": 4,
       "method": "feed"
     },
     "Pertamax7": {
@@ -14,11 +14,113 @@
       "method": null
     },
     "TMC Blog": {
-      "count": 5,
+      "count": 8,
       "method": "feed"
     }
   },
   "articles": [
+    {
+      "id": "f33ddff8690f",
+      "title": "Marc Marquez Ogah Jadi Test Rider Ducati di Tahun Pertama Pensiun: “Saya Berhenti Karena Risiko!”",
+      "url": "https://tmcblog.com/2026/12/18/marc-marquez-ogah-jadi-test-rider-ducati-di-tahun-pertama-pensiun-saya-berhenti-karena-risiko/",
+      "source": "TMC Blog",
+      "published": "2026-12-18T00:01:00+07:00",
+      "summary": "TMCBlog.com – kKabar menarik datang dari paddock Ducati di Bologna, Italia. Meski baru saja menutup lembaran panjang kariernya di balap Grand Prix dan sudah sempat mencicipi Desmosedici spek 850 cc pasca-GP Valencia, Marc Marquez menegaskan bahwa dirinya belum punya rencana untuk ikut bersentuhan secara intensif dengan dunia MotoGP—apalagi menjadi test rider —pada tahun pertamanya pensiun di musim 2027. Dalam konferensi pers di sela perayaan akhir musim Ducati di Italia, juara dunia sepuluh kali ini blak-blakan soal logika di balik keputusannya.",
+      "points": [
+        "Buat Marc, peran test rider bukan sekadar putar-putar santai menguji komponen baru.",
+        "Alasan Marc Marquez Menolak Jadi Test Rider Menurut Marc, menjadi pembalap penguji resmi menuntut pushing limit secara konsisten agar data dan umpan balik ke insinyur benar-benar valid.",
+        "Fokus perayaan: Saat disinggung lagi soal drama 2015, Marc memilih singkat dan mengarahkan fokus pada perayaan gelar kesepuluhnya, gelar Bulega, lima gelar beruntun Ducati, serta momentum perayaan satu abad pabrikan asal Borgo Panigale tersebut.",
+        "Test rider di kelas MotoGP modern memikul beban pengembangan sasis, aerodinamika, hingga karakter mesin baru (termasuk transisi regulasi 850 cc)—dan itu menuntut nyali serta intensitas balap yang nyaris sama kerasnya dengan race rider."
+      ],
+      "summary_by": "auto",
+      "image": "https://tmcblog.com/wp-content/uploads/2026/12/3baec-marc-mgp-awards-11.avif",
+      "brands": [
+        "Ducati"
+      ],
+      "countries": [
+        "Italia",
+        "Jepang",
+        "Malaysia"
+      ],
+      "categories": [
+        "Racing & Motorsport"
+      ]
+    },
+    {
+      "id": "2cfe12b0363a",
+      "title": "Ducati Rilis Panigale V4 R Edisi Terbatas Marc Marquez & Nicolò Bulega, Cuma 93 dan 32 Unit!",
+      "url": "https://tmcblog.com/2026/12/17/ducati-rilis-panigale-v4-r-edisi-terbatas-marc-marquez-nicolo-bulega-cuma-93-dan-32-unit/",
+      "source": "TMC Blog",
+      "published": "2026-12-17T18:07:12+07:00",
+      "summary": "TMCBLOG.com – Bro sekalian, Ducati kembali melakukan tradisi eksklusifnya di penghujung musim balap. Setelah resmi menyapu bersih gelar Juara Dunia Pembalap di dua ajang balap motor paling bergengsi—MotoGP dan WorldSBK—pabrikan Borgo Panigale ini resmi meluncurkan dua model edisi terbatas dari flagship superbike mereka, Ducati Panigale V4 R Limited Edition .",
+      "points": [
+        "Setelah resmi menyapu bersih gelar Juara Dunia Pembalap di dua ajang balap motor paling bergengsi—MotoGP dan WorldSBK—pabrikan Borgo Panigale ini resmi meluncurkan dua model edisi terbatas dari flagship superbike mereka, Ducati Panigale V4 R Limited Edition.",
+        "Kedua motor kolektor ini dirilis khusus untuk merayakan keberhasilan dua pembalap pabrikan mereka di musim 2026: Marc Marquez yang mengunci gelar bersama Ducati Lenovo Team di MotoGP, serta Nicolò Bulega yang tampil dominan bersama Aruba.it Racing – Ducati di WorldSBK.",
+        "Panigale V4 R “Marc Marquez Gold Edition” (93 Unit) Edisi pertama didedikasikan khusus untuk sang Juara Dunia 10 kali, Marc Marquez.",
+        "Panigale V4 R “Paul Smart Replica” – Nicolò Bulega (32 Unit) Edisi kedua dibuat jauh lebih eksklusif untuk merayakan musim luar biasa Nicolò Bulega di ajang WorldSBK 2026."
+      ],
+      "summary_by": "auto",
+      "image": "https://i0.wp.com/tmcblog.com/wp-content/uploads/2026/12/PanigaleV4R_marquez.jpg?resize=1024%2C843&ssl=1",
+      "brands": [
+        "Ducati"
+      ],
+      "countries": [
+        "Italia",
+        "Spanyol"
+      ],
+      "categories": [
+        "Peluncuran Produk",
+        "Racing & Motorsport"
+      ]
+    },
+    {
+      "id": "6d7c8baa20a2",
+      "title": "PENJELASAN : Kenapa Rem Parkir Motor Pakai Jenis Mekanis dan Bukan Hidrolis",
+      "url": "https://tmcblog.com/2026/12/17/penjelasan-kenapa-rem-parking-motor-pakai-jenis-mekanis-dan-bukan-hidrolis/",
+      "source": "TMC Blog",
+      "published": "2026-12-17T08:01:00+07:00",
+      "summary": "TMCBLOG.com – Sob, Pernahkah Kamu bertanya Kenapa Pabrikan Tidak memberikan Pengunci ( Parking Brake Lock ) pada Tuas Rem Belakang Skutik Yang rem belakangnya menggunakan Rem Cakrak Hidrolik Dengan mekanisme Yang sama seperti Parking Brake Lock pada skutik dengan rem belakang Tromol? Yes, Itu dikarenakan Rem parkir atau parking lock dengan basis rem cakram umumnya memakai kaliper mekanis (baik digerakkan tuas/kabel maupun motor elektrik seperti caliper-integrated EPB) karena sistem hidrolik tidak dirancang untuk mempertahankan gaya jepit statis dalam waktu lama .",
+      "points": [
+        "Pernahkah Kamu bertanya Kenapa Pabrikan Tidak memberikan Pengunci ( Parking Brake Lock ) pada Tuas Rem Belakang Skutik Yang rem belakangnya menggunakan Rem Cakrak Hidrolik Dengan mekanisme Yang sama seperti Parking Brake Lock pada skutik dengan rem belakang Tromol?.",
+        "Yes, Itu dikarenakan Rem parkir atau parking lock dengan basis rem cakram umumnya memakai kaliper mekanis (baik digerakkan tuas/kabel maupun motor elektrik seperti caliper-integrated EPB) karena sistem hidrolik tidak dirancang untuk mempertahankan gaya jepit statis dalam waktu lama.",
+        "Dua Contoh Sepeda motor dan Skuter yang menggunakan Kaliper mekanis independen untuk menjepit Cakram rem Belakang saat Parkir ( Parking Brake Lock ) adalah Honda Goldwing dan Yamaha T-Max.",
+        "Keamanan gagal-aman ( fail-safe ) dan regulasi: Standar keselamatan kendaraan mensyaratkan rem parkir tetap menahan kendaraan saat parkir dalam jangka waktu lama dan tetap berfungsi terpisah dari sirkuit rem kaki utama jika terjadi kebocoran cairan rem."
+      ],
+      "summary_by": "auto",
+      "image": "https://i0.wp.com/tmcblog.com/wp-content/uploads/2026/12/kaliper-rear-disc-goldwing.jpeg?resize=874%2C1024&ssl=1",
+      "brands": [],
+      "countries": [],
+      "categories": [
+        "Motor Listrik"
+      ]
+    },
+    {
+      "id": "6e10af28023d",
+      "title": "Yamaha WR155 R 2027 Makin Sangarrr ! Woww…sasisnya Ungu cakkkk !!!",
+      "url": "https://iwanbanaran.com/news/yamaha-wr155-r-2027-makin-sangarrr-woww-sasisnya-ungu-cakkkk",
+      "source": "Iwan Banaran",
+      "published": "2026-12-17T06:55:05+07:00",
+      "summary": "Iwanbanaran.com – Cakkk… Menyambut tahun baru 2027, Yamaha ternyata belum berhenti memberikan penyegaran pada jajaran produknya. Setelah sebelumnya memperkenalkan warna baru NMAX Turbo, NMAX Neo hingga XMAX Connected di IMOS 2026, kini giliran motor dual purpose andalannya yang mendapatkan sentuhan baru. Yup, Yamaha WR155 R! Motor trail 155cc ini resmi mendapatkan pilihan warna dan grafis anyar yang membuat tampilannya terlihat lebih agresif. Menariknya, bukan hanya satu atau dua, kini WR155 R tersedia dalam tiga pilihan warna. Seperti apa detailnya? Pertama kita bahas pilihan warna Blue.",
+      "points": [
+        "Menyambut tahun baru 2027, Yamaha ternyata belum berhenti memberikan penyegaran pada jajaran produknya.",
+        "Output tenaganya mencapai 12,3 kW pada 10.000 rpm dengan torsi maksimum 14,3 Nm pada 6.500 rpm.",
+        "Berdasarkan informasi resmi Yamaha Indonesia, WR155 R dengan penyegaran warna ini dipasarkan seharga Rp41.275.000 OTR Jakarta.",
+        "Last… penyegaran Yamaha WR155 R menyambut 2027 memang bukan revolusi dari sisi teknis."
+      ],
+      "summary_by": "auto",
+      "image": "https://cdn.iwanbanaran.com/2026/12/wr155-2.webp",
+      "brands": [
+        "Yamaha"
+      ],
+      "countries": [
+        "Indonesia"
+      ],
+      "categories": [
+        "Peluncuran Produk"
+      ],
+      "highlight": true,
+      "highlight_by": "auto"
+    },
     {
       "id": "ceb755605ed0",
       "title": "Jorge Lorenzo Menjawab Narasi MotoGP 2015 Valentino Rossi dengan Data Statistik",
@@ -68,8 +170,7 @@
       "categories": [
         "Peluncuran Produk"
       ],
-      "highlight": true,
-      "highlight_by": "auto"
+      "highlight": true
     },
     {
       "id": "7c1a1d1e2260",
@@ -138,8 +239,7 @@
         "Aftersales & Servis",
         "Teknologi & Fitur"
       ],
-      "highlight": true,
-      "highlight_by": "auto"
+      "highlight": true
     },
     {
       "id": "2a335955f7a5",

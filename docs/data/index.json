@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-17T06:05:12+07:00",
+  "updated_at": "2026-12-18T03:36:13+07:00",
   "periods": [
     {
       "period": "2026-12-H2",
       "label": "16 – 31 Desember 2026",
       "start": "2026-12-16",
       "end": "2026-12-31",
-      "count": 8,
-      "generated_at": "2026-12-17T06:03:19+07:00",
+      "count": 12,
+      "generated_at": "2026-12-18T03:34:21+07:00",
       "file": "data/periods/2026-12-H2.json"
     },
     {
@@ -16,7 +16,7 @@
       "start": "2026-12-01",
       "end": "2026-12-15",
       "count": 170,
-      "generated_at": "2026-12-17T06:03:21+07:00",
+      "generated_at": "2026-12-18T03:34:23+07:00",
       "file": "data/periods/2026-12-H1.json"
     },
     {
