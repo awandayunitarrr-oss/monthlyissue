@@ -1,6 +1,150 @@
 {
-  "updated_at": "2026-12-21T23:01:52",
+  "updated_at": "2026-12-22T21:29:15",
   "launches": [
+    {
+      "id": "b4bc8f3c6a16",
+      "date": "2026-12-22T15:42:46+07:00",
+      "brand": "Honda",
+      "model": "Honda PCX160 Doctor Doom",
+      "key": "honda|pcx160doctordoom",
+      "ev": false,
+      "specs": {
+        "price": null,
+        "engine": "156,9 cc",
+        "power": "15,4 PS",
+        "torque": "14,1 Nm"
+      },
+      "previous_from_article": {
+        "price": null,
+        "price_delta": null
+      },
+      "compare": [
+        "Artinya, karakter performanya tetap sama seperti PCX160 standar.",
+        "Artinya terdapat selisih RM1.000 untuk mendapatkan edisi spesial ini.",
+        "Kombinasi warna hijau gelap, pelek emas dan identitas Doctor Doom jelas memberikan sesuatu yang berbeda dibandingkan PCX reguler.",
+        "Kali ini skutik Vario premium Honda tersebut mendadak berubah menjadi sosok yang cukup sangar setelah mendapatkan sentuhan karakter salah satu villain paling ikonik dari Marvel."
+      ],
+      "articles": [
+        {
+          "title": "Breaking !! Honda PCX160 Doctor Doom Edition dirilis….Aura Penjahat Marvel, Pelek Emas, hanya 250 unit !!",
+          "url": "https://iwanbanaran.com/news/breaking-honda-pcx160-doctor-doom-edition-dirilis-aura-penjahat-marvel-pelek-emas-hanya-250-unit",
+          "source": "Iwan Banaran",
+          "published": "2026-12-22T15:42:46+07:00"
+        }
+      ],
+      "image": "https://cdn.iwanbanaran.com/2026/12/Honda-PCX160-Doctor-Doom-Edition-8.webp",
+      "highlight": false,
+      "detail": null,
+      "prev_detail": {
+        "brand": "Honda",
+        "model": "PCX160",
+        "key": "pcx160",
+        "year": 2025,
+        "variants": [
+          {
+            "name": "RoadSync",
+            "price": 40350000.0,
+            "colors": [
+              {
+                "name": "RoadSync Matte Black",
+                "hex": null,
+                "new": null,
+                "image": null
+              },
+              {
+                "name": "RoadSync Red",
+                "hex": null,
+                "new": null,
+                "image": null
+              }
+            ],
+            "notes": [
+              "Contoh dari deck PPT Motorcycle Issue"
+            ]
+          },
+          {
+            "name": "ABS",
+            "price": 37350000.0,
+            "colors": [
+              {
+                "name": "Phenomenal Matte Red",
+                "hex": null,
+                "new": null,
+                "image": null
+              },
+              {
+                "name": "Phenomenal Matte Black",
+                "hex": null,
+                "new": null,
+                "image": null
+              },
+              {
+                "name": "Phenomenal White",
+                "hex": null,
+                "new": null,
+                "image": null
+              },
+              {
+                "name": "Phenomenal Matte Silver",
+                "hex": null,
+                "new": null,
+                "image": null
+              }
+            ],
+            "notes": []
+          },
+          {
+            "name": "CBS",
+            "price": 33750000.0,
+            "colors": [
+              {
+                "name": "Exceptional Red",
+                "hex": null,
+                "new": null,
+                "image": null
+              },
+              {
+                "name": "Exceptional Black",
+                "hex": null,
+                "new": null,
+                "image": null
+              },
+              {
+                "name": "Exceptional White",
+                "hex": null,
+                "new": null,
+                "image": null
+              },
+              {
+                "name": "Exceptional Matte Silver",
+                "hex": null,
+                "new": null,
+                "image": null
+              }
+            ],
+            "notes": []
+          }
+        ],
+        "source": "manual",
+        "date": "2025-01-01",
+        "url": null,
+        "spec_table": {}
+      },
+      "title": "Breaking !! Honda PCX160 Doctor Doom Edition dirilis….Aura Penjahat Marvel, Pelek Emas, hanya 250 unit !!",
+      "previous_release": {
+        "id": "05b0f50d963a",
+        "date": "2026-02-11T17:31:19+07:00",
+        "model": "Honda PCX 160",
+        "specs": {
+          "price": 37951000.0,
+          "engine": "160 cc",
+          "power": "8 KW",
+          "torque": null
+        },
+        "url": "https://tmcblog.com/2026/02/11/strategi-warna-baru-honda-pcx-160-2026-upaya-ahm-perkuat-imej-big-skutik-yang-semakin-mature/?utm_source=rss&utm_medium=rss&utm_campaign=strategi-warna-baru-honda-pcx-160-2026-upaya-ahm-perkuat-imej-big-skutik-yang-semakin-mature",
+        "title": "Strategi Warna Baru Honda PCX 160 2026 : Upaya AHM Perkuat Imej “Big Skutik” yang Semakin Mature"
+      }
+    },
     {
       "id": "d78cb659b77d",
       "date": "2026-12-12T17:46:35+07:00",
