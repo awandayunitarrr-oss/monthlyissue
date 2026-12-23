@@ -1,6 +1,39 @@
 {
-  "updated_at": "2026-12-22T21:29:18",
+  "updated_at": "2026-12-23T21:20:52",
   "launches": [
+    {
+      "id": "a1725cd7b4c4",
+      "date": "2026-12-24T00:01:00+07:00",
+      "brand": "Kawasaki",
+      "model": "Bimota KB998 Rimini Elite Nero",
+      "key": "kawasaki|bimotakb998riminielitenero",
+      "ev": false,
+      "specs": {
+        "price": null,
+        "engine": null,
+        "power": "223 HP",
+        "torque": "129,4 Nm"
+      },
+      "previous_from_article": {
+        "price": null,
+        "price_delta": null
+      },
+      "compare": [],
+      "articles": [
+        {
+          "title": "2027 Bimota KB998 Rimini Elite ‘Nero’ Resmi Dirilis : Cuma 10 Unit, Track-Only 223 hp, Harga Hampir 2 Milyar Rupiah",
+          "url": "https://tmcblog.com/2026/12/24/2027-bimota-kb998-rimini-elite-nero-resmi-dirilis-cuma-10-unit-track-only-223-hp-harga-hampir-2-milyar-rupiah/",
+          "source": "TMC Blog",
+          "published": "2026-12-24T00:01:00+07:00"
+        }
+      ],
+      "image": "https://i0.wp.com/tmcblog.com/wp-content/uploads/2026/12/KB998-Rimini-Elite-2.jpg?resize=1024%2C683&ssl=1",
+      "highlight": false,
+      "detail": null,
+      "prev_detail": null,
+      "title": "2027 Bimota KB998 Rimini Elite ‘Nero’ Resmi Dirilis : Cuma 10 Unit, Track-Only 223 hp, Harga Hampir 2 Milyar Rupiah",
+      "previous_release": null
+    },
     {
       "id": "b4bc8f3c6a16",
       "date": "2026-12-22T15:42:46+07:00",
